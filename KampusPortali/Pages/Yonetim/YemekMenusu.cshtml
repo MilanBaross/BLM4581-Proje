@@ -1,0 +1,233 @@
+@page
+@model KampusPortali.Pages.Yonetim.YemekMenusuModel
+@using System.Globalization
+@{
+    ViewData["Title"] = "Yemek Menüsü";
+    var tr = new CultureInfo("tr-TR");
+    var yeniSayisi = Model.Onizleme.Count(s => !s.MevcutMu && !s.Menu.HataliMi);
+    var guncellenecekSayisi = Model.Onizleme.Count(s => s.MevcutMu && !s.Menu.HataliMi);
+    var sorunluSayisi = Model.Onizleme.Count(s => s.Menu.HataliMi || s.Menu.Uyarilar.Count > 0);
+    string KaloriMetni(int? kalori) => kalori is int k ? $"{k} kcal" : "";
+}
+
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-page="/Yonetim/Index">Yönetim Paneli</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Yemek Menüsü</li>
+    </ol>
+</nav>
+
+<div class="sayfa-baslik">
+    <h1>Yemek Menüsü</h1>
+    <p>SKS'nin her ay yayımladığı öğle ya da akşam menüsü Excel dosyasını yükleyin. Menü kaydetmeden önce önizlenir.</p>
+</div>
+
+<div class="panel-kart menu-yukleme mb-4">
+    <form method="post" asp-page-handler="Onizle" enctype="multipart/form-data">
+        @if (!ViewData.ModelState.IsValid)
+        {
+            <div asp-validation-summary="All" class="alert alert-danger py-2" role="alert"></div>
+        }
+
+        <div class="row g-3 align-items-end">
+            <div class="col-12 col-md-6">
+                <label asp-for="Dosya" class="form-label">Menü dosyası (.xlsx)</label>
+                <input asp-for="Dosya" type="file" accept=".xlsx" class="form-control" />
+            </div>
+            <div class="col-12 col-md-3">
+                <label asp-for="OgunSecimi" class="form-label">Öğün</label>
+                <select asp-for="OgunSecimi" class="form-select">
+                    <option value="Ogle">Öğle</option>
+                    <option value="Aksam">Akşam</option>
+                </select>
+            </div>
+            <div class="col-12 col-md-3">
+                <button type="submit" class="btn btn-primary w-100">
+                    <i class="bi bi-file-earmark-spreadsheet"></i> Dosyayı Oku
+                </button>
+            </div>
+        </div>
+
+        <p class="menu-yukleme-not">
+            Beklenen düzen: A sütunu tarih, B çorba, C ana yemek, D yan yemek, E tatlı / salata / içecek, F toplam kalori.
+            Yemek adlarındaki "(200 kkal)" ekleri o yemeğin kalorisi olarak kaydedilir.
+        </p>
+    </form>
+</div>
+
+@if (Model.Onizleme.Count > 0)
+{
+    <section class="bolum">
+        <h2 class="bolum-baslik">Önizleme · @Model.Ogun.GorunenAd() menüsü</h2>
+
+        <div class="menu-onizleme-ozet">
+            @if (!string.IsNullOrEmpty(Model.DosyaBasligi))
+            {
+                <span><i class="bi bi-file-earmark-text"></i> @Model.DosyaBasligi</span>
+            }
+            <span><strong>@Model.Onizleme.Count</strong> gün okundu</span>
+            <span><strong>@yeniSayisi</strong> yeni</span>
+            <span><strong>@guncellenecekSayisi</strong> güncellenecek</span>
+            @if (sorunluSayisi > 0)
+            {
+                <span class="text-danger"><strong>@sorunluSayisi</strong> satırda uyarı var, kontrol edin</span>
+            }
+        </div>
+
+        <form method="post" asp-page-handler="Kaydet">
+            <input type="hidden" name="veri" value="@Model.OnizlemeVerisi" />
+            <input type="hidden" name="ogun" value="@Model.Ogun" />
+
+            <div class="panel-kart p-0 table-responsive">
+                <table class="table align-middle mb-0 menu-onizleme">
+                    <thead>
+                        <tr>
+                            <th scope="col"><span class="visually-hidden">Seç</span></th>
+                            <th scope="col">Tarih</th>
+                            <th scope="col">Çorba</th>
+                            <th scope="col">Ana Yemek</th>
+                            <th scope="col">Yan Yemek</th>
+                            <th scope="col">Tatlı / Diğer</th>
+                            <th scope="col">Kalori</th>
+                            <th scope="col">Durum</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var satir in Model.Onizleme)
+                        {
+                            var menu = satir.Menu;
+                            <tr class="@(menu.HataliMi ? "satir-hatali" : menu.Uyarilar.Count > 0 ? "satir-uyari" : "")">
+                                <td>
+                                    <input type="checkbox" class="form-check-input" name="secilenSatirlar" value="@menu.Satir"
+                                           checked="@satir.VarsayilanSecili" disabled="@menu.HataliMi"
+                                           aria-label="@menu.Tarih.ToString("d MMMM", tr) menüsünü kaydet" />
+                                </td>
+                                <td class="text-nowrap">
+                                    @menu.Tarih.ToString("d MMM yyyy", tr)
+                                    <span class="d-block small text-secondary">@menu.Tarih.ToString("dddd", tr)</span>
+                                </td>
+                                <td>@menu.Corba<span class="yemek-kalori">@KaloriMetni(menu.CorbaKalori)</span></td>
+                                <td>@menu.AnaYemek<span class="yemek-kalori">@KaloriMetni(menu.AnaYemekKalori)</span></td>
+                                <td>@menu.YanYemek<span class="yemek-kalori">@KaloriMetni(menu.YanYemekKalori)</span></td>
+                                <td>@menu.Tatli<span class="yemek-kalori">@KaloriMetni(menu.TatliKalori)</span></td>
+                                <td class="text-nowrap">@(menu.Kalori is int kalori ? $"{kalori} kcal" : "-")</td>
+                                <td>
+                                    @if (menu.HataliMi)
+                                    {
+                                        <span class="badge text-bg-danger">Hatalı</span>
+                                    }
+                                    else if (satir.MevcutMu)
+                                    {
+                                        <span class="badge rozet-kullanici">Güncellenecek</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge rozet-yonetici">Yeni</span>
+                                    }
+                                    @foreach (var uyari in menu.Uyarilar)
+                                    {
+                                        <span class="menu-onizleme-uyari">Satır @menu.Satir: @uyari</span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 mt-3">
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-check-lg"></i> Seçili günleri kaydet
+                </button>
+                <a asp-page="/Yonetim/YemekMenusu" class="btn btn-outline-secondary">Vazgeç</a>
+            </div>
+            <p class="menu-yukleme-not">Uyarılı satırlar işaretsiz gelir; doğru olduklarından eminseniz işaretleyip kaydedebilirsiniz.</p>
+        </form>
+    </section>
+}
+
+<section class="bolum">
+    <h2 class="bolum-baslik">Yüklü Menüler</h2>
+
+    @if (Model.YukluMenuler.Count == 0)
+    {
+        <div class="panel-kart bos-durum">
+            <i class="bi bi-egg-fried"></i>
+            <h3>Henüz menü yüklenmedi</h3>
+            <p class="mb-0">Yukarıdan SKS'nin aylık menü dosyasını yükleyin.</p>
+        </div>
+    }
+    else
+    {
+        <div class="panel-kart p-0 table-responsive">
+            <table class="table align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th scope="col">Ay</th>
+                        <th scope="col">Öğün</th>
+                        <th scope="col">Gün</th>
+                        <th scope="col">Aralık</th>
+                        <th scope="col"><span class="visually-hidden">İşlem</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var ozet in Model.YukluMenuler)
+                    {
+                        var ayAdi = new DateOnly(ozet.Yil, ozet.Ay, 1).ToString("MMMM yyyy", tr);
+                        <tr>
+                            <td class="fw-semibold">@ayAdi</td>
+                            <td>@ozet.Ogun.GorunenAd()</td>
+                            <td>@ozet.GunSayisi</td>
+                            <td class="text-secondary">@ozet.IlkGun.ToString("d MMM", tr) - @ozet.SonGun.ToString("d MMM", tr)</td>
+                            <td class="text-end">
+                                <button type="button" class="btn btn-sm btn-outline-danger"
+                                        data-bs-toggle="modal" data-bs-target="#silOnayi"
+                                        data-yil="@ozet.Yil" data-ay="@ozet.Ay" data-ogun="@ozet.Ogun"
+                                        data-baslik="@ayAdi @ozet.Ogun.GorunenAd().ToLower(tr)">
+                                    <i class="bi bi-trash"></i> Sil
+                                </button>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</section>
+
+<div class="modal fade" id="silOnayi" tabindex="-1" aria-labelledby="silOnayiBaslik" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title fs-5" id="silOnayiBaslik">Menüyü sil</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <span id="silinecekMenu"></span> menüsünün bütün günleri silinecek. Emin misiniz?
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Vazgeç</button>
+                <form method="post" asp-page-handler="Sil">
+                    <input type="hidden" name="yil" id="silinecekYil" />
+                    <input type="hidden" name="ay" id="silinecekAy" />
+                    <input type="hidden" name="ogun" id="silinecekOgun" />
+                    <button type="submit" class="btn btn-danger">
+                        <i class="bi bi-trash"></i> Sil
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.getElementById("silOnayi").addEventListener("show.bs.modal", function (olay) {
+            var dugme = olay.relatedTarget;
+            document.getElementById("silinecekYil").value = dugme.dataset.yil;
+            document.getElementById("silinecekAy").value = dugme.dataset.ay;
+            document.getElementById("silinecekOgun").value = dugme.dataset.ogun;
+            document.getElementById("silinecekMenu").textContent = dugme.dataset.baslik;
+        });
+    </script>
+}

@@ -22,7 +22,16 @@ namespace KampusPortali.Pages.Kampus
         [BindProperty(SupportsGet = true)]
         public string? Gorunum { get; set; }
 
+        [BindProperty(SupportsGet = true)]
+        public string? Ogun { get; set; }
+
         public bool KantinSekmesi => Gorunum == "kantin";
+
+        public OgunTuru SeciliOgun => Ogun == "aksam" ? OgunTuru.Aksam : OgunTuru.Ogle;
+
+        public bool AksamMi => SeciliOgun == OgunTuru.Aksam;
+
+        public string? OgunParametresi => AksamMi ? "aksam" : null;
 
         public DateOnly Bugun { get; } = DateOnly.FromDateTime(TurkiyeSaati.Simdi());
 
@@ -50,12 +59,13 @@ namespace KampusPortali.Pages.Kampus
 
             SeciliGun = Tarih ?? Bugun;
             HaftaBasi = SeciliGun.AddDays(-(((int)SeciliGun.DayOfWeek + 6) % 7));
-            HaftaGunleri = Enumerable.Range(0, 5).Select(i => HaftaBasi.AddDays(i)).ToList();
+            HaftaGunleri = Enumerable.Range(0, AksamMi ? 7 : 5).Select(i => HaftaBasi.AddDays(i)).ToList();
 
             var haftaSonu = HaftaBasi.AddDays(6);
+            var ogun = SeciliOgun;
             HaftalikMenu = await _context.YemekMenuleri
                 .AsNoTracking()
-                .Where(m => m.Tarih >= HaftaBasi && m.Tarih <= haftaSonu)
+                .Where(m => m.Ogun == ogun && m.Tarih >= HaftaBasi && m.Tarih <= haftaSonu)
                 .ToDictionaryAsync(m => m.Tarih);
 
             SeciliMenu = HaftalikMenu.GetValueOrDefault(SeciliGun);

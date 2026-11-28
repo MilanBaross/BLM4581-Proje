@@ -3086,13 +3086,24 @@ namespace KampusPortali.Migrations
                         .HasMaxLength(80)
                         .HasColumnType("character varying(80)");
 
+                    b.Property<int?>("AnaYemekKalori")
+                        .HasColumnType("integer");
+
                     b.Property<string>("Corba")
                         .IsRequired()
                         .HasMaxLength(80)
                         .HasColumnType("character varying(80)");
 
+                    b.Property<int?>("CorbaKalori")
+                        .HasColumnType("integer");
+
                     b.Property<int?>("Kalori")
                         .HasColumnType("integer");
+
+                    b.Property<string>("Ogun")
+                        .IsRequired()
+                        .HasMaxLength(10)
+                        .HasColumnType("character varying(10)");
 
                     b.Property<DateOnly>("Tarih")
                         .HasColumnType("date");
@@ -3100,6 +3111,9 @@ namespace KampusPortali.Migrations
                     b.Property<string>("Tatli")
                         .HasMaxLength(80)
                         .HasColumnType("character varying(80)");
+
+                    b.Property<int?>("TatliKalori")
+                        .HasColumnType("integer");
 
                     b.Property<string>("VejetaryenSecenek")
                         .HasMaxLength(80)
@@ -3109,443 +3123,15 @@ namespace KampusPortali.Migrations
                         .HasMaxLength(80)
                         .HasColumnType("character varying(80)");
 
+                    b.Property<int?>("YanYemekKalori")
+                        .HasColumnType("integer");
+
                     b.HasKey("Id");
 
-                    b.HasIndex("Tarih")
+                    b.HasIndex("Tarih", "Ogun")
                         .IsUnique();
 
                     b.ToTable("YemekMenuleri");
-
-                    b.HasData(
-                        new
-                        {
-                            Id = 1,
-                            AnaYemek = "Orman Kebabı",
-                            Corba = "Mercimek Çorbası",
-                            Kalori = 1050,
-                            Tarih = new DateOnly(2026, 11, 23),
-                            Tatli = "Sütlaç",
-                            VejetaryenSecenek = "Sebzeli Türlü",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 2,
-                            AnaYemek = "Tavuk Sote",
-                            Corba = "Ezogelin Çorbası",
-                            Kalori = 980,
-                            Tarih = new DateOnly(2026, 11, 24),
-                            Tatli = "Mevsim Meyvesi",
-                            VejetaryenSecenek = "Zeytinyağlı Taze Fasulye",
-                            YanYemek = "Bulgur Pilavı"
-                        },
-                        new
-                        {
-                            Id = 3,
-                            AnaYemek = "Etli Kuru Fasulye",
-                            Corba = "Domates Çorbası",
-                            Kalori = 1120,
-                            Tarih = new DateOnly(2026, 11, 25),
-                            Tatli = "Turşu",
-                            VejetaryenSecenek = "Zeytinyağlı Kuru Fasulye",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 4,
-                            AnaYemek = "Fırında Köfte",
-                            Corba = "Yayla Çorbası",
-                            Kalori = 1150,
-                            Tarih = new DateOnly(2026, 11, 26),
-                            Tatli = "Revani",
-                            VejetaryenSecenek = "Sebze Graten",
-                            YanYemek = "Patates Püresi"
-                        },
-                        new
-                        {
-                            Id = 5,
-                            AnaYemek = "Fırın Tavuk",
-                            Corba = "Tarhana Çorbası",
-                            Kalori = 1010,
-                            Tarih = new DateOnly(2026, 11, 27),
-                            Tatli = "Ayran",
-                            VejetaryenSecenek = "Mantar Sote",
-                            YanYemek = "Şehriyeli Pilav"
-                        },
-                        new
-                        {
-                            Id = 6,
-                            AnaYemek = "Etli Nohut",
-                            Corba = "Sebze Çorbası",
-                            Kalori = 1080,
-                            Tarih = new DateOnly(2026, 11, 30),
-                            Tatli = "Cacık",
-                            VejetaryenSecenek = "Zeytinyağlı Nohut",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 7,
-                            AnaYemek = "Tavuk Şiş",
-                            Corba = "Mercimek Çorbası",
-                            Kalori = 1090,
-                            Tarih = new DateOnly(2026, 12, 1),
-                            Tatli = "Kemalpaşa Tatlısı",
-                            VejetaryenSecenek = "Sebzeli Bulgur",
-                            YanYemek = "Bulgur Pilavı"
-                        },
-                        new
-                        {
-                            Id = 8,
-                            AnaYemek = "İzmir Köfte",
-                            Corba = "Şehriye Çorbası",
-                            Kalori = 1060,
-                            Tarih = new DateOnly(2026, 12, 2),
-                            Tatli = "Mevsim Meyvesi",
-                            VejetaryenSecenek = "Zeytinyağlı Pırasa",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 9,
-                            AnaYemek = "Karnıyarık",
-                            Corba = "Ezogelin Çorbası",
-                            Kalori = 1000,
-                            Tarih = new DateOnly(2026, 12, 3),
-                            Tatli = "Yoğurt",
-                            VejetaryenSecenek = "İmam Bayıldı",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 10,
-                            AnaYemek = "Tavuk Döner",
-                            Corba = "Yayla Çorbası",
-                            Kalori = 1170,
-                            Tarih = new DateOnly(2026, 12, 4),
-                            Tatli = "Supangle",
-                            VejetaryenSecenek = "Sebzeli Makarna",
-                            YanYemek = "Bulgur Pilavı"
-                        },
-                        new
-                        {
-                            Id = 11,
-                            AnaYemek = "Etli Bezelye",
-                            Corba = "Domates Çorbası",
-                            Kalori = 990,
-                            Tarih = new DateOnly(2026, 12, 7),
-                            Tatli = "Ayran",
-                            VejetaryenSecenek = "Zeytinyağlı Bezelye",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 12,
-                            AnaYemek = "Fırında Makarna",
-                            Corba = "Tarhana Çorbası",
-                            Kalori = 1110,
-                            Tarih = new DateOnly(2026, 12, 8),
-                            Tatli = "Puding",
-                            VejetaryenSecenek = "Peynirli Makarna",
-                            YanYemek = "Mevsim Salata"
-                        },
-                        new
-                        {
-                            Id = 13,
-                            AnaYemek = "Tas Kebabı",
-                            Corba = "Mercimek Çorbası",
-                            Kalori = 1070,
-                            Tarih = new DateOnly(2026, 12, 9),
-                            Tatli = "Mevsim Meyvesi",
-                            VejetaryenSecenek = "Ispanaklı Börek",
-                            YanYemek = "Bulgur Pilavı"
-                        },
-                        new
-                        {
-                            Id = 14,
-                            AnaYemek = "Tavuk Haşlama",
-                            Corba = "Sebze Çorbası",
-                            Kalori = 980,
-                            Tarih = new DateOnly(2026, 12, 10),
-                            Tatli = "Kazandibi",
-                            VejetaryenSecenek = "Sebzeli Pilav",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 15,
-                            AnaYemek = "Kadınbudu Köfte",
-                            Corba = "Ezogelin Çorbası",
-                            Kalori = 1140,
-                            Tarih = new DateOnly(2026, 12, 11),
-                            Tatli = "Cacık",
-                            VejetaryenSecenek = "Mücver",
-                            YanYemek = "Patates Püresi"
-                        },
-                        new
-                        {
-                            Id = 16,
-                            AnaYemek = "Etli Kuru Fasulye",
-                            Corba = "Yayla Çorbası",
-                            Kalori = 1120,
-                            Tarih = new DateOnly(2026, 12, 14),
-                            Tatli = "Turşu",
-                            VejetaryenSecenek = "Zeytinyağlı Kuru Fasulye",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 17,
-                            AnaYemek = "Tavuk Pirzola",
-                            Corba = "Şehriye Çorbası",
-                            Kalori = 1160,
-                            Tarih = new DateOnly(2026, 12, 15),
-                            Tatli = "Şekerpare",
-                            VejetaryenSecenek = "Mantarlı Makarna",
-                            YanYemek = "Bulgur Pilavı"
-                        },
-                        new
-                        {
-                            Id = 18,
-                            AnaYemek = "Etli Taze Fasulye",
-                            Corba = "Domates Çorbası",
-                            Kalori = 960,
-                            Tarih = new DateOnly(2026, 12, 16),
-                            Tatli = "Yoğurt",
-                            VejetaryenSecenek = "Zeytinyağlı Taze Fasulye",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 19,
-                            AnaYemek = "Hasanpaşa Köfte",
-                            Corba = "Mercimek Çorbası",
-                            Kalori = 1100,
-                            Tarih = new DateOnly(2026, 12, 17),
-                            Tatli = "Mevsim Meyvesi",
-                            VejetaryenSecenek = "Patlıcan Musakka",
-                            YanYemek = "Şehriyeli Pilav"
-                        },
-                        new
-                        {
-                            Id = 20,
-                            AnaYemek = "Fırın Tavuk",
-                            Corba = "Tarhana Çorbası",
-                            Kalori = 1030,
-                            Tarih = new DateOnly(2026, 12, 18),
-                            Tatli = "Güllaç",
-                            VejetaryenSecenek = "Sebze Graten",
-                            YanYemek = "Mevsim Salata"
-                        },
-                        new
-                        {
-                            Id = 21,
-                            AnaYemek = "Orman Kebabı",
-                            Corba = "Mercimek Çorbası",
-                            Kalori = 1050,
-                            Tarih = new DateOnly(2026, 12, 21),
-                            Tatli = "Sütlaç",
-                            VejetaryenSecenek = "Sebzeli Türlü",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 22,
-                            AnaYemek = "Tavuk Sote",
-                            Corba = "Ezogelin Çorbası",
-                            Kalori = 980,
-                            Tarih = new DateOnly(2026, 12, 22),
-                            Tatli = "Mevsim Meyvesi",
-                            VejetaryenSecenek = "Zeytinyağlı Taze Fasulye",
-                            YanYemek = "Bulgur Pilavı"
-                        },
-                        new
-                        {
-                            Id = 23,
-                            AnaYemek = "Etli Kuru Fasulye",
-                            Corba = "Domates Çorbası",
-                            Kalori = 1120,
-                            Tarih = new DateOnly(2026, 12, 23),
-                            Tatli = "Turşu",
-                            VejetaryenSecenek = "Zeytinyağlı Kuru Fasulye",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 24,
-                            AnaYemek = "Fırında Köfte",
-                            Corba = "Yayla Çorbası",
-                            Kalori = 1150,
-                            Tarih = new DateOnly(2026, 12, 24),
-                            Tatli = "Revani",
-                            VejetaryenSecenek = "Sebze Graten",
-                            YanYemek = "Patates Püresi"
-                        },
-                        new
-                        {
-                            Id = 25,
-                            AnaYemek = "Fırın Tavuk",
-                            Corba = "Tarhana Çorbası",
-                            Kalori = 1010,
-                            Tarih = new DateOnly(2026, 12, 25),
-                            Tatli = "Ayran",
-                            VejetaryenSecenek = "Mantar Sote",
-                            YanYemek = "Şehriyeli Pilav"
-                        },
-                        new
-                        {
-                            Id = 26,
-                            AnaYemek = "Etli Nohut",
-                            Corba = "Sebze Çorbası",
-                            Kalori = 1080,
-                            Tarih = new DateOnly(2026, 12, 28),
-                            Tatli = "Cacık",
-                            VejetaryenSecenek = "Zeytinyağlı Nohut",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 27,
-                            AnaYemek = "Tavuk Şiş",
-                            Corba = "Mercimek Çorbası",
-                            Kalori = 1090,
-                            Tarih = new DateOnly(2026, 12, 29),
-                            Tatli = "Kemalpaşa Tatlısı",
-                            VejetaryenSecenek = "Sebzeli Bulgur",
-                            YanYemek = "Bulgur Pilavı"
-                        },
-                        new
-                        {
-                            Id = 28,
-                            AnaYemek = "İzmir Köfte",
-                            Corba = "Şehriye Çorbası",
-                            Kalori = 1060,
-                            Tarih = new DateOnly(2026, 12, 30),
-                            Tatli = "Mevsim Meyvesi",
-                            VejetaryenSecenek = "Zeytinyağlı Pırasa",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 29,
-                            AnaYemek = "Karnıyarık",
-                            Corba = "Ezogelin Çorbası",
-                            Kalori = 1000,
-                            Tarih = new DateOnly(2026, 12, 31),
-                            Tatli = "Yoğurt",
-                            VejetaryenSecenek = "İmam Bayıldı",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 30,
-                            AnaYemek = "Tavuk Döner",
-                            Corba = "Yayla Çorbası",
-                            Kalori = 1170,
-                            Tarih = new DateOnly(2027, 1, 4),
-                            Tatli = "Supangle",
-                            VejetaryenSecenek = "Sebzeli Makarna",
-                            YanYemek = "Bulgur Pilavı"
-                        },
-                        new
-                        {
-                            Id = 31,
-                            AnaYemek = "Etli Bezelye",
-                            Corba = "Domates Çorbası",
-                            Kalori = 990,
-                            Tarih = new DateOnly(2027, 1, 5),
-                            Tatli = "Ayran",
-                            VejetaryenSecenek = "Zeytinyağlı Bezelye",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 32,
-                            AnaYemek = "Fırında Makarna",
-                            Corba = "Tarhana Çorbası",
-                            Kalori = 1110,
-                            Tarih = new DateOnly(2027, 1, 6),
-                            Tatli = "Puding",
-                            VejetaryenSecenek = "Peynirli Makarna",
-                            YanYemek = "Mevsim Salata"
-                        },
-                        new
-                        {
-                            Id = 33,
-                            AnaYemek = "Tas Kebabı",
-                            Corba = "Mercimek Çorbası",
-                            Kalori = 1070,
-                            Tarih = new DateOnly(2027, 1, 7),
-                            Tatli = "Mevsim Meyvesi",
-                            VejetaryenSecenek = "Ispanaklı Börek",
-                            YanYemek = "Bulgur Pilavı"
-                        },
-                        new
-                        {
-                            Id = 34,
-                            AnaYemek = "Tavuk Haşlama",
-                            Corba = "Sebze Çorbası",
-                            Kalori = 980,
-                            Tarih = new DateOnly(2027, 1, 8),
-                            Tatli = "Kazandibi",
-                            VejetaryenSecenek = "Sebzeli Pilav",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 35,
-                            AnaYemek = "Kadınbudu Köfte",
-                            Corba = "Ezogelin Çorbası",
-                            Kalori = 1140,
-                            Tarih = new DateOnly(2027, 1, 11),
-                            Tatli = "Cacık",
-                            VejetaryenSecenek = "Mücver",
-                            YanYemek = "Patates Püresi"
-                        },
-                        new
-                        {
-                            Id = 36,
-                            AnaYemek = "Etli Kuru Fasulye",
-                            Corba = "Yayla Çorbası",
-                            Kalori = 1120,
-                            Tarih = new DateOnly(2027, 1, 12),
-                            Tatli = "Turşu",
-                            VejetaryenSecenek = "Zeytinyağlı Kuru Fasulye",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 37,
-                            AnaYemek = "Tavuk Pirzola",
-                            Corba = "Şehriye Çorbası",
-                            Kalori = 1160,
-                            Tarih = new DateOnly(2027, 1, 13),
-                            Tatli = "Şekerpare",
-                            VejetaryenSecenek = "Mantarlı Makarna",
-                            YanYemek = "Bulgur Pilavı"
-                        },
-                        new
-                        {
-                            Id = 38,
-                            AnaYemek = "Etli Taze Fasulye",
-                            Corba = "Domates Çorbası",
-                            Kalori = 960,
-                            Tarih = new DateOnly(2027, 1, 14),
-                            Tatli = "Yoğurt",
-                            VejetaryenSecenek = "Zeytinyağlı Taze Fasulye",
-                            YanYemek = "Pirinç Pilavı"
-                        },
-                        new
-                        {
-                            Id = 39,
-                            AnaYemek = "Hasanpaşa Köfte",
-                            Corba = "Mercimek Çorbası",
-                            Kalori = 1100,
-                            Tarih = new DateOnly(2027, 1, 15),
-                            Tatli = "Mevsim Meyvesi",
-                            VejetaryenSecenek = "Patlıcan Musakka",
-                            YanYemek = "Şehriyeli Pilav"
-                        });
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole<int>", b =>

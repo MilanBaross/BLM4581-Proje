@@ -175,17 +175,18 @@ namespace KampusPortali.Data
             modelBuilder.Entity<Etkinlik>()
                 .HasData(EtkinlikTohumVerisi.Etkinlikler);
 
-            // Her gün için tek menü olur.
             modelBuilder.Entity<YemekMenusu>()
-                .HasIndex(m => m.Tarih)
+                .HasIndex(m => new { m.Tarih, m.Ogun })
                 .IsUnique();
+
+            modelBuilder.Entity<YemekMenusu>()
+                .Property(m => m.Ogun)
+                .HasConversion<string>()
+                .HasMaxLength(10);
 
             modelBuilder.Entity<YemekMenusu>()
                 .Property(m => m.Id)
                 .HasIdentityOptions(startValue: 1000);
-
-            modelBuilder.Entity<YemekMenusu>()
-                .HasData(YemekhaneTohumVerisi.Menuler);
 
             modelBuilder.Entity<KantinUrunu>()
                 .HasOne(u => u.Mekan)
