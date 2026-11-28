@@ -2011,3 +2011,82 @@ a.cizelge-ders:hover {
   margin-bottom: 1.5rem;
   padding: 1rem 1.25rem;
 }
+
+.ogun-secimi {
+  margin-bottom: 1rem;
+}
+
+.haftalik-menu.yedi-gun {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.menu-yukleme-not {
+  margin: 0.75rem 0 0;
+  color: var(--yazi-soluk);
+  font-size: 0.85rem;
+}
+
+.menu-onizleme-ozet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.menu-onizleme {
+  font-size: 0.88rem;
+}
+
+.menu-onizleme tr.satir-uyari td {
+  background: #fff8e6;
+}
+
+.menu-onizleme tr.satir-hatali td {
+  background: #fdecec;
+  color: var(--yazi-soluk);
+}
+
+.menu-onizleme-uyari {
+  display: block;
+  margin-top: 0.25rem;
+  color: #9a3412;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 1199.98px) {
+  .haftalik-menu.yedi-gun {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 991.98px) {
+  .haftalik-menu.yedi-gun {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .haftalik-menu.yedi-gun {
+    grid-template-columns: 1fr;
+  }
+}
+
+.menu-kalori {
+  color: var(--yazi-soluk);
+  font-size: 0.82rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.haftalik-menu-toplam {
+  margin-top: 0.25rem;
+  color: var(--vurgu);
+  font-weight: 600;
+}
+
+.yemek-kalori {
+  display: block;
+  color: var(--yazi-soluk);
+  font-size: 0.78rem;
+}

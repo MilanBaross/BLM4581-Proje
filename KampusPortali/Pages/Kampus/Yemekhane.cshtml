@@ -14,6 +14,8 @@
     }
     string Fiyat(decimal fiyat) => fiyat.ToString("N2", tr) + " ₺";
     string TarihMetni(DateOnly gun) => gun.ToString("yyyy-MM-dd");
+    Microsoft.AspNetCore.Html.IHtmlContent KaloriEtiketi(int? kalori) =>
+        new Microsoft.AspNetCore.Html.HtmlString(kalori is int k ? $"<span class=\"menu-kalori\">{k} kcal</span>" : "");
 }
 
 <nav aria-label="breadcrumb">
@@ -27,7 +29,7 @@
     <span class="modul-ust-ikon"><i class="bi @modul.Ikon"></i></span>
     <div>
         <h1>@modul.Baslik</h1>
-        <p class="mb-0">Yemekhanenin günlük menüsüne ve kantinlerdeki ürün fiyatlarına göz atın.</p>
+        <p class="mb-0">Yemekhanenin öğle ve akşam menüsüne ve kantinlerdeki ürün fiyatlarına göz atın.</p>
     </div>
 </div>
 
@@ -42,18 +44,29 @@
 
 @if (!Model.KantinSekmesi)
 {
+    <nav class="harita-filtre ogun-secimi" aria-label="Öğün">
+        <a asp-page="/Kampus/Yemekhane" asp-route-tarih="@TarihMetni(Model.SeciliGun)"
+           class="filtre-dugme @(!Model.AksamMi ? "aktif" : "")">
+            <i class="bi bi-sun"></i> Öğle
+        </a>
+        <a asp-page="/Kampus/Yemekhane" asp-route-tarih="@TarihMetni(Model.SeciliGun)" asp-route-ogun="aksam"
+           class="filtre-dugme @(Model.AksamMi ? "aktif" : "")">
+            <i class="bi bi-moon"></i> Akşam
+        </a>
+    </nav>
+
     <section class="bolum">
         <div class="menu-gun-gecis">
-            <a asp-page="/Kampus/Yemekhane" asp-route-tarih="@TarihMetni(Model.SeciliGun.AddDays(-1))" class="btn btn-light btn-sm" aria-label="Önceki gün">
+            <a asp-page="/Kampus/Yemekhane" asp-route-tarih="@TarihMetni(Model.SeciliGun.AddDays(-1))" asp-route-ogun="@Model.OgunParametresi" class="btn btn-light btn-sm" aria-label="Önceki gün">
                 <i class="bi bi-chevron-left"></i>
             </a>
             <h2 class="bolum-baslik mb-0">@GunEtiketi(Model.SeciliGun)</h2>
-            <a asp-page="/Kampus/Yemekhane" asp-route-tarih="@TarihMetni(Model.SeciliGun.AddDays(1))" class="btn btn-light btn-sm" aria-label="Sonraki gün">
+            <a asp-page="/Kampus/Yemekhane" asp-route-tarih="@TarihMetni(Model.SeciliGun.AddDays(1))" asp-route-ogun="@Model.OgunParametresi" class="btn btn-light btn-sm" aria-label="Sonraki gün">
                 <i class="bi bi-chevron-right"></i>
             </a>
             @if (Model.SeciliGun != Model.Bugun)
             {
-                <a asp-page="/Kampus/Yemekhane" class="btn btn-link btn-sm ms-auto">Bugüne dön</a>
+                <a asp-page="/Kampus/Yemekhane" asp-route-ogun="@Model.OgunParametresi" class="btn btn-link btn-sm ms-auto">Bugüne dön</a>
             }
         </div>
 
@@ -61,15 +74,15 @@
         {
             <div class="panel-kart menu-kart">
                 <ul class="menu-listesi">
-                    <li><span class="menu-etiket">Çorba</span><span class="menu-yemek">@menu.Corba</span></li>
-                    <li><span class="menu-etiket">Ana Yemek</span><span class="menu-yemek">@menu.AnaYemek</span></li>
+                    <li><span class="menu-etiket">Çorba</span><span class="menu-yemek">@menu.Corba</span>@KaloriEtiketi(menu.CorbaKalori)</li>
+                    <li><span class="menu-etiket">Ana Yemek</span><span class="menu-yemek">@menu.AnaYemek</span>@KaloriEtiketi(menu.AnaYemekKalori)</li>
                     @if (!string.IsNullOrEmpty(menu.YanYemek))
                     {
-                        <li><span class="menu-etiket">Yan Yemek</span><span class="menu-yemek">@menu.YanYemek</span></li>
+                        <li><span class="menu-etiket">Yan Yemek</span><span class="menu-yemek">@menu.YanYemek</span>@KaloriEtiketi(menu.YanYemekKalori)</li>
                     }
                     @if (!string.IsNullOrEmpty(menu.Tatli))
                     {
-                        <li><span class="menu-etiket">Tatlı / Meyve</span><span class="menu-yemek">@menu.Tatli</span></li>
+                        <li><span class="menu-etiket">Tatlı / Meyve</span><span class="menu-yemek">@menu.Tatli</span>@KaloriEtiketi(menu.TatliKalori)</li>
                     }
                 </ul>
                 <div class="menu-alt">
@@ -79,7 +92,7 @@
                     }
                     @if (menu.Kalori is int kalori)
                     {
-                        <span class="badge rozet-kullanici">@kalori kcal</span>
+                        <span class="badge rozet-kullanici">Toplam @kalori kcal</span>
                     }
                 </div>
             </div>
@@ -88,11 +101,11 @@
         {
             <div class="panel-kart bos-durum">
                 <i class="bi bi-calendar-x"></i>
-                <h3>Bu gün için menü yok</h3>
+                <h3>Bu gün için @Model.SeciliOgun.GorunenAd().ToLower(tr) menüsü yok</h3>
                 <p class="mb-0">
-                    @((Model.SeciliGun.DayOfWeek is DayOfWeek.Saturday or DayOfWeek.Sunday)
-                        ? "Hafta sonları yemekhane menüsü yayımlanmıyor."
-                        : "Bu günün menüsü henüz girilmedi.")
+                    @((!Model.AksamMi && Model.SeciliGun.DayOfWeek is DayOfWeek.Saturday or DayOfWeek.Sunday)
+                        ? "Hafta sonları öğle menüsü yayımlanmıyor, akşam menüsüne bakabilirsiniz."
+                        : "Bu günün menüsü henüz yüklenmedi.")
                 </p>
             </div>
         }
@@ -106,7 +119,7 @@
                 <span class="kantin-tur">Yemekhane</span>
                 <span class="kantin-ad d-block">@bina.Ad</span>
             </div>
-            <a asp-page="/Kampus/Harita" asp-route-mekanId="@bina.Id" class="btn btn-light btn-sm">
+            <a asp-page="/Kampus/Harita" asp-route-mekan="@bina.Id" class="btn btn-light btn-sm">
                 <i class="bi bi-geo-alt"></i> Haritada göster
             </a>
         </div>
@@ -115,23 +128,23 @@
     <section class="bolum">
         <div class="menu-gun-gecis">
             <h2 class="bolum-baslik mb-0">
-                Haftalık Menü · @Model.HaftaBasi.ToString("d MMMM", tr) - @Model.HaftaBasi.AddDays(4).ToString("d MMMM", tr)
+                Haftalık @Model.SeciliOgun.GorunenAd() Menüsü · @Model.HaftaBasi.ToString("d MMMM", tr) - @Model.HaftaGunleri[^1].ToString("d MMMM", tr)
             </h2>
             <div class="ms-auto d-flex gap-2">
-                <a asp-page="/Kampus/Yemekhane" asp-route-tarih="@TarihMetni(Model.HaftaBasi.AddDays(-7))" class="btn btn-light btn-sm">
+                <a asp-page="/Kampus/Yemekhane" asp-route-tarih="@TarihMetni(Model.HaftaBasi.AddDays(-7))" asp-route-ogun="@Model.OgunParametresi" class="btn btn-light btn-sm">
                     <i class="bi bi-chevron-left"></i> Önceki hafta
                 </a>
-                <a asp-page="/Kampus/Yemekhane" asp-route-tarih="@TarihMetni(Model.HaftaBasi.AddDays(7))" class="btn btn-light btn-sm">
+                <a asp-page="/Kampus/Yemekhane" asp-route-tarih="@TarihMetni(Model.HaftaBasi.AddDays(7))" asp-route-ogun="@Model.OgunParametresi" class="btn btn-light btn-sm">
                     Sonraki hafta <i class="bi bi-chevron-right"></i>
                 </a>
             </div>
         </div>
 
-        <div class="haftalik-menu">
+        <div class="haftalik-menu @(Model.AksamMi ? "yedi-gun" : "")">
             @foreach (var gun in Model.HaftaGunleri)
             {
                 var gunMenusu = Model.HaftalikMenu.GetValueOrDefault(gun);
-                <a asp-page="/Kampus/Yemekhane" asp-route-tarih="@TarihMetni(gun)"
+                <a asp-page="/Kampus/Yemekhane" asp-route-tarih="@TarihMetni(gun)" asp-route-ogun="@Model.OgunParametresi"
                    class="panel-kart haftalik-menu-gun @(gun == Model.SeciliGun ? "secili" : "")">
                     <span class="haftalik-menu-baslik">
                         @gun.ToString("dddd", tr)
@@ -143,14 +156,24 @@
                     </span>
                     @if (gunMenusu != null)
                     {
-                        <span>@gunMenusu.Corba</span>
-                        <span class="fw-semibold">@gunMenusu.AnaYemek</span>
-                        <span>@gunMenusu.YanYemek</span>
-                        <span>@gunMenusu.Tatli</span>
+                        <span>@gunMenusu.Corba @KaloriEtiketi(gunMenusu.CorbaKalori)</span>
+                        <span class="fw-semibold">@gunMenusu.AnaYemek @KaloriEtiketi(gunMenusu.AnaYemekKalori)</span>
+                        @if (!string.IsNullOrEmpty(gunMenusu.YanYemek))
+                        {
+                            <span>@gunMenusu.YanYemek @KaloriEtiketi(gunMenusu.YanYemekKalori)</span>
+                        }
+                        @if (!string.IsNullOrEmpty(gunMenusu.Tatli))
+                        {
+                            <span>@gunMenusu.Tatli @KaloriEtiketi(gunMenusu.TatliKalori)</span>
+                        }
+                        @if (gunMenusu.Kalori is int haftalikKalori)
+                        {
+                            <span class="haftalik-menu-toplam">Toplam @haftalikKalori kcal</span>
+                        }
                     }
                     else
                     {
-                        <span class="text-muted">Menü girilmedi</span>
+                        <span class="text-muted">Menü yüklenmedi</span>
                     }
                 </a>
             }
@@ -178,7 +201,7 @@ else
                         <h2 class="kantin-ad">@kantin.Mekan.Ad</h2>
                         <span class="kantin-tur">@kantin.Mekan.Tur.GorunenAd()</span>
                     </div>
-                    <a asp-page="/Kampus/Harita" asp-route-mekanId="@kantin.Mekan.Id" class="btn btn-light btn-sm">
+                    <a asp-page="/Kampus/Harita" asp-route-mekan="@kantin.Mekan.Id" class="btn btn-light btn-sm">
                         <i class="bi bi-geo-alt"></i> Haritada göster
                     </a>
                 </div>
