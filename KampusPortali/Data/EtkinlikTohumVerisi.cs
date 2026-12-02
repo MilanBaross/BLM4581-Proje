@@ -61,6 +61,24 @@ namespace KampusPortali.Data
                 Aciklama = "Final haftası öncesi birlikte çalışma, ücretsiz çay ve kahve ikramı.",
                 Tarih = new DateTime(2026, 12, 23, 14, 0, 0, DateTimeKind.Utc), Konum = "Point Cafe", MekanId = 12
             },
+            new()
+            {
+                Id = 10, Baslik = "Yeni Yıl Satranç Kupası", ToplulukAdi = "Satranç Kulübü",
+                Aciklama = "Yılın ilk turnuvası: 6 tur, 10+5 tempo. Başlangıç seviyesindeki oyuncular için ayrı grup açılacak.",
+                Tarih = new DateTime(2027, 1, 6, 11, 0, 0, DateTimeKind.Utc), Konum = "Point Cafe", MekanId = 12
+            },
+            new()
+            {
+                Id = 11, Baslik = "Dönem Projeleri Sergisi", ToplulukAdi = "Yazılım Topluluğu",
+                Aciklama = "Bu dönem geliştirilen web ve mobil projeler stantlarda tanıtılıyor. Projeni sergilemek istersen topluluğa yaz.",
+                Tarih = new DateTime(2027, 1, 13, 10, 0, 0, DateTimeKind.Utc), Konum = "Bilgisayar Mühendisliği Bölümü", MekanId = 2
+            },
+            new()
+            {
+                Id = 12, Baslik = "Kış Kampı Tanıtım Toplantısı", ToplulukAdi = "Dağcılık Kulübü",
+                Aciklama = "Şubat tatilindeki kış kampının programı, ekipman listesi ve kayıt bilgileri anlatılacak.",
+                Tarih = new DateTime(2027, 1, 20, 12, 30, 0, DateTimeKind.Utc), Konum = "Spor Bilimleri Fakültesi", MekanId = 11
+            },
         };
     }
 }
