@@ -7,7 +7,7 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 
-namespace KampusPortali.Pages.Yonetim
+namespace KampusPortali.Areas.Yonetim.Pages
 {
     public class KantinUrunuFormModel : PageModel
     {
@@ -100,7 +100,7 @@ namespace KampusPortali.Pages.Yonetim
             await _context.SaveChangesAsync();
 
             TempData["Bilgi"] = $"{urun.Ad} kaydedildi.";
-            return RedirectToPage("/Yonetim/Kantin", new { mekan = urun.MekanId });
+            return RedirectToPage("/Kantin", new { mekan = urun.MekanId });
         }
 
         private async Task SecenekleriYukleAsync()

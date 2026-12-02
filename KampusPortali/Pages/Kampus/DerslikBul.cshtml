@@ -269,7 +269,7 @@ else
                 Sınavlar
                 @if (User.IsInRole(Roller.Yonetici))
                 {
-                    <a asp-page="/Yonetim/SinavForm" class="btn btn-sm btn-outline-primary ms-auto fw-normal">
+                    <a asp-area="Yonetim" asp-page="/SinavForm" class="btn btn-sm btn-outline-primary ms-auto fw-normal">
                         <i class="bi bi-plus-lg"></i> Sınav ekle
                     </a>
                 }

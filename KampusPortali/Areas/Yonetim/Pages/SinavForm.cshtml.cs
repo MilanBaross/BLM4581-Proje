@@ -7,7 +7,7 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 
-namespace KampusPortali.Pages.Yonetim
+namespace KampusPortali.Areas.Yonetim.Pages
 {
     public class SinavFormModel : PageModel
     {
@@ -114,7 +114,7 @@ namespace KampusPortali.Pages.Yonetim
             await _context.SaveChangesAsync();
 
             TempData["Bilgi"] = $"{Girdi.DersKodu} {Girdi.Tur!.Value.GorunenAd()} sınavı kaydedildi.";
-            return RedirectToPage("/Yonetim/Sinavlar");
+            return RedirectToPage("/Sinavlar");
         }
 
         private async Task<List<Sinav>> SinavGrubunuBulAsync(int id)

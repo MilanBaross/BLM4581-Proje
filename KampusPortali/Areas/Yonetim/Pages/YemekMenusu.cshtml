@@ -1,5 +1,5 @@
 @page
-@model KampusPortali.Pages.Yonetim.YemekMenusuModel
+@model KampusPortali.Areas.Yonetim.Pages.YemekMenusuModel
 @using System.Globalization
 @{
     ViewData["Title"] = "Yemek Menüsü";
@@ -12,7 +12,7 @@
 
 <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
-        <li class="breadcrumb-item"><a asp-page="/Yonetim/Index">Yönetim Paneli</a></li>
+        <li class="breadcrumb-item"><a asp-page="/Index">Yönetim Paneli</a></li>
         <li class="breadcrumb-item active" aria-current="page">Yemek Menüsü</li>
     </ol>
 </nav>
@@ -139,7 +139,7 @@
                 <button type="submit" class="btn btn-primary">
                     <i class="bi bi-check-lg"></i> Seçili günleri kaydet
                 </button>
-                <a asp-page="/Yonetim/YemekMenusu" class="btn btn-outline-secondary">Vazgeç</a>
+                <a asp-page="/YemekMenusu" class="btn btn-outline-secondary">Vazgeç</a>
             </div>
             <p class="menu-yukleme-not">Uyarılı satırlar işaretsiz gelir; doğru olduklarından eminseniz işaretleyip kaydedebilirsiniz.</p>
         </form>

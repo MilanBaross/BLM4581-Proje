@@ -1,5 +1,5 @@
 @page
-@model KampusPortali.Pages.Yonetim.IndexModel
+@model KampusPortali.Areas.Yonetim.Pages.IndexModel
 @{
     ViewData["Title"] = "Yönetim Paneli";
 }
@@ -10,7 +10,7 @@
 </div>
 
 <div class="yonetim-kartlari">
-    <a asp-page="/Yonetim/Duyurular" class="modul-karti">
+    <a asp-page="/Duyurular" class="modul-karti">
         <span class="modul-ikon"><i class="bi bi-megaphone"></i></span>
         <span class="modul-metin">
             <span class="modul-baslik">Duyuru Yönetimi</span>
@@ -19,7 +19,7 @@
         <i class="bi bi-chevron-right modul-ok"></i>
     </a>
 
-    <a asp-page="/Yonetim/Sinavlar" class="modul-karti">
+    <a asp-page="/Sinavlar" class="modul-karti">
         <span class="modul-ikon"><i class="bi bi-journal-check"></i></span>
         <span class="modul-metin">
             <span class="modul-baslik">Sınav Takvimi</span>
@@ -28,7 +28,7 @@
         <i class="bi bi-chevron-right modul-ok"></i>
     </a>
 
-    <a asp-page="/Yonetim/YemekMenusu" class="modul-karti">
+    <a asp-page="/YemekMenusu" class="modul-karti">
         <span class="modul-ikon"><i class="bi bi-egg-fried"></i></span>
         <span class="modul-metin">
             <span class="modul-baslik">Yemek Menüsü</span>
@@ -37,7 +37,7 @@
         <i class="bi bi-chevron-right modul-ok"></i>
     </a>
 
-    <a asp-page="/Yonetim/Kantin" class="modul-karti">
+    <a asp-page="/Kantin" class="modul-karti">
         <span class="modul-ikon"><i class="bi bi-shop"></i></span>
         <span class="modul-metin">
             <span class="modul-baslik">Kantin Menüsü</span>
