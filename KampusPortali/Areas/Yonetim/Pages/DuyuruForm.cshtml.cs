@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
-namespace KampusPortali.Pages.Yonetim
+namespace KampusPortali.Areas.Yonetim.Pages
 {
     // Ekleme ve düzenleme için ortak form: ?id= varsa düzenleme, yoksa ekleme.
     public class DuyuruFormModel : PageModel
@@ -92,7 +92,7 @@ namespace KampusPortali.Pages.Yonetim
             await _context.SaveChangesAsync();
 
             TempData["Bilgi"] = "Duyuru kaydedildi.";
-            return RedirectToPage("/Yonetim/Duyurular");
+            return RedirectToPage("/Duyurular");
         }
     }
 }

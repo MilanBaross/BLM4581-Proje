@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
 
-namespace KampusPortali.Pages.Yonetim
+namespace KampusPortali.Areas.Yonetim.Pages
 {
     public class IndexModel : PageModel
     {

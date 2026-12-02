@@ -43,7 +43,8 @@ builder.Services.AddAuthorization(options =>
 
 builder.Services.AddRazorPages(options =>
 {
-    options.Conventions.AuthorizeFolder("/Yonetim", "SadeceYonetici");
+    // Yonetim alanındaki tüm sayfalar sadece yöneticilere açık.
+    options.Conventions.AuthorizeAreaFolder("Yonetim", "/", "SadeceYonetici");
     options.Conventions.AuthorizeFolder("/Kampus");
 });
 

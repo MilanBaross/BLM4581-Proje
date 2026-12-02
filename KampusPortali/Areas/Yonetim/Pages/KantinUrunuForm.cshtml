@@ -1,5 +1,5 @@
 @page
-@model KampusPortali.Pages.Yonetim.KantinUrunuFormModel
+@model KampusPortali.Areas.Yonetim.Pages.KantinUrunuFormModel
 @{
     var baslik = Model.DuzenlemeMi ? "Ürünü Düzenle" : "Ürün Ekle";
     ViewData["Title"] = baslik;
@@ -7,8 +7,8 @@
 
 <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
-        <li class="breadcrumb-item"><a asp-page="/Yonetim/Index">Yönetim Paneli</a></li>
-        <li class="breadcrumb-item"><a asp-page="/Yonetim/Kantin" asp-route-mekan="@Model.Girdi.MekanId">Kantin Menüsü</a></li>
+        <li class="breadcrumb-item"><a asp-page="/Index">Yönetim Paneli</a></li>
+        <li class="breadcrumb-item"><a asp-page="/Kantin" asp-route-mekan="@Model.Girdi.MekanId">Kantin Menüsü</a></li>
         <li class="breadcrumb-item active" aria-current="page">@baslik</li>
     </ol>
 </nav>
@@ -77,7 +77,7 @@
                         <button type="submit" class="btn btn-primary">
                             <i class="bi bi-check-lg"></i> @(Model.DuzenlemeMi ? "Kaydet" : "Ürünü Ekle")
                         </button>
-                        <a asp-page="/Yonetim/Kantin" asp-route-mekan="@Model.Girdi.MekanId" class="btn btn-outline-secondary">Vazgeç</a>
+                        <a asp-page="/Kantin" asp-route-mekan="@Model.Girdi.MekanId" class="btn btn-outline-secondary">Vazgeç</a>
                     </div>
                 </form>
             }

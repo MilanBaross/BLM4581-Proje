@@ -1,5 +1,5 @@
 @page
-@model KampusPortali.Pages.Yonetim.KantinModel
+@model KampusPortali.Areas.Yonetim.Pages.KantinModel
 @using System.Globalization
 @{
     ViewData["Title"] = "Kantin Menüsü";
@@ -9,7 +9,7 @@
 
 <nav aria-label="breadcrumb">
     <ol class="breadcrumb">
-        <li class="breadcrumb-item"><a asp-page="/Yonetim/Index">Yönetim Paneli</a></li>
+        <li class="breadcrumb-item"><a asp-page="/Index">Yönetim Paneli</a></li>
         <li class="breadcrumb-item active" aria-current="page">Kantin Menüsü</li>
     </ol>
 </nav>
@@ -21,7 +21,7 @@
     </div>
     @if (Model.SeciliKantin != null)
     {
-        <a asp-page="/Yonetim/KantinUrunuForm" asp-route-mekan="@Model.SeciliKantin.Id" class="btn btn-primary">
+        <a asp-page="/KantinUrunuForm" asp-route-mekan="@Model.SeciliKantin.Id" class="btn btn-primary">
             <i class="bi bi-plus-lg"></i> Ürün Ekle
         </a>
     }
@@ -42,7 +42,7 @@ else
         <nav class="harita-filtre mb-3" aria-label="Kantin">
             @foreach (var kantin in Model.Kantinler)
             {
-                <a asp-page="/Yonetim/Kantin" asp-route-mekan="@kantin.Id"
+                <a asp-page="/Kantin" asp-route-mekan="@kantin.Id"
                    class="filtre-dugme @(kantin.Id == Model.SeciliKantin.Id ? "aktif" : "")">
                     @kantin.Ad
                 </a>
@@ -97,7 +97,7 @@ else
                                     </form>
                                 </td>
                                 <td class="text-end text-nowrap">
-                                    <a asp-page="/Yonetim/KantinUrunuForm" asp-route-id="@urun.Id" class="btn btn-sm btn-outline-secondary">
+                                    <a asp-page="/KantinUrunuForm" asp-route-id="@urun.Id" class="btn btn-sm btn-outline-secondary">
                                         <i class="bi bi-pencil"></i> Düzenle
                                     </a>
                                     <button type="button" class="btn btn-sm btn-outline-danger"

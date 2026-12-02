@@ -1,0 +1,102 @@
+@page
+@model KampusPortali.Areas.Yonetim.Pages.EtkinlikFormModel
+@{
+    var baslik = Model.DuzenlemeMi ? "Etkinliği Düzenle" : "Etkinlik Ekle";
+    ViewData["Title"] = baslik;
+}
+
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-page="/Index">Yönetim Paneli</a></li>
+        <li class="breadcrumb-item"><a asp-page="/Etkinlikler">Etkinlik Yönetimi</a></li>
+        <li class="breadcrumb-item active" aria-current="page">@baslik</li>
+    </ol>
+</nav>
+
+<div class="sayfa-baslik">
+    <h1>@baslik</h1>
+    <p>Etkinliğin adını, düzenleyen topluluğu, zamanını ve yerini girin. Bina seçerseniz öğrenciler etkinliğin yerini haritada görebilir.</p>
+</div>
+
+<div class="row">
+    <div class="col-12 col-lg-8">
+        <div class="panel-kart">
+            <form method="post" asp-route-id="@Model.Id">
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger py-2" role="alert"></div>
+
+                <div class="row g-3">
+                    <div class="col-12">
+                        <label asp-for="Girdi.Baslik" class="form-label"></label>
+                        <div class="ikonlu-girdi">
+                            <i class="bi bi-type"></i>
+                            <input asp-for="Girdi.Baslik" class="form-control" placeholder="Örn: Git ve GitHub Semineri" />
+                        </div>
+                        <span asp-validation-for="Girdi.Baslik" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <label asp-for="Girdi.ToplulukAdi" class="form-label"></label>
+                        <div class="ikonlu-girdi">
+                            <i class="bi bi-people"></i>
+                            <input asp-for="Girdi.ToplulukAdi" class="form-control" list="toplulukListesi" placeholder="Örn: Yazılım Topluluğu" />
+                        </div>
+                        <datalist id="toplulukListesi">
+                            @foreach (var topluluk in Model.Topluluklar)
+                            {
+                                <option value="@topluluk"></option>
+                            }
+                        </datalist>
+                        <span asp-validation-for="Girdi.ToplulukAdi" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-7 col-md-3">
+                        <label asp-for="Girdi.Tarih" class="form-label"></label>
+                        <input asp-for="Girdi.Tarih" type="date" class="form-control" />
+                        <span asp-validation-for="Girdi.Tarih" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-5 col-md-3">
+                        <label asp-for="Girdi.Saat" class="form-label"></label>
+                        <input asp-for="Girdi.Saat" type="time" class="form-control" />
+                        <span asp-validation-for="Girdi.Saat" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <label asp-for="Girdi.MekanId" class="form-label"></label>
+                        <select asp-for="Girdi.MekanId" asp-items="Model.MekanSecenekleri" class="form-select">
+                            <option value="">Haritada gösterme</option>
+                        </select>
+                        <span asp-validation-for="Girdi.MekanId" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <label asp-for="Girdi.Konum" class="form-label"></label>
+                        <div class="ikonlu-girdi">
+                            <i class="bi bi-geo-alt"></i>
+                            <input asp-for="Girdi.Konum" class="form-control" placeholder="Boş bırakılırsa binanın adı yazılır" />
+                        </div>
+                        <span asp-validation-for="Girdi.Konum" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-12">
+                        <label asp-for="Girdi.Aciklama" class="form-label"></label>
+                        <textarea asp-for="Girdi.Aciklama" class="form-control" rows="5"
+                                  placeholder="Etkinlikte neler olacak, kimler katılabilir..."></textarea>
+                        <span asp-validation-for="Girdi.Aciklama" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="d-flex flex-wrap gap-2 mt-4">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="bi bi-check-lg"></i> @(Model.DuzenlemeMi ? "Kaydet" : "Etkinliği Ekle")
+                    </button>
+                    <a asp-page="/Etkinlikler" class="btn btn-outline-secondary">Vazgeç</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

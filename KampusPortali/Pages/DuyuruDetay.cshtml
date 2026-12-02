@@ -12,7 +12,7 @@
         <li class="breadcrumb-item"><a asp-page="/Index">Ana Sayfa</a></li>
         @if (Model.YoneticiMi)
         {
-            <li class="breadcrumb-item"><a asp-page="/Yonetim/Duyurular">Duyurular</a></li>
+            <li class="breadcrumb-item"><a asp-area="Yonetim" asp-page="/Duyurular">Duyurular</a></li>
         }
         <li class="breadcrumb-item active" aria-current="page">Duyuru Detayı</li>
     </ol>
@@ -33,7 +33,7 @@
     @if (Model.YoneticiMi)
     {
         <div class="d-flex gap-2">
-            <a asp-page="/Yonetim/DuyuruForm" asp-route-id="@duyuru.Id" class="btn btn-outline-secondary">
+            <a asp-area="Yonetim" asp-page="/DuyuruForm" asp-route-id="@duyuru.Id" class="btn btn-outline-secondary">
                 <i class="bi bi-pencil"></i> Düzenle
             </a>
             <button type="button" class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#silOnayi">
@@ -57,7 +57,7 @@
     </dl>
 </div>
 
-<a asp-page="@(Model.YoneticiMi ? "/Yonetim/Duyurular" : "/Index")" class="btn btn-link px-0 mt-3 text-decoration-none">
+<a asp-area="@(Model.YoneticiMi ? "Yonetim" : "")" asp-page="@(Model.YoneticiMi ? "/Duyurular" : "/Index")" class="btn btn-link px-0 mt-3 text-decoration-none">
     <i class="bi bi-arrow-left"></i> @(Model.YoneticiMi ? "Duyurulara dön" : "Ana sayfaya dön")
 </a>
 
@@ -75,7 +75,7 @@
                 </div>
                 <div class="modal-footer">
                     <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Vazgeç</button>
-                    <form method="post" asp-page="/Yonetim/Duyurular" asp-page-handler="Sil">
+                    <form method="post" asp-area="Yonetim" asp-page="/Duyurular" asp-page-handler="Sil">
                         <input type="hidden" name="id" value="@duyuru.Id" />
                         <button type="submit" class="btn btn-danger">
                             <i class="bi bi-trash"></i> Sil
