@@ -1233,6 +1233,36 @@ namespace KampusPortali.Migrations
                             MekanId = 12,
                             Tarih = new DateTime(2026, 12, 23, 14, 0, 0, 0, DateTimeKind.Utc),
                             ToplulukAdi = "Öğrenci Konseyi"
+                        },
+                        new
+                        {
+                            Id = 10,
+                            Aciklama = "Yılın ilk turnuvası: 6 tur, 10+5 tempo. Başlangıç seviyesindeki oyuncular için ayrı grup açılacak.",
+                            Baslik = "Yeni Yıl Satranç Kupası",
+                            Konum = "Point Cafe",
+                            MekanId = 12,
+                            Tarih = new DateTime(2027, 1, 6, 11, 0, 0, 0, DateTimeKind.Utc),
+                            ToplulukAdi = "Satranç Kulübü"
+                        },
+                        new
+                        {
+                            Id = 11,
+                            Aciklama = "Bu dönem geliştirilen web ve mobil projeler stantlarda tanıtılıyor. Projeni sergilemek istersen topluluğa yaz.",
+                            Baslik = "Dönem Projeleri Sergisi",
+                            Konum = "Bilgisayar Mühendisliği Bölümü",
+                            MekanId = 2,
+                            Tarih = new DateTime(2027, 1, 13, 10, 0, 0, 0, DateTimeKind.Utc),
+                            ToplulukAdi = "Yazılım Topluluğu"
+                        },
+                        new
+                        {
+                            Id = 12,
+                            Aciklama = "Şubat tatilindeki kış kampının programı, ekipman listesi ve kayıt bilgileri anlatılacak.",
+                            Baslik = "Kış Kampı Tanıtım Toplantısı",
+                            Konum = "Spor Bilimleri Fakültesi",
+                            MekanId = 11,
+                            Tarih = new DateTime(2027, 1, 20, 12, 30, 0, 0, DateTimeKind.Utc),
+                            ToplulukAdi = "Dağcılık Kulübü"
                         });
                 });
 
