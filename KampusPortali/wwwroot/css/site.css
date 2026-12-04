@@ -2090,3 +2090,144 @@ a.cizelge-ders:hover {
   color: var(--yazi-soluk);
   font-size: 0.78rem;
 }
+
+.etkinlik-arac-cubugu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.etkinlik-topluluk-secimi .form-select {
+  min-width: 220px;
+  border-color: var(--kenar);
+}
+
+.etkinlik-karti {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--kenar);
+  border-radius: var(--kose);
+  background: var(--yuzey);
+  color: var(--yazi);
+  text-decoration: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.etkinlik-karti:hover {
+  border-color: var(--vurgu);
+  box-shadow: 0 4px 14px rgba(14, 74, 135, 0.08);
+  color: var(--yazi);
+}
+
+.etkinlik-karti.gecmis {
+  opacity: 0.7;
+}
+
+.etkinlik-karti-ust {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.etkinlik-karti-zaman {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.82rem;
+  color: var(--yazi-soluk);
+  line-height: 1.3;
+}
+
+.etkinlik-karti-saat {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--yazi);
+}
+
+.etkinlik-topluluk {
+  align-self: flex-start;
+  margin-bottom: 0.4rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: var(--vurgu-acik);
+  color: var(--vurgu);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.etkinlik-karti-baslik {
+  margin-bottom: 0.35rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.etkinlik-karti-metin {
+  display: -webkit-box;
+  margin-bottom: 0.75rem;
+  overflow: hidden;
+  font-size: 0.85rem;
+  color: var(--yazi-soluk);
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.etkinlik-karti-konum {
+  margin-top: auto;
+  font-size: 0.82rem;
+  color: var(--yazi-soluk);
+}
+
+.etkinlik-detay {
+  padding: 1.75rem;
+}
+
+.etkinlik-detay-baslik {
+  margin-bottom: 1.25rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.etkinlik-detay-bilgi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  padding: 1rem 1.25rem;
+  border-radius: 6px;
+  background: var(--arka);
+}
+
+.etkinlik-detay-bilgi dt {
+  margin-bottom: 0.2rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--yazi-soluk);
+}
+
+.etkinlik-detay-bilgi dd {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.etkinlik-detay-aciklama {
+  margin: 0;
+  white-space: pre-line;
+  line-height: 1.6;
+}
+
+@media (max-width: 575.98px) {
+  .etkinlik-topluluk-secimi,
+  .etkinlik-topluluk-secimi .form-select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .etkinlik-detay {
+    padding: 1.25rem;
+  }
+}
