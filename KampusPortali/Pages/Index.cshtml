@@ -1,6 +1,7 @@
 @page
 @model IndexModel
 @using System.Globalization
+@using KampusPortali.Yardimcilar
 @{
     ViewData["Title"] = "Ana Sayfa";
     var tr = new CultureInfo("tr-TR");
@@ -78,6 +79,46 @@
                         <div class="duyuru-bilgi">
                             @(duyuru.Yazar != null ? $"{duyuru.Yazar.Ad} {duyuru.Yazar.Soyad}" : "Yönetim")
                             &middot; @tarih.ToString("d MMMM yyyy, HH:mm", tr)
+                        </div>
+                    </div>
+                    <i class="bi bi-chevron-right align-self-center text-secondary ms-auto"></i>
+                </a>
+            }
+        </div>
+    }
+</section>
+
+<section class="bolum">
+    <div class="d-flex align-items-center justify-content-between gap-2">
+        <h2 class="bolum-baslik">Yaklaşan Etkinlikler</h2>
+        <a asp-page="/Kampus/Etkinlikler" class="btn btn-sm btn-outline-primary mb-3">Tümünü gör</a>
+    </div>
+
+    @if (Model.YaklasanEtkinlikler.Count == 0)
+    {
+        <div class="panel-kart bos-durum">
+            <i class="bi bi-calendar-event"></i>
+            <h3>Yaklaşan etkinlik yok</h3>
+            <p class="mb-0">Topluluklar yeni etkinlik paylaştığında burada görünecek.</p>
+        </div>
+    }
+    else
+    {
+        <div class="panel-kart p-0">
+            @foreach (var etkinlik in Model.YaklasanEtkinlikler)
+            {
+                var etkinlikTarihi = TurkiyeSaati.YereleCevir(etkinlik.Tarih);
+                <a asp-page="/Kampus/EtkinlikDetay" asp-route-id="@etkinlik.Id" class="duyuru text-reset text-decoration-none">
+                    <div class="duyuru-tarih">
+                        <span class="duyuru-gun">@etkinlikTarihi.Day</span>
+                        <span class="duyuru-ay">@etkinlikTarihi.ToString("MMM", tr)</span>
+                    </div>
+                    <div class="duyuru-icerik">
+                        <h3 class="duyuru-baslik">@etkinlik.Baslik</h3>
+                        <div class="duyuru-bilgi">
+                            @etkinlik.ToplulukAdi
+                            &middot; @etkinlikTarihi.ToString("dddd, HH:mm", tr)
+                            &middot; <i class="bi bi-geo-alt"></i> @etkinlik.Konum
                         </div>
                     </div>
                     <i class="bi bi-chevron-right align-self-center text-secondary ms-auto"></i>

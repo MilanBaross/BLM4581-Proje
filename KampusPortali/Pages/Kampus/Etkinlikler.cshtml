@@ -1,7 +1,105 @@
 @page
+@model KampusPortali.Pages.Kampus.EtkinliklerModel
+@using System.Globalization
+@using KampusPortali.Yardimcilar
 @{
     var modul = Moduller.Etkinlikler;
     ViewData["Title"] = modul.Baslik;
+    var tr = new CultureInfo("tr-TR");
 }
 
-<partial name="_ModulIskeleti" model="modul" />
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-page="/Index">Ana Sayfa</a></li>
+        <li class="breadcrumb-item active" aria-current="page">@modul.Baslik</li>
+    </ol>
+</nav>
+
+<div class="modul-ust">
+    <span class="modul-ust-ikon"><i class="bi @modul.Ikon"></i></span>
+    <div>
+        <h1>@modul.Baslik</h1>
+        <p class="mb-0">@modul.Aciklama</p>
+    </div>
+</div>
+
+@if (User.IsInRole(Roller.Yonetici))
+{
+    <div class="d-flex justify-content-end mb-2">
+        <a asp-area="Yonetim" asp-page="/Etkinlikler" class="btn btn-sm btn-outline-primary">
+            <i class="bi bi-gear"></i> Yönet
+        </a>
+    </div>
+}
+
+<div class="etkinlik-arac-cubugu">
+    <div class="harita-filtre mb-0" role="group" aria-label="Zaman filtresi">
+        <a asp-page="/Kampus/Etkinlikler" asp-route-topluluk="@Model.Topluluk"
+           class="filtre-dugme @(!Model.Gecmis ? "aktif" : "")" aria-current="@(!Model.Gecmis ? "true" : null)">Yaklaşan</a>
+        <a asp-page="/Kampus/Etkinlikler" asp-route-gecmis="true" asp-route-topluluk="@Model.Topluluk"
+           class="filtre-dugme @(Model.Gecmis ? "aktif" : "")" aria-current="@(Model.Gecmis ? "true" : null)">Geçmiş</a>
+    </div>
+
+    <form method="get" class="etkinlik-topluluk-secimi" id="toplulukFormu">
+        @if (Model.Gecmis)
+        {
+            <input type="hidden" name="gecmis" value="true" />
+        }
+        <select name="topluluk" class="form-select form-select-sm" aria-label="Topluluk seçimi">
+            <option value="">Tüm topluluklar</option>
+            @foreach (var topluluk in Model.Topluluklar)
+            {
+                <option value="@topluluk" selected="@(topluluk == Model.Topluluk)">@topluluk</option>
+            }
+        </select>
+    </form>
+</div>
+
+@if (Model.Etkinlikler.Count == 0)
+{
+    <div class="panel-kart bos-durum">
+        <i class="bi bi-calendar-x"></i>
+        <h3>@(Model.Gecmis ? "Geçmiş etkinlik yok" : "Yaklaşan etkinlik yok")</h3>
+        <p class="mb-0">
+            @(Model.Topluluk != null
+                ? $"{Model.Topluluk} için bu listede etkinlik bulunamadı."
+                : "Topluluklar yeni etkinlik paylaştığında burada görünecek.")
+        </p>
+    </div>
+}
+else
+{
+    <div class="row g-3">
+        @foreach (var etkinlik in Model.Etkinlikler)
+        {
+            var tarih = TurkiyeSaati.YereleCevir(etkinlik.Tarih);
+            <div class="col-12 col-md-6 col-lg-4">
+                <a asp-page="/Kampus/EtkinlikDetay" asp-route-id="@etkinlik.Id"
+                   class="etkinlik-karti @(Model.Gecmis ? "gecmis" : "")">
+                    <div class="etkinlik-karti-ust">
+                        <div class="duyuru-tarih">
+                            <span class="duyuru-gun">@tarih.Day</span>
+                            <span class="duyuru-ay">@tarih.ToString("MMM", tr)</span>
+                        </div>
+                        <div class="etkinlik-karti-zaman">
+                            <span>@tarih.ToString("dddd", tr)</span>
+                            <span class="etkinlik-karti-saat">@tarih.ToString("HH:mm")</span>
+                        </div>
+                    </div>
+                    <span class="etkinlik-topluluk">@etkinlik.ToplulukAdi</span>
+                    <h3 class="etkinlik-karti-baslik">@etkinlik.Baslik</h3>
+                    <p class="etkinlik-karti-metin">@etkinlik.Aciklama</p>
+                    <span class="etkinlik-karti-konum"><i class="bi bi-geo-alt"></i> @etkinlik.Konum</span>
+                </a>
+            </div>
+        }
+    </div>
+}
+
+@section Scripts {
+    <script>
+        document.querySelector("#toplulukFormu select").addEventListener("change", function () {
+            document.getElementById("toplulukFormu").submit();
+        });
+    </script>
+}

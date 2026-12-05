@@ -1,0 +1,67 @@
+@page "{id:int}"
+@model KampusPortali.Pages.Kampus.EtkinlikDetayModel
+@using System.Globalization
+@using KampusPortali.Yardimcilar
+@{
+    var etkinlik = Model.Etkinlik;
+    ViewData["Title"] = etkinlik.Baslik;
+    var tr = new CultureInfo("tr-TR");
+    var tarih = TurkiyeSaati.YereleCevir(etkinlik.Tarih);
+}
+
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-page="/Index">Ana Sayfa</a></li>
+        <li class="breadcrumb-item"><a asp-page="/Kampus/Etkinlikler">Etkinlikler</a></li>
+        <li class="breadcrumb-item active" aria-current="page">@etkinlik.Baslik</li>
+    </ol>
+</nav>
+
+<div class="row">
+    <div class="col-12 col-lg-8">
+        <article class="panel-kart etkinlik-detay">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                <span class="etkinlik-topluluk mb-0">@etkinlik.ToplulukAdi</span>
+                @if (Model.GectiMi)
+                {
+                    <span class="badge rozet-kullanici">Geçti</span>
+                }
+            </div>
+
+            <h1 class="etkinlik-detay-baslik">@etkinlik.Baslik</h1>
+
+            <dl class="etkinlik-detay-bilgi">
+                <div>
+                    <dt><i class="bi bi-calendar-event"></i> Tarih</dt>
+                    <dd>@tarih.ToString("d MMMM yyyy, dddd", tr)</dd>
+                </div>
+                <div>
+                    <dt><i class="bi bi-clock"></i> Saat</dt>
+                    <dd>@tarih.ToString("HH:mm")</dd>
+                </div>
+                <div>
+                    <dt><i class="bi bi-geo-alt"></i> Konum</dt>
+                    <dd>
+                        @etkinlik.Konum
+                        @if (etkinlik.Mekan != null && etkinlik.Mekan.Ad != etkinlik.Konum)
+                        {
+                            <span class="text-secondary">· @etkinlik.Mekan.Ad</span>
+                        }
+                    </dd>
+                </div>
+            </dl>
+
+            <p class="etkinlik-detay-aciklama">@etkinlik.Aciklama</p>
+
+            <div class="d-flex flex-wrap gap-2 mt-4">
+                @if (etkinlik.MekanId != null)
+                {
+                    <a asp-page="/Kampus/Harita" asp-route-mekan="@etkinlik.MekanId" class="btn btn-primary">
+                        <i class="bi bi-geo-alt"></i> Haritada göster
+                    </a>
+                }
+                <a asp-page="/Kampus/Etkinlikler" class="btn btn-outline-secondary">Tüm etkinlikler</a>
+            </div>
+        </article>
+    </div>
+</div>
