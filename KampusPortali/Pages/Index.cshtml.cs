@@ -20,6 +20,8 @@ public class IndexModel : PageModel
 
     public List<Duyuru> Duyurular { get; set; } = new();
 
+    public List<Etkinlik> YaklasanEtkinlikler { get; set; } = new();
+
     public string Ad { get; set; } = string.Empty;
 
     public async Task<IActionResult> OnGetAsync()
@@ -37,6 +39,14 @@ public class IndexModel : PageModel
             .OrderByDescending(d => d.OnemliMi)
             .ThenByDescending(d => d.YayinTarihi)
             .Take(10)
+            .ToListAsync();
+
+        var simdi = DateTime.UtcNow;
+        YaklasanEtkinlikler = await _context.Etkinlikler
+            .AsNoTracking()
+            .Where(e => e.Tarih >= simdi)
+            .OrderBy(e => e.Tarih)
+            .Take(3)
             .ToListAsync();
 
         return Page();
