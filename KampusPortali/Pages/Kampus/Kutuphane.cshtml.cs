@@ -85,7 +85,7 @@ namespace KampusPortali.Pages.Kampus
             }
 
             var masa = await _context.KutuphaneMasalari.FindAsync(masaId);
-            if (masa == null)
+            if (masa == null || !masa.AktifMi)
             {
                 ModelState.AddModelError(string.Empty, "Lütfen bir masa seçin.");
                 await YukleAsync();
@@ -244,6 +244,7 @@ namespace KampusPortali.Pages.Kampus
         private async Task YukleAsync()
         {
             Masalar = await _context.KutuphaneMasalari
+                .Where(m => m.AktifMi)
                 .OrderBy(m => m.Kat)
                 .ThenBy(m => m.MasaNo)
                 .ToListAsync();
@@ -252,7 +253,7 @@ namespace KampusPortali.Pages.Kampus
 
             var simdiUtc = DateTime.UtcNow;
             var simdiDolu = await _context.MasaRezervasyonlari
-                .Where(r => !r.IptalEdildiMi && r.Baslangic <= simdiUtc && r.Bitis > simdiUtc)
+                .Where(r => !r.IptalEdildiMi && r.Baslangic <= simdiUtc && r.Bitis > simdiUtc && r.Masa!.AktifMi)
                 .Select(r => r.MasaId)
                 .Distinct()
                 .ToListAsync();
@@ -272,7 +273,7 @@ namespace KampusPortali.Pages.Kampus
             var (baslangicUtc, bitisUtc) = AraligiUtcAl();
 
             DoluMasalar = (await _context.MasaRezervasyonlari
-                .Where(r => !r.IptalEdildiMi && r.Baslangic < bitisUtc && r.Bitis > baslangicUtc)
+                .Where(r => !r.IptalEdildiMi && r.Baslangic < bitisUtc && r.Bitis > baslangicUtc && r.Masa!.AktifMi)
                 .Select(r => r.MasaId)
                 .ToListAsync())
                 .ToHashSet();
