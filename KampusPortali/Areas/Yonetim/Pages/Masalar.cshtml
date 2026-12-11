@@ -1,0 +1,139 @@
+@page
+@model KampusPortali.Areas.Yonetim.Pages.MasalarModel
+@{
+    ViewData["Title"] = "Kütüphane Masaları";
+}
+
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-page="/Index">Yönetim Paneli</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Kütüphane Masaları</li>
+    </ol>
+</nav>
+
+<div class="sayfa-baslik d-flex flex-wrap align-items-start justify-content-between gap-3">
+    <div>
+        <h1>Kütüphane Masaları</h1>
+        <p>Masaları ekleyin, düzenleyin ya da geçici olarak kapatın. Kapalı masalar öğrencinin Kütüphane sayfasında görünmez.</p>
+    </div>
+    <a asp-page="/MasaForm" class="btn btn-primary">
+        <i class="bi bi-plus-lg"></i> Masa Ekle
+    </a>
+</div>
+
+@if (Model.Katlar.Count == 0)
+{
+    <div class="panel-kart bos-durum">
+        <i class="bi bi-book"></i>
+        <h3>Henüz masa yok</h3>
+        <p class="mb-0">"Masa Ekle" ile ilk masayı ekleyin.</p>
+    </div>
+}
+else
+{
+    <section class="bolum">
+        <h2 class="bolum-baslik">Kat Bazında Durum</h2>
+        <div class="row g-3">
+            @foreach (var ozet in Model.Ozetler)
+            {
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="panel-kart masa-ozet">
+                        <h3 class="masa-ozet-baslik">@MasalarModel.KatAdi(ozet.Kat)</h3>
+                        <dl class="masa-ozet-sayilar">
+                            <div>
+                                <dt>Açık</dt>
+                                <dd>@ozet.Acik</dd>
+                            </div>
+                            <div>
+                                <dt>Kapalı</dt>
+                                <dd>@ozet.Kapali</dd>
+                            </div>
+                            <div>
+                                <dt>Şu an dolu</dt>
+                                <dd>@ozet.SimdiDolu</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            }
+        </div>
+    </section>
+
+    @foreach (var kat in Model.Katlar)
+    {
+        <section class="bolum">
+            <h2 class="bolum-baslik">@MasalarModel.KatAdi(kat.Key)</h2>
+            <div class="panel-kart p-0 table-responsive">
+                <table class="table align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th scope="col">Masa No</th>
+                            <th scope="col">Kapasite</th>
+                            <th scope="col">Priz</th>
+                            <th scope="col">Durum</th>
+                            <th scope="col"><span class="visually-hidden">İşlem</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var masa in kat)
+                        {
+                            Model.IleriRezervasyonlar.TryGetValue(masa.Id, out var ileriRezervasyon);
+                            <tr class="@(masa.AktifMi ? "" : "masa-kapali")">
+                                <td class="fw-semibold">@masa.MasaNo</td>
+                                <td>@masa.Kapasite kişilik</td>
+                                <td>
+                                    @if (masa.PrizVarMi)
+                                    {
+                                        <span><i class="bi bi-plug"></i> Var</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-secondary">Yok</span>
+                                    }
+                                </td>
+                                <td>
+                                    @if (!masa.AktifMi)
+                                    {
+                                        <span class="badge text-bg-secondary">Kapalı</span>
+                                        if (ileriRezervasyon > 0)
+                                        {
+                                            <span class="masa-uyari"><i class="bi bi-exclamation-triangle"></i> @ileriRezervasyon ileri tarihli rezervasyon var</span>
+                                        }
+                                    }
+                                    else if (Model.SimdiDoluMasalar.Contains(masa.Id))
+                                    {
+                                        <span class="badge rozet-onemli">Şu an dolu</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge rozet-yonetici">Açık</span>
+                                    }
+                                </td>
+                                <td class="text-end text-nowrap">
+                                    <a asp-page="/MasaForm" asp-route-id="@masa.Id" class="btn btn-sm btn-outline-secondary">
+                                        <i class="bi bi-pencil"></i> Düzenle
+                                    </a>
+                                    <form method="post" asp-page-handler="Durum" asp-route-id="@masa.Id" class="d-inline">
+                                        @if (masa.AktifMi)
+                                        {
+                                            <button type="submit" class="btn btn-sm btn-outline-danger"
+                                                    title="@(ileriRezervasyon > 0 ? $"Bu masada {ileriRezervasyon} ileri tarihli rezervasyon var" : "Masayı kapat")">
+                                                <i class="bi bi-slash-circle"></i> Kapat
+                                            </button>
+                                        }
+                                        else
+                                        {
+                                            <button type="submit" class="btn btn-sm btn-outline-primary">
+                                                <i class="bi bi-check-circle"></i> Aç
+                                            </button>
+                                        }
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    }
+}
