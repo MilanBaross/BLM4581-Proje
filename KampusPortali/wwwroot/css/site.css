@@ -2231,3 +2231,48 @@ a.cizelge-ders:hover {
     padding: 1.25rem;
   }
 }
+
+.ders-tablosu {
+  font-size: 0.9rem;
+}
+
+.masa-ozet {
+  height: 100%;
+}
+
+.masa-ozet-baslik {
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.masa-ozet-sayilar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.masa-ozet-sayilar dt {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--yazi-soluk);
+}
+
+.masa-ozet-sayilar dd {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--vurgu);
+}
+
+tr.masa-kapali td {
+  color: var(--yazi-soluk);
+}
+
+.masa-uyari {
+  display: block;
+  margin-top: 0.3rem;
+  color: #9a3412;
+  font-size: 0.8rem;
+}

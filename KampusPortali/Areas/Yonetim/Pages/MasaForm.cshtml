@@ -1,0 +1,79 @@
+@page
+@model KampusPortali.Areas.Yonetim.Pages.MasaFormModel
+@{
+    var baslik = Model.DuzenlemeMi ? "Masayı Düzenle" : "Masa Ekle";
+    ViewData["Title"] = baslik;
+}
+
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-page="/Index">Yönetim Paneli</a></li>
+        <li class="breadcrumb-item"><a asp-page="/Masalar">Kütüphane Masaları</a></li>
+        <li class="breadcrumb-item active" aria-current="page">@baslik</li>
+    </ol>
+</nav>
+
+<div class="sayfa-baslik">
+    <h1>@baslik</h1>
+    <p>Masanın numarasını, katını ve özelliklerini girin. Masa numarası her masada farklı olmalıdır.</p>
+</div>
+
+<div class="row">
+    <div class="col-12 col-lg-8">
+        <div class="panel-kart">
+            <form method="post" asp-route-id="@Model.Id">
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger py-2" role="alert"></div>
+
+                <div class="row g-3">
+                    <div class="col-12 col-md-4">
+                        <label asp-for="Girdi.MasaNo" class="form-label"></label>
+                        <input asp-for="Girdi.MasaNo" class="form-control text-uppercase" placeholder="Örn: Z-13" />
+                        <span asp-validation-for="Girdi.MasaNo" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <label asp-for="Girdi.Kat" class="form-label"></label>
+                        <input asp-for="Girdi.Kat" type="number" min="-2" max="10" class="form-control" />
+                        <div class="form-text">Zemin kat için 0 yazın.</div>
+                        <span asp-validation-for="Girdi.Kat" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <label asp-for="Girdi.Kapasite" class="form-label"></label>
+                        <input asp-for="Girdi.Kapasite" type="number" min="1" max="12" class="form-control" />
+                        <span asp-validation-for="Girdi.Kapasite" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="form-check my-3">
+                    <input asp-for="Girdi.PrizVarMi" class="form-check-input" />
+                    <label asp-for="Girdi.PrizVarMi" class="form-check-label"></label>
+                </div>
+
+                <div class="form-check form-switch mb-2">
+                    <input asp-for="Girdi.AktifMi" class="form-check-input" role="switch" />
+                    <label asp-for="Girdi.AktifMi" class="form-check-label">Kullanımda (kapalıysa öğrenciler bu masayı görmez)</label>
+                </div>
+
+                @if (Model.IleriRezervasyon > 0)
+                {
+                    <div class="alert alert-warning py-2 small d-flex align-items-center gap-2" role="alert">
+                        <i class="bi bi-exclamation-triangle"></i>
+                        <span>Bu masada @Model.IleriRezervasyon ileri tarihli rezervasyon var. Masayı kapatırsanız rezervasyonlar silinmez, öğrencilere haber verin.</span>
+                    </div>
+                }
+
+                <div class="d-flex flex-wrap gap-2 mt-4">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="bi bi-check-lg"></i> @(Model.DuzenlemeMi ? "Kaydet" : "Masayı Ekle")
+                    </button>
+                    <a asp-page="/Masalar" class="btn btn-outline-secondary">Vazgeç</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
