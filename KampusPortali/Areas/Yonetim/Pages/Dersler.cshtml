@@ -1,0 +1,153 @@
+@page
+@model KampusPortali.Areas.Yonetim.Pages.DerslerModel
+@{
+    ViewData["Title"] = "Ders Programı";
+}
+
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-page="/Index">Yönetim Paneli</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Ders Programı</li>
+    </ol>
+</nav>
+
+<div class="sayfa-baslik d-flex flex-wrap align-items-start justify-content-between gap-3">
+    <div>
+        <h1>Ders Programı</h1>
+        <p>Dersleri ekleyin, düzenleyin veya silin. Öğrenciler programlarını Derslik Bulucu'da görür.</p>
+    </div>
+    <a asp-page="/DersForm" class="btn btn-primary">
+        <i class="bi bi-plus-lg"></i> Ders Ekle
+    </a>
+</div>
+
+<form method="get" id="dersFiltresi" class="panel-kart ders-filtre mb-3">
+    <div class="row g-2 align-items-end">
+        <div class="col-12 col-sm-6 col-md-4">
+            <label for="gun" class="form-label">Gün</label>
+            <select id="gun" name="gun" asp-items="Model.GunSecenekleri" class="form-select">
+                <option value="">Tüm günler</option>
+            </select>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4">
+            <label for="derslikId" class="form-label">Derslik</label>
+            <select id="derslikId" name="derslikId" asp-items="Model.DerslikSecenekleri" class="form-select">
+                <option value="">Tüm derslikler</option>
+            </select>
+        </div>
+        <div class="col-12 col-md-4 d-flex align-items-center gap-3">
+            <noscript><button type="submit" class="btn btn-outline-primary">Filtrele</button></noscript>
+            @if (Model.FiltreVarMi)
+            {
+                <a asp-page="/Dersler" class="btn btn-link px-0">Filtreyi temizle</a>
+            }
+            <span class="text-secondary small ms-md-auto">@Model.Dersler.Count / @Model.ToplamDers ders</span>
+        </div>
+    </div>
+</form>
+
+@if (Model.Dersler.Count == 0)
+{
+    <div class="panel-kart bos-durum">
+        <i class="bi bi-calendar-week"></i>
+        <h3>@(Model.FiltreVarMi ? "Bu filtreye uyan ders yok" : "Henüz ders yok")</h3>
+        <p class="mb-0">"Ders Ekle" ile yeni bir ders ekleyebilirsiniz.</p>
+    </div>
+}
+else
+{
+    <div class="panel-kart p-0 table-responsive">
+        <table class="table align-middle mb-0 ders-tablosu">
+            <thead>
+                <tr>
+                    <th scope="col">Gün</th>
+                    <th scope="col">Saat</th>
+                    <th scope="col">Ders</th>
+                    <th scope="col">Grup</th>
+                    <th scope="col">Derslik</th>
+                    <th scope="col">Akademisyen</th>
+                    <th scope="col"><span class="visually-hidden">İşlem</span></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var ders in Model.Dersler)
+                {
+                    var gunAdi = DersFormModel.GunAdi(ders.Gun);
+                    <tr>
+                        <td class="text-nowrap">@gunAdi</td>
+                        <td class="text-nowrap">@ders.BaslangicSaati.ToString("HH:mm")-@ders.BitisSaati.ToString("HH:mm")</td>
+                        <td>
+                            <span class="fw-semibold">@ders.Kod</span>
+                            @if (ders.LabMi)
+                            {
+                                <span class="badge rozet-kullanici ms-1">Lab</span>
+                            }
+                            <span class="d-block small text-secondary">@ders.DersAdi</span>
+                        </td>
+                        <td class="small">@ders.Grup</td>
+                        <td>
+                            @(ders.Derslik?.Ad ?? "-")
+                            @if (ders.Derslik?.Mekan != null)
+                            {
+                                <span class="d-block small text-secondary">@ders.Derslik.Mekan.Ad</span>
+                            }
+                        </td>
+                        <td class="small">
+                            @(ders.Akademisyen != null ? $"{ders.Akademisyen.Unvan} {ders.Akademisyen.Ad} {ders.Akademisyen.Soyad}" : "-")
+                        </td>
+                        <td class="text-end text-nowrap">
+                            <a asp-page="/DersForm" asp-route-id="@ders.Id" class="btn btn-sm btn-outline-secondary">
+                                <i class="bi bi-pencil"></i> Düzenle
+                            </a>
+                            <button type="button" class="btn btn-sm btn-outline-danger"
+                                    data-bs-toggle="modal" data-bs-target="#silOnayi"
+                                    data-id="@ders.Id"
+                                    data-baslik="@ders.Kod @ders.DersAdi (@gunAdi @ders.BaslangicSaati.ToString("HH:mm"))">
+                                <i class="bi bi-trash"></i> Sil
+                            </button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+<div class="modal fade" id="silOnayi" tabindex="-1" aria-labelledby="silOnayiBaslik" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title fs-5" id="silOnayiBaslik">Dersi sil</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                "<span id="silinecekDers"></span>" ders programından kalıcı olarak silinecek. Emin misiniz?
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Vazgeç</button>
+                <form method="post" asp-page-handler="Sil" asp-route-gun="@Model.Gun" asp-route-derslikId="@Model.DerslikId">
+                    <input type="hidden" name="id" id="silinecekId" />
+                    <button type="submit" class="btn btn-danger">
+                        <i class="bi bi-trash"></i> Sil
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.querySelectorAll("#dersFiltresi select").forEach(function (secim) {
+            secim.addEventListener("change", function () {
+                document.getElementById("dersFiltresi").submit();
+            });
+        });
+
+        document.getElementById("silOnayi").addEventListener("show.bs.modal", function (olay) {
+            var dugme = olay.relatedTarget;
+            document.getElementById("silinecekId").value = dugme.dataset.id;
+            document.getElementById("silinecekDers").textContent = dugme.dataset.baslik;
+        });
+    </script>
+}
