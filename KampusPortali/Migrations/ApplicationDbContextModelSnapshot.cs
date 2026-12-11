@@ -1616,6 +1616,9 @@ namespace KampusPortali.Migrations
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
                     NpgsqlPropertyBuilderExtensions.HasIdentityOptions(b.Property<int>("Id"), 100L, null, null, null, null, null);
 
+                    b.Property<bool>("AktifMi")
+                        .HasColumnType("boolean");
+
                     b.Property<int>("Kapasite")
                         .HasColumnType("integer");
 
@@ -1641,6 +1644,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 1,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 0,
                             MasaNo = "Z-01",
@@ -1649,6 +1653,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 2,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 0,
                             MasaNo = "Z-02",
@@ -1657,6 +1662,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 3,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 0,
                             MasaNo = "Z-03",
@@ -1665,6 +1671,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 4,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 0,
                             MasaNo = "Z-04",
@@ -1673,6 +1680,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 5,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 0,
                             MasaNo = "Z-05",
@@ -1681,6 +1689,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 6,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 0,
                             MasaNo = "Z-06",
@@ -1689,6 +1698,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 7,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 0,
                             MasaNo = "Z-07",
@@ -1697,6 +1707,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 8,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 0,
                             MasaNo = "Z-08",
@@ -1705,6 +1716,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 9,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 0,
                             MasaNo = "Z-09",
@@ -1713,6 +1725,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 10,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 0,
                             MasaNo = "Z-10",
@@ -1721,6 +1734,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 11,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 0,
                             MasaNo = "Z-11",
@@ -1729,6 +1743,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 12,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 0,
                             MasaNo = "Z-12",
@@ -1737,6 +1752,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 13,
+                            AktifMi = true,
                             Kapasite = 4,
                             Kat = 0,
                             MasaNo = "Z-13",
@@ -1745,6 +1761,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 14,
+                            AktifMi = true,
                             Kapasite = 4,
                             Kat = 0,
                             MasaNo = "Z-14",
@@ -1753,6 +1770,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 15,
+                            AktifMi = true,
                             Kapasite = 4,
                             Kat = 0,
                             MasaNo = "Z-15",
@@ -1761,6 +1779,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 16,
+                            AktifMi = true,
                             Kapasite = 4,
                             Kat = 0,
                             MasaNo = "Z-16",
@@ -1769,6 +1788,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 17,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-01",
@@ -1777,6 +1797,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 18,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-02",
@@ -1785,6 +1806,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 19,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-03",
@@ -1793,6 +1815,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 20,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-04",
@@ -1801,6 +1824,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 21,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-05",
@@ -1809,6 +1833,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 22,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-06",
@@ -1817,6 +1842,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 23,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-07",
@@ -1825,6 +1851,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 24,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-08",
@@ -1833,6 +1860,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 25,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-09",
@@ -1841,6 +1869,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 26,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-10",
@@ -1849,6 +1878,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 27,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-11",
@@ -1857,6 +1887,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 28,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-12",
@@ -1865,6 +1896,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 29,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-13",
@@ -1873,6 +1905,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 30,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-14",
@@ -1881,6 +1914,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 31,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-15",
@@ -1889,6 +1923,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 32,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-16",
@@ -1897,6 +1932,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 33,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-17",
@@ -1905,6 +1941,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 34,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-18",
@@ -1913,6 +1950,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 35,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-19",
@@ -1921,6 +1959,7 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 36,
+                            AktifMi = true,
                             Kapasite = 1,
                             Kat = 1,
                             MasaNo = "1-20",
