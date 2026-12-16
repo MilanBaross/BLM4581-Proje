@@ -91,9 +91,15 @@ if (app.Environment.IsDevelopment())
 }
 else
 {
-    app.UseExceptionHandler("/Error");
+    app.UseExceptionHandler("/Hata/500");
     app.UseHsts();
 }
+
+// Sayfa isteklerinde 404, 403 gibi boş yanıtlar yerine kendi hata sayfamız gösterilir.
+// API istekleri JSON yanıtını korur.
+app.UseWhen(
+    context => !context.Request.Path.StartsWithSegments("/api"),
+    sayfalar => sayfalar.UseStatusCodePagesWithReExecute("/Hata/{0}"));
 
 app.UseHttpsRedirection();
 

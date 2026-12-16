@@ -2276,3 +2276,22 @@ tr.masa-kapali td {
   color: #9a3412;
   font-size: 0.8rem;
 }
+
+/* Hata sayfaları (404, 403, 500) */
+.hata-sayfasi {
+  max-width: 520px;
+  margin: 2rem auto;
+}
+
+.hata-kodu {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--yazi-soluk);
+  opacity: 0.35;
+  margin-bottom: 0.75rem;
+}
+
+.hata-istek-no {
+  font-size: 0.8rem;
+}

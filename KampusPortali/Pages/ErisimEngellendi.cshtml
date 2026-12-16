@@ -3,9 +3,20 @@
     ViewData["Title"] = "Erişim Engellendi";
 }
 
-<div class="panel-kart bos-durum">
+<div class="hata-sayfasi panel-kart bos-durum">
+    <div class="hata-kodu">403</div>
     <i class="bi bi-shield-lock"></i>
     <h2>Erişim Engellendi</h2>
-    <p>Bu sayfayı görüntülemek için yetkiniz bulunmuyor.</p>
-    <a asp-page="/Index" class="btn btn-outline-secondary btn-sm">Ana Sayfaya Dön</a>
+    <p>Bu sayfa sadece yöneticilere açık. Yetkiniz olduğunu düşünüyorsanız yönetici hesabıyla giriş yapın.</p>
+
+    <div class="d-flex flex-wrap justify-content-center gap-2">
+        <a asp-area="" asp-page="/Index" class="btn btn-primary btn-sm">
+            <i class="bi bi-house-door"></i> Ana Sayfaya Dön
+        </a>
+        <form method="post" asp-area="" asp-page="/Cikis">
+            <button type="submit" class="btn btn-outline-secondary btn-sm">
+                <i class="bi bi-box-arrow-right"></i> Başka Hesapla Giriş Yap
+            </button>
+        </form>
+    </div>
 </div>
