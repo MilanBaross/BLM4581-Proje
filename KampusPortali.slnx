@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="KampusPortali.Tests/KampusPortali.Tests.csproj" />
   <Project Path="KampusPortali/KampusPortali.csproj" />
 </Solution>
