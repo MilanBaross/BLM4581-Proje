@@ -1,5 +1,6 @@
 using KampusPortali.Data;
 using KampusPortali.Models;
+using KampusPortali.Yardimcilar;
 using KampusPortali.ViewModels;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
@@ -114,13 +115,6 @@ namespace KampusPortali.Pages.Kampus
             return RedirectToPage("/Kampus/KayipEsya");
         }
 
-        // İlanı sadece ekleyen kişi ya da Yönetici değiştirebilir.
-        private bool YetkiliMi(KayipEsya ilan)
-        {
-            var sahibiMi = int.TryParse(_userManager.GetUserId(User), out var kullaniciId)
-                && ilan.BildirenKullaniciId == kullaniciId;
-
-            return sahibiMi || User.IsInRole(Roller.Yonetici);
-        }
+        private bool YetkiliMi(KayipEsya ilan) => KayipEsyaYetkisi.DegistirebilirMi(ilan, User);
     }
 }

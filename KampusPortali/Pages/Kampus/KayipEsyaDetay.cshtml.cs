@@ -1,6 +1,6 @@
 using KampusPortali.Data;
 using KampusPortali.Models;
-using Microsoft.AspNetCore.Identity;
+using KampusPortali.Yardimcilar;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
@@ -10,12 +10,10 @@ namespace KampusPortali.Pages.Kampus
     public class KayipEsyaDetayModel : PageModel
     {
         private readonly ApplicationDbContext _context;
-        private readonly UserManager<Kullanici> _userManager;
 
-        public KayipEsyaDetayModel(ApplicationDbContext context, UserManager<Kullanici> userManager)
+        public KayipEsyaDetayModel(ApplicationDbContext context)
         {
             _context = context;
-            _userManager = userManager;
         }
 
         public KayipEsya Ilan { get; set; } = null!;
@@ -60,13 +58,6 @@ namespace KampusPortali.Pages.Kampus
             return RedirectToPage("/Kampus/KayipEsya");
         }
 
-        // İlanı sadece ekleyen kişi ya da Yönetici değiştirebilir.
-        private bool YetkiliMi(KayipEsya ilan)
-        {
-            var sahibiMi = int.TryParse(_userManager.GetUserId(User), out var kullaniciId)
-                && ilan.BildirenKullaniciId == kullaniciId;
-
-            return sahibiMi || User.IsInRole(Roller.Yonetici);
-        }
+        private bool YetkiliMi(KayipEsya ilan) => KayipEsyaYetkisi.DegistirebilirMi(ilan, User);
     }
 }
