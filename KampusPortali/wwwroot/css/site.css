@@ -2295,3 +2295,65 @@ tr.masa-kapali td {
 .hata-istek-no {
   font-size: 0.8rem;
 }
+
+/* Telefonda tabloları kart görünümüne çevirir: her satır bir kart,
+   her hücre "etiket: değer" satırı olur. Hücreye data-etiket verilir. */
+@media (max-width: 575.98px) {
+  .tablo-kart thead {
+    display: none;
+  }
+
+  .tablo-kart,
+  .tablo-kart tbody,
+  .tablo-kart tr,
+  .tablo-kart td {
+    display: block;
+    width: 100%;
+  }
+
+  .tablo-kart tr {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--bs-border-color);
+  }
+
+  .tablo-kart tr:last-child {
+    border-bottom: 0;
+  }
+
+  .table.tablo-kart > :not(caption) > * > * {
+    padding: 0.2rem 0;
+    border: 0;
+  }
+
+  .tablo-kart td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+
+  .tablo-kart td[data-etiket]::before {
+    content: attr(data-etiket);
+    flex-shrink: 0;
+    font-size: 0.8rem;
+    color: var(--yazi-soluk);
+    text-align: left;
+  }
+
+  .tablo-kart td.tablo-kart-baslik {
+    justify-content: flex-start;
+    text-align: left;
+    font-size: 1rem;
+    padding-bottom: 0.35rem;
+  }
+
+  .tablo-kart td.tablo-kart-islem {
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-top: 0.5rem;
+  }
+}
