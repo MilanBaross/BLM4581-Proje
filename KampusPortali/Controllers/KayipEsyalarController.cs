@@ -168,8 +168,7 @@ namespace KampusPortali.Controllers
         private int? KullaniciId() =>
             int.TryParse(_userManager.GetUserId(User), out var id) ? id : null;
 
-        private bool YetkiliMi(KayipEsya ilan) =>
-            ilan.BildirenKullaniciId == KullaniciId() || User.IsInRole(Roller.Yonetici);
+        private bool YetkiliMi(KayipEsya ilan) => KayipEsyaYetkisi.DegistirebilirMi(ilan, User);
 
         private KayipEsyaBilgisi Donustur(KayipEsya e) => new(
             e.Id,

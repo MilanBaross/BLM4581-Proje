@@ -79,7 +79,7 @@
             <input type="hidden" name="ogun" value="@Model.Ogun" />
 
             <div class="panel-kart p-0 table-responsive">
-                <table class="table align-middle mb-0 menu-onizleme">
+                <table class="table align-middle mb-0 menu-onizleme tablo-kart">
                     <thead>
                         <tr>
                             <th scope="col"><span class="visually-hidden">Seç</span></th>
@@ -97,21 +97,21 @@
                         {
                             var menu = satir.Menu;
                             <tr class="@(menu.HataliMi ? "satir-hatali" : menu.Uyarilar.Count > 0 ? "satir-uyari" : "")">
-                                <td>
+                                <td data-etiket="Kaydet">
                                     <input type="checkbox" class="form-check-input" name="secilenSatirlar" value="@menu.Satir"
                                            checked="@satir.VarsayilanSecili" disabled="@menu.HataliMi"
                                            aria-label="@menu.Tarih.ToString("d MMMM", tr) menüsünü kaydet" />
                                 </td>
-                                <td class="text-nowrap">
+                                <td class="text-nowrap tablo-kart-baslik">
                                     @menu.Tarih.ToString("d MMM yyyy", tr)
                                     <span class="d-block small text-secondary">@menu.Tarih.ToString("dddd", tr)</span>
                                 </td>
-                                <td>@menu.Corba<span class="yemek-kalori">@KaloriMetni(menu.CorbaKalori)</span></td>
-                                <td>@menu.AnaYemek<span class="yemek-kalori">@KaloriMetni(menu.AnaYemekKalori)</span></td>
-                                <td>@menu.YanYemek<span class="yemek-kalori">@KaloriMetni(menu.YanYemekKalori)</span></td>
-                                <td>@menu.Tatli<span class="yemek-kalori">@KaloriMetni(menu.TatliKalori)</span></td>
-                                <td class="text-nowrap">@(menu.Kalori is int kalori ? $"{kalori} kcal" : "-")</td>
-                                <td>
+                                <td data-etiket="Çorba">@menu.Corba<span class="yemek-kalori">@KaloriMetni(menu.CorbaKalori)</span></td>
+                                <td data-etiket="Ana Yemek">@menu.AnaYemek<span class="yemek-kalori">@KaloriMetni(menu.AnaYemekKalori)</span></td>
+                                <td data-etiket="Yan Yemek">@menu.YanYemek<span class="yemek-kalori">@KaloriMetni(menu.YanYemekKalori)</span></td>
+                                <td data-etiket="Tatlı / Diğer">@menu.Tatli<span class="yemek-kalori">@KaloriMetni(menu.TatliKalori)</span></td>
+                                <td class="text-nowrap" data-etiket="Kalori">@(menu.Kalori is int kalori ? $"{kalori} kcal" : "-")</td>
+                                <td data-etiket="Durum">
                                     @if (menu.HataliMi)
                                     {
                                         <span class="badge text-bg-danger">Hatalı</span>
@@ -160,7 +160,7 @@
     else
     {
         <div class="panel-kart p-0 table-responsive">
-            <table class="table align-middle mb-0">
+            <table class="table align-middle mb-0 tablo-kart">
                 <thead>
                     <tr>
                         <th scope="col">Ay</th>
@@ -175,11 +175,11 @@
                     {
                         var ayAdi = new DateOnly(ozet.Yil, ozet.Ay, 1).ToString("MMMM yyyy", tr);
                         <tr>
-                            <td class="fw-semibold">@ayAdi</td>
-                            <td>@ozet.Ogun.GorunenAd()</td>
-                            <td>@ozet.GunSayisi</td>
-                            <td class="text-secondary">@ozet.IlkGun.ToString("d MMM", tr) - @ozet.SonGun.ToString("d MMM", tr)</td>
-                            <td class="text-end">
+                            <td class="fw-semibold tablo-kart-baslik">@ayAdi</td>
+                            <td data-etiket="Öğün">@ozet.Ogun.GorunenAd()</td>
+                            <td data-etiket="Gün">@ozet.GunSayisi</td>
+                            <td class="text-secondary" data-etiket="Aralık">@ozet.IlkGun.ToString("d MMM", tr) - @ozet.SonGun.ToString("d MMM", tr)</td>
+                            <td class="text-end tablo-kart-islem">
                                 <button type="button" class="btn btn-sm btn-outline-danger"
                                         data-bs-toggle="modal" data-bs-target="#silOnayi"
                                         data-yil="@ozet.Yil" data-ay="@ozet.Ay" data-ogun="@ozet.Ogun"

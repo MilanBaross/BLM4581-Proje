@@ -85,7 +85,7 @@
 }
 
 <div class="panel-kart p-0 table-responsive">
-    <table class="table table-hover align-middle mb-0">
+    <table class="table table-hover align-middle mb-0 tablo-kart">
         <thead>
             <tr>
                 <th>Ad Soyad</th>
@@ -100,12 +100,12 @@
             @foreach (var k in Model.Kullanicilar)
             {
                 <tr>
-                    <td>@k.AdSoyad</td>
-                    <td>@k.Email</td>
-                    <td>@(k.OgrenciNo ?? "-")</td>
-                    <td><span class="badge @(k.YoneticiMi ? "rozet-yonetici" : "rozet-kullanici")">@k.Roller</span></td>
-                    <td>@k.KayitTarihi.ToLocalTime().ToString("dd.MM.yyyy HH:mm")</td>
-                    <td class="text-end">
+                    <td class="tablo-kart-baslik">@k.AdSoyad</td>
+                    <td data-etiket="E-posta">@k.Email</td>
+                    <td data-etiket="Öğrenci No">@(k.OgrenciNo ?? "-")</td>
+                    <td data-etiket="Rol"><span class="badge @(k.YoneticiMi ? "rozet-yonetici" : "rozet-kullanici")">@k.Roller</span></td>
+                    <td data-etiket="Kayıt Tarihi">@k.KayitTarihi.ToLocalTime().ToString("dd.MM.yyyy HH:mm")</td>
+                    <td class="text-end tablo-kart-islem">
                         @if (k.BenMiyim)
                         {
                             <span class="text-muted small">Siz</span>

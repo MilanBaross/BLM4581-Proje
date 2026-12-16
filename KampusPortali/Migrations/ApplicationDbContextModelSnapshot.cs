@@ -2267,6 +2267,795 @@ namespace KampusPortali.Migrations
                             Enlem = 39.777088999999997,
                             Geometri = "{\"type\":\"MultiPolygon\",\"coordinates\":[[[[32.814771,39.777566],[32.814707,39.777417],[32.815939,39.777107],[32.816003,39.777256],[32.814771,39.777566]]],[[[32.814615,39.777248],[32.814551,39.777097],[32.815311,39.776909],[32.815304,39.776892],[32.815582,39.776823],[32.81559,39.776841],[32.816428,39.776634],[32.816491,39.776785],[32.815671,39.776988],[32.815719,39.777103],[32.815444,39.77717],[32.815396,39.777055],[32.814615,39.777248]]]]}",
                             Tur = "Yurt"
+                        },
+                        new
+                        {
+                            Id = 26,
+                            Aciklama = "A, B, C ve D Blok yurtlarının önü.",
+                            Ad = "Yurtlar Ring Durağı",
+                            Boylam = 32.816600000000001,
+                            Enlem = 39.778300000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 27,
+                            Aciklama = "SKS binası (yemekhane) girişi.",
+                            Ad = "Yemekhane Ring Durağı",
+                            Boylam = 32.817700000000002,
+                            Enlem = 39.77975,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 28,
+                            Aciklama = "Bilgisayar ve Jeofizik Mühendisliği bölümleri arası.",
+                            Ad = "Bilgisayar Mühendisliği Ring Durağı",
+                            Boylam = 32.819600000000001,
+                            Enlem = 39.781350000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 29,
+                            Aciklama = "Mühendislik Fakültesi Dekanlığı önü.",
+                            Ad = "Mühendislik Dekanlığı Ring Durağı",
+                            Boylam = 32.823,
+                            Enlem = 39.779699999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 30,
+                            Aciklama = "Spor Bilimleri Fakültesi önü.",
+                            Ad = "Spor Bilimleri Ring Durağı",
+                            Boylam = 32.820599999999999,
+                            Enlem = 39.777900000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 31,
+                            Aciklama = "Teknokent binası girişi.",
+                            Ad = "Teknokent Ring Durağı",
+                            Boylam = 32.814599999999999,
+                            Enlem = 39.783799999999999,
+                            Tur = "RingDuragi"
+                        });
+                });
+
+            modelBuilder.Entity("KampusPortali.Models.RingHatti", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+                    NpgsqlPropertyBuilderExtensions.HasIdentityOptions(b.Property<int>("Id"), 100L, null, null, null, null, null);
+
+                    b.Property<string>("Aciklama")
+                        .HasMaxLength(300)
+                        .HasColumnType("character varying(300)");
+
+                    b.Property<string>("Ad")
+                        .IsRequired()
+                        .HasMaxLength(60)
+                        .HasColumnType("character varying(60)");
+
+                    b.Property<bool>("AktifMi")
+                        .HasColumnType("boolean");
+
+                    b.Property<string>("Renk")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Ad")
+                        .IsUnique();
+
+                    b.ToTable("RingHatlari");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Aciklama = "Yurtlardan başlayıp yemekhane, bölümler ve dekanlık üzerinden dönen hat.",
+                            Ad = "Ring 1 - Kampüs İçi",
+                            AktifMi = true,
+                            Renk = "#0d6efd"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Aciklama = "Teknokent ile yurtlar ve mühendislik binaları arasında çalışır. Hafta sonu sefer yoktur.",
+                            Ad = "Ring 2 - Teknokent",
+                            AktifMi = true,
+                            Renk = "#198754"
+                        });
+                });
+
+            modelBuilder.Entity("KampusPortali.Models.RingHattiDuragi", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+                    NpgsqlPropertyBuilderExtensions.HasIdentityOptions(b.Property<int>("Id"), 100L, null, null, null, null, null);
+
+                    b.Property<int>("DakikaFarki")
+                        .HasColumnType("integer");
+
+                    b.Property<int>("MekanId")
+                        .HasColumnType("integer");
+
+                    b.Property<int>("RingHattiId")
+                        .HasColumnType("integer");
+
+                    b.Property<int>("Sira")
+                        .HasColumnType("integer");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("MekanId");
+
+                    b.HasIndex("RingHattiId", "MekanId")
+                        .IsUnique();
+
+                    b.HasIndex("RingHattiId", "Sira")
+                        .IsUnique();
+
+                    b.ToTable("RingHattiDuraklari");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            DakikaFarki = 0,
+                            MekanId = 26,
+                            RingHattiId = 1,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 2,
+                            DakikaFarki = 3,
+                            MekanId = 27,
+                            RingHattiId = 1,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 3,
+                            DakikaFarki = 7,
+                            MekanId = 28,
+                            RingHattiId = 1,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 4,
+                            DakikaFarki = 11,
+                            MekanId = 29,
+                            RingHattiId = 1,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 5,
+                            DakikaFarki = 14,
+                            MekanId = 30,
+                            RingHattiId = 1,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 6,
+                            DakikaFarki = 0,
+                            MekanId = 31,
+                            RingHattiId = 2,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 7,
+                            DakikaFarki = 6,
+                            MekanId = 26,
+                            RingHattiId = 2,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 8,
+                            DakikaFarki = 11,
+                            MekanId = 28,
+                            RingHattiId = 2,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 9,
+                            DakikaFarki = 15,
+                            MekanId = 29,
+                            RingHattiId = 2,
+                            Sira = 4
+                        });
+                });
+
+            modelBuilder.Entity("KampusPortali.Models.RingSeferi", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+                    NpgsqlPropertyBuilderExtensions.HasIdentityOptions(b.Property<int>("Id"), 1000L, null, null, null, null, null);
+
+                    b.Property<string>("GunTuru")
+                        .IsRequired()
+                        .HasMaxLength(10)
+                        .HasColumnType("character varying(10)");
+
+                    b.Property<TimeOnly>("KalkisSaati")
+                        .HasColumnType("time without time zone");
+
+                    b.Property<int>("RingHattiId")
+                        .HasColumnType("integer");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("RingHattiId", "GunTuru", "KalkisSaati")
+                        .IsUnique();
+
+                    b.ToTable("RingSeferleri");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 2,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 3,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 4,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 5,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 6,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 7,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 8,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 9,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 10,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 11,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 12,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 13,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 14,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 15,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 16,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 17,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 18,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 19,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 20,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 21,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 22,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 23,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 24,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 25,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 26,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 27,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 28,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 29,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 30,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 31,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 32,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 33,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 34,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 35,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 36,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 37,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 38,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 39,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 40,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 41,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 50, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 42,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(21, 10, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 43,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(21, 30, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 44,
+                            GunTuru = "HaftaSonu",
+                            KalkisSaati = new TimeOnly(9, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 45,
+                            GunTuru = "HaftaSonu",
+                            KalkisSaati = new TimeOnly(10, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 46,
+                            GunTuru = "HaftaSonu",
+                            KalkisSaati = new TimeOnly(11, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 47,
+                            GunTuru = "HaftaSonu",
+                            KalkisSaati = new TimeOnly(12, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 48,
+                            GunTuru = "HaftaSonu",
+                            KalkisSaati = new TimeOnly(13, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 49,
+                            GunTuru = "HaftaSonu",
+                            KalkisSaati = new TimeOnly(14, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 50,
+                            GunTuru = "HaftaSonu",
+                            KalkisSaati = new TimeOnly(15, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 51,
+                            GunTuru = "HaftaSonu",
+                            KalkisSaati = new TimeOnly(16, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 52,
+                            GunTuru = "HaftaSonu",
+                            KalkisSaati = new TimeOnly(17, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 53,
+                            GunTuru = "HaftaSonu",
+                            KalkisSaati = new TimeOnly(18, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 54,
+                            GunTuru = "HaftaSonu",
+                            KalkisSaati = new TimeOnly(19, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 55,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 45, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 56,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 15, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 57,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 45, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 58,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 15, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 59,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 45, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 60,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 15, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 61,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 45, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 62,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 15, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 63,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 45, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 64,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 15, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 65,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 45, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 66,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 15, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 67,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 45, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 68,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 15, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 69,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 45, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 70,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 15, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 71,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 45, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 72,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 15, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 73,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 45, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 74,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 15, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 75,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 45, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 76,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 15, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 77,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 45, 0),
+                            RingHattiId = 2
+                        },
+                        new
+                        {
+                            Id = 78,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 15, 0),
+                            RingHattiId = 2
                         });
                 });
 
@@ -3434,6 +4223,36 @@ namespace KampusPortali.Migrations
                     b.Navigation("Masa");
                 });
 
+            modelBuilder.Entity("KampusPortali.Models.RingHattiDuragi", b =>
+                {
+                    b.HasOne("KampusPortali.Models.Mekan", "Mekan")
+                        .WithMany()
+                        .HasForeignKey("MekanId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("KampusPortali.Models.RingHatti", "RingHatti")
+                        .WithMany("Duraklar")
+                        .HasForeignKey("RingHattiId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Mekan");
+
+                    b.Navigation("RingHatti");
+                });
+
+            modelBuilder.Entity("KampusPortali.Models.RingSeferi", b =>
+                {
+                    b.HasOne("KampusPortali.Models.RingHatti", "RingHatti")
+                        .WithMany("Seferler")
+                        .HasForeignKey("RingHattiId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("RingHatti");
+                });
+
             modelBuilder.Entity("KampusPortali.Models.Sinav", b =>
                 {
                     b.HasOne("KampusPortali.Models.Derslik", "Derslik")
@@ -3526,6 +4345,13 @@ namespace KampusPortali.Migrations
                     b.Navigation("Derslikler");
 
                     b.Navigation("Urunler");
+                });
+
+            modelBuilder.Entity("KampusPortali.Models.RingHatti", b =>
+                {
+                    b.Navigation("Duraklar");
+
+                    b.Navigation("Seferler");
                 });
 #pragma warning restore 612, 618
         }
