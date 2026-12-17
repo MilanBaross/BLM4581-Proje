@@ -33,6 +33,10 @@
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> katkıda bulunanlar'
     }).addTo(harita);
 
+    function popupGenisligi() {
+        return Math.max(180, Math.min(300, haritaKutusu.clientWidth - 70));
+    }
+
     function renkKoyulastir(renk, oran) {
         const deger = renk.replace('#', '');
         const parca = function (i) {
@@ -145,7 +149,7 @@
                     iconAnchor: [16, 32],
                     popupAnchor: [0, -30]
                 })
-            }).bindPopup(popupOlustur(mekan));
+            }).bindPopup(popupOlustur(mekan), { maxWidth: popupGenisligi(), autoPanPadding: [16, 16] });
         }
 
         kayitlar.set(mekan.id, kayit);
@@ -243,7 +247,7 @@
         seciliKayit = kayit;
 
         const ac = function () {
-            L.popup({ offset: [0, -4] })
+            L.popup({ offset: [0, -4], maxWidth: popupGenisligi(), autoPanPadding: [16, 16] })
                 .setLatLng(kayit.etiketKonumu)
                 .setContent(popupOlustur(kayit.mekan))
                 .openOn(harita);
@@ -270,13 +274,186 @@
 
     harita.on('zoomend', etiketleriGuncelle);
 
-    const tumSinirlar = L.latLngBounds([]);
-    kayitlar.forEach(function (kayit) {
-        tumSinirlar.extend(kayit.sinir || [kayit.mekan.enlem, kayit.mekan.boylam]);
-    });
-    if (tumSinirlar.isValid()) {
-        harita.fitBounds(tumSinirlar, { padding: [20, 20], maxZoom: 17 });
+    function kampusDurakPopupu(durak, ringAdresi) {
+        const kutu = document.createElement('div');
+
+        const baslik = document.createElement('div');
+        baslik.className = 'harita-popup-baslik';
+        baslik.textContent = durak.ad;
+        kutu.appendChild(baslik);
+
+        const tur = document.createElement('div');
+        tur.className = 'harita-popup-tur';
+        tur.textContent = 'Ring durağı';
+        kutu.appendChild(tur);
+
+        if (durak.hatlar.length > 0) {
+            const hatlar = document.createElement('div');
+            hatlar.className = 'harita-popup-hatlar';
+            durak.hatlar.forEach(function (hat) {
+                const baglanti = document.createElement('a');
+                baglanti.className = 'hat-kodu';
+                baglanti.href = hat.adres;
+                baglanti.style.setProperty('--hat-renk', hat.renk);
+                baglanti.textContent = hat.kod;
+                hatlar.appendChild(baglanti);
+            });
+            kutu.appendChild(hatlar);
+        }
+
+        const tumu = document.createElement('a');
+        tumu.className = 'harita-popup-baglanti';
+        tumu.href = ringAdresi;
+        tumu.textContent = 'Ring Seferleri sayfasına git';
+        kutu.appendChild(tumu);
+
+        return kutu;
     }
+
+    const durakKutusu = document.getElementById('durakVerisi');
+    const kampusDuraklari = durakKutusu ? JSON.parse(durakKutusu.textContent) : null;
+    if (kampusDuraklari && kampusDuraklari.duraklar) {
+        const durakKatmani = L.layerGroup().addTo(harita);
+        kampusDuraklari.duraklar.forEach(function (durak) {
+            L.marker([durak.enlem, durak.boylam], {
+                title: durak.ad,
+                icon: L.divIcon({
+                    className: 'harita-isaret-kapsayici',
+                    html: '<span class="harita-durak"><i class="bi bi-bus-front"></i></span>',
+                    iconSize: [24, 24],
+                    iconAnchor: [12, 12],
+                    popupAnchor: [0, -12]
+                })
+            }).bindPopup(kampusDurakPopupu(durak, kampusDuraklari.adres), { maxWidth: popupGenisligi(), autoPanPadding: [16, 16] })
+              .addTo(durakKatmani);
+        });
+    }
+
+    const ringKutusu = document.getElementById('ringVerisi');
+    const ringHatti = ringKutusu ? JSON.parse(ringKutusu.textContent) : null;
+    const ringNoktalari = ringHatti && ringHatti.duraklar
+        ? ringHatti.duraklar.map(function (d) { return [d.enlem, d.boylam]; })
+        : [];
+
+    const ringDuragiIdleri = new Set(ringHatti && ringHatti.duraklar
+        ? ringHatti.duraklar.map(function (d) { return d.id; })
+        : []);
+
+    const tumSinirlar = L.latLngBounds([]);
+    kayitlar.forEach(function (kayit, id) {
+        if (!ringDuragiIdleri.has(id)) {
+            tumSinirlar.extend(kayit.sinir || [kayit.mekan.enlem, kayit.mekan.boylam]);
+        }
+    });
+    if (ringHatti && ringHatti.duraklar) {
+        ringHatti.duraklar.forEach(function (d) {
+            if (d.kampus) {
+                tumSinirlar.extend([d.enlem, d.boylam]);
+            }
+        });
+    }
+    if (tumSinirlar.isValid()) {
+        harita.fitBounds(tumSinirlar, { padding: [30, 30], maxZoom: 17 });
+    }
+
+    function dakikaDegeri(saat) {
+        const parca = saat.split(':');
+        return Number(parca[0]) * 60 + Number(parca[1]);
+    }
+
+    function kalanMetni(kalan) {
+        if (kalan <= 0) {
+            return 'Şimdi';
+        }
+        if (kalan < 60) {
+            return kalan + ' dk sonra';
+        }
+        const saat = Math.floor(kalan / 60);
+        const dakika = kalan % 60;
+        return dakika === 0 ? saat + ' sa sonra' : saat + ' sa ' + dakika + ' dk sonra';
+    }
+
+    function durakPopupu(mekan, durak) {
+        const kutu = popupOlustur(mekan);
+        const simdi = new Date();
+        const simdiDakika = simdi.getHours() * 60 + simdi.getMinutes();
+        const siradaki = durak.gecisler.find(function (g) { return dakikaDegeri(g) >= simdiDakika; });
+
+        const satir = document.createElement('div');
+        satir.className = 'harita-popup-sefer';
+        if (siradaki) {
+            const kalan = document.createElement('strong');
+            kalan.textContent = kalanMetni(dakikaDegeri(siradaki) - simdiDakika);
+            satir.append((ringHatti.kod ? ringHatti.kod + ' · ' : '') + 'Sıradaki otobüs: ', kalan, ' (yaklaşık ' + siradaki + ')');
+        } else {
+            satir.textContent = 'Bu hatta bugün başka sefer yok.';
+        }
+        kutu.appendChild(satir);
+        return kutu;
+    }
+
+    if (ringHatti && ringHatti.duraklar) {
+        ringHatti.duraklar.forEach(function (durak) {
+            const kayit = kayitlar.get(durak.id);
+            if (kayit && kayit.isaret && durak.gecisler) {
+                kayit.isaret.getPopup().setContent(function () { return durakPopupu(kayit.mekan, durak); });
+            }
+        });
+    }
+
+    function cizgiCoz(metin) {
+        const noktalar = [];
+        let i = 0, enlem = 0, boylam = 0;
+        while (i < metin.length) {
+            for (const eksen of [0, 1]) {
+                let sonuc = 0, kaydirma = 0, bayt;
+                do {
+                    bayt = metin.charCodeAt(i++) - 63;
+                    sonuc |= (bayt & 0x1f) << kaydirma;
+                    kaydirma += 5;
+                } while (bayt >= 0x20);
+                const fark = (sonuc & 1) ? ~(sonuc >> 1) : (sonuc >> 1);
+                if (eksen === 0) { enlem += fark; } else { boylam += fark; }
+            }
+            noktalar.push([enlem / 1e5, boylam / 1e5]);
+        }
+        return noktalar;
+    }
+
+    function guzergahCiz(noktalar) {
+        L.polyline(noktalar, {
+            color: ringHatti.renk || vurgu,
+            weight: 5,
+            opacity: 0.85,
+            interactive: false
+        }).addTo(harita);
+    }
+
+    if (ringNoktalari.length > 1) {
+        fetch('/data/hat-guzergahlari.txt')
+            .then(function (yanit) { return yanit.ok ? yanit.text() : ''; })
+            .then(function (metin) {
+                const satir = metin.split(/\r?\n/).find(function (s) { return s.split('\t')[0] === ringHatti.kod; });
+                guzergahCiz(satir ? cizgiCoz(satir.split('\t')[1]) : ringNoktalari);
+            })
+            .catch(function () { guzergahCiz(ringNoktalari); });
+    }
+
+    document.querySelectorAll('[data-durak]').forEach(function (dugme) {
+        dugme.addEventListener('click', function () {
+            const kayit = kayitlar.get(Number(dugme.dataset.durak));
+            if (!kayit || !kayit.isaret) {
+                return;
+            }
+
+            harita.flyTo([kayit.mekan.enlem, kayit.mekan.boylam], 18);
+            harita.once('moveend', function () { kayit.isaret.openPopup(); });
+
+            if (window.innerWidth < 992) {
+                haritaKutusu.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        });
+    });
 
     ciz();
     etiketleriGuncelle();
@@ -296,11 +473,11 @@
         })
         .catch(function () { });
 
-    document.querySelectorAll('.filtre-dugme').forEach(function (dugme) {
+    document.querySelectorAll('.filtre-dugme[data-tur]').forEach(function (dugme) {
         dugme.addEventListener('click', function () {
             secilenTur = dugme.dataset.tur;
 
-            document.querySelectorAll('.filtre-dugme').forEach(function (d) {
+            document.querySelectorAll('.filtre-dugme[data-tur]').forEach(function (d) {
                 d.classList.toggle('aktif', d === dugme);
             });
 
