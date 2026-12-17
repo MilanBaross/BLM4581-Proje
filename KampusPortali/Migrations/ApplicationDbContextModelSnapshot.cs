@@ -2270,56 +2270,2342 @@ namespace KampusPortali.Migrations
                         },
                         new
                         {
-                            Id = 26,
-                            Aciklama = "A, B, C ve D Blok yurtlarının önü.",
-                            Ad = "Yurtlar Ring Durağı",
-                            Boylam = 32.816600000000001,
-                            Enlem = 39.778300000000002,
+                            Id = 110017,
+                            Aciklama = "EGO durak no 10017.",
+                            Ad = "Öz Örenkent Sitesi (10017)",
+                            Boylam = 32.824587999999999,
+                            Enlem = 39.774258000000003,
                             Tur = "RingDuragi"
                         },
                         new
                         {
-                            Id = 27,
-                            Aciklama = "SKS binası (yemekhane) girişi.",
-                            Ad = "Yemekhane Ring Durağı",
-                            Boylam = 32.817700000000002,
-                            Enlem = 39.77975,
+                            Id = 110028,
+                            Aciklama = "EGO durak no 10028.",
+                            Ad = "Karaoğlan Mahallesi (10028)",
+                            Boylam = 32.826143000000002,
+                            Enlem = 39.746875000000003,
                             Tur = "RingDuragi"
                         },
                         new
                         {
-                            Id = 28,
-                            Aciklama = "Bilgisayar ve Jeofizik Mühendisliği bölümleri arası.",
-                            Ad = "Bilgisayar Mühendisliği Ring Durağı",
-                            Boylam = 32.819600000000001,
-                            Enlem = 39.781350000000003,
+                            Id = 110062,
+                            Aciklama = "EGO durak no 10062.",
+                            Ad = "Gölbaşı Mesleki Ve Teknik Anadolu Lisesi (10062)",
+                            Boylam = 32.802779999999998,
+                            Enlem = 39.801543000000002,
                             Tur = "RingDuragi"
                         },
                         new
                         {
-                            Id = 29,
-                            Aciklama = "Mühendislik Fakültesi Dekanlığı önü.",
-                            Ad = "Mühendislik Dekanlığı Ring Durağı",
-                            Boylam = 32.823,
-                            Enlem = 39.779699999999998,
+                            Id = 110079,
+                            Aciklama = "EGO durak no 10079.",
+                            Ad = "Osmanlı Parkı (10079)",
+                            Boylam = 32.802342000000003,
+                            Enlem = 39.796802,
                             Tur = "RingDuragi"
                         },
                         new
                         {
-                            Id = 30,
-                            Aciklama = "Spor Bilimleri Fakültesi önü.",
-                            Ad = "Spor Bilimleri Ring Durağı",
-                            Boylam = 32.820599999999999,
-                            Enlem = 39.777900000000002,
+                            Id = 110113,
+                            Aciklama = "EGO durak no 10113.",
+                            Ad = "Gülkent Göl Villaları (10113)",
+                            Boylam = 32.808329000000001,
+                            Enlem = 39.771234,
                             Tur = "RingDuragi"
                         },
                         new
                         {
-                            Id = 31,
-                            Aciklama = "Teknokent binası girişi.",
-                            Ad = "Teknokent Ring Durağı",
-                            Boylam = 32.814599999999999,
-                            Enlem = 39.783799999999999,
+                            Id = 110116,
+                            Aciklama = "EGO durak no 10116.",
+                            Ad = "Şehit Meriç Alemdar Ortaokulu (10116)",
+                            Boylam = 32.823542000000003,
+                            Enlem = 39.783816000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110122,
+                            Aciklama = "EGO durak no 10122.",
+                            Ad = "Kültür Ve Turizm Bakanlığı (10122)",
+                            Boylam = 32.822232999999997,
+                            Enlem = 39.914701999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110139,
+                            Aciklama = "EGO durak no 10139.",
+                            Ad = "Şehit Meriç Alemdar Ortaokulu (10139)",
+                            Boylam = 32.823596000000002,
+                            Enlem = 39.783904,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110268,
+                            Aciklama = "EGO durak no 10268.",
+                            Ad = "Yıldırım Cd. (10268)",
+                            Boylam = 32.772652999999998,
+                            Enlem = 39.782699999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110297,
+                            Aciklama = "EGO durak no 10297.",
+                            Ad = "Enda Konutları (10297)",
+                            Boylam = 32.768886999999999,
+                            Enlem = 39.773902999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110396,
+                            Aciklama = "EGO durak no 10396.",
+                            Ad = "Saray Evleri Durağı (10396)",
+                            Boylam = 32.829087999999999,
+                            Enlem = 39.781725000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110397,
+                            Aciklama = "EGO durak no 10397.",
+                            Ad = "Saray Evleri Durağı (10397)",
+                            Boylam = 32.829126000000002,
+                            Enlem = 39.781804999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110399,
+                            Aciklama = "EGO durak no 10399.",
+                            Ad = "Örencik Mahallesi (10399)",
+                            Boylam = 32.832844999999999,
+                            Enlem = 39.783458000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110400,
+                            Aciklama = "EGO durak no 10400.",
+                            Ad = "Örencik Mahallesi (10400)",
+                            Boylam = 32.832591000000001,
+                            Enlem = 39.783282,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110401,
+                            Aciklama = "EGO durak no 10401.",
+                            Ad = "Villa Kur Sitesi (10401)",
+                            Boylam = 32.757815000000001,
+                            Enlem = 39.777859999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110403,
+                            Aciklama = "EGO durak no 10403.",
+                            Ad = "Trafo Durağı (10403)",
+                            Boylam = 32.827097000000002,
+                            Enlem = 39.785252999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110410,
+                            Aciklama = "EGO durak no 10410.",
+                            Ad = "İbrahim Sıtkı Göçmen Parkı (10410)",
+                            Boylam = 32.821511000000001,
+                            Enlem = 39.787365000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110550,
+                            Aciklama = "EGO durak no 10550.",
+                            Ad = "Yeşil Site (10550)",
+                            Boylam = 32.762492000000002,
+                            Enlem = 39.774701999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110739,
+                            Aciklama = "EGO durak no 10739.",
+                            Ad = "AVM 3.Durak (10739)",
+                            Boylam = 32.796545999999999,
+                            Enlem = 39.822781999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110740,
+                            Aciklama = "EGO durak no 10740.",
+                            Ad = "AVM Durağı (10740)",
+                            Boylam = 32.796756000000002,
+                            Enlem = 39.818103000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110741,
+                            Aciklama = "EGO durak no 10741.",
+                            Ad = "AVM 2.Durak (10741)",
+                            Boylam = 32.797051000000003,
+                            Enlem = 39.818759999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110854,
+                            Aciklama = "EGO durak no 10854.",
+                            Ad = "Çeşme (10854)",
+                            Boylam = 32.809911,
+                            Enlem = 39.863995000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110855,
+                            Aciklama = "EGO durak no 10855.",
+                            Ad = "Turhan Dökmeci İlköğretim Okulu (10855)",
+                            Boylam = 32.810268000000001,
+                            Enlem = 39.868006000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110856,
+                            Aciklama = "EGO durak no 10856.",
+                            Ad = "Çeşme (10856)",
+                            Boylam = 32.809213,
+                            Enlem = 39.855186000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110857,
+                            Aciklama = "EGO durak no 10857.",
+                            Ad = "Akpınar Mahallesi (10857)",
+                            Boylam = 32.810721000000001,
+                            Enlem = 39.872160999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110858,
+                            Aciklama = "EGO durak no 10858.",
+                            Ad = "Turhan Dökmeci İlköğretim Okulu (10858)",
+                            Boylam = 32.810713,
+                            Enlem = 39.867719000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110859,
+                            Aciklama = "EGO durak no 10859.",
+                            Ad = "Gökkuşağı Mahallesi (10859)",
+                            Boylam = 32.811252000000003,
+                            Enlem = 39.877096000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110860,
+                            Aciklama = "EGO durak no 10860.",
+                            Ad = "Akpınar Mahallesi (10860)",
+                            Boylam = 32.811295000000001,
+                            Enlem = 39.872318,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110861,
+                            Aciklama = "EGO durak no 10861.",
+                            Ad = "Ardiye (10861)",
+                            Boylam = 32.811484999999998,
+                            Enlem = 39.879486,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110862,
+                            Aciklama = "EGO durak no 10862.",
+                            Ad = "Gökkuşağı Mahallesi (10862)",
+                            Boylam = 32.811729999999997,
+                            Enlem = 39.876857000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110863,
+                            Aciklama = "EGO durak no 10863.",
+                            Ad = "Fen Lisesi (10863)",
+                            Boylam = 32.811799000000001,
+                            Enlem = 39.882689999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110864,
+                            Aciklama = "EGO durak no 10864.",
+                            Ad = "Koşuyolu Parkı (10864)",
+                            Boylam = 32.811968,
+                            Enlem = 39.879657999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110865,
+                            Aciklama = "EGO durak no 10865.",
+                            Ad = "Fen Lisesi (10865)",
+                            Boylam = 32.812303,
+                            Enlem = 39.882947000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110869,
+                            Aciklama = "EGO durak no 10869.",
+                            Ad = "Ö.Harekat Şehitleri Anadolu İmam Hatip Lisesi (10869)",
+                            Boylam = 32.814123000000002,
+                            Enlem = 39.904988000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110870,
+                            Aciklama = "EGO durak no 10870.",
+                            Ad = "Yurtdışı Türkler Başkanlığı (10870)",
+                            Boylam = 32.814217999999997,
+                            Enlem = 39.900767000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110871,
+                            Aciklama = "EGO durak no 10871.",
+                            Ad = "Ufuk Üniversitesi Hastanesi (10871)",
+                            Boylam = 32.814500000000002,
+                            Enlem = 39.910908999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110872,
+                            Aciklama = "EGO durak no 10872.",
+                            Ad = "Ö.Harekat Şehitleri Anadolu İmam Hatip Lisesi (10872)",
+                            Boylam = 32.814619999999998,
+                            Enlem = 39.904653000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110873,
+                            Aciklama = "EGO durak no 10873.",
+                            Ad = "Ufuk Üniversitesi (10873)",
+                            Boylam = 32.815012000000003,
+                            Enlem = 39.910406000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110883,
+                            Aciklama = "EGO durak no 10883.",
+                            Ad = "Demka Tel Örgü (10883)",
+                            Boylam = 32.762124,
+                            Enlem = 39.757623000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110926,
+                            Aciklama = "EGO durak no 10926.",
+                            Ad = "Cumhurbaşkanlığı İletişim Başkanlığı (10926)",
+                            Boylam = 32.813647000000003,
+                            Enlem = 39.900378000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110928,
+                            Aciklama = "EGO durak no 10928.",
+                            Ad = "Taurus AVM (10928)",
+                            Boylam = 32.812669,
+                            Enlem = 39.891759999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110930,
+                            Aciklama = "EGO durak no 10930.",
+                            Ad = "Taurus AVM (10930)",
+                            Boylam = 32.813330999999998,
+                            Enlem = 39.892522,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110931,
+                            Aciklama = "EGO durak no 10931.",
+                            Ad = "Balgat Köprüsü (10931)",
+                            Boylam = 32.813178000000001,
+                            Enlem = 39.896203999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110933,
+                            Aciklama = "EGO durak no 10933.",
+                            Ad = "Balgat Köprüsü (10933)",
+                            Boylam = 32.813727,
+                            Enlem = 39.895977000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110964,
+                            Aciklama = "EGO durak no 10964.",
+                            Ad = "Milli Kütüphane (10964)",
+                            Boylam = 32.825716,
+                            Enlem = 39.915492999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110967,
+                            Aciklama = "EGO durak no 10967.",
+                            Ad = "Emek (10967)",
+                            Boylam = 32.813913999999997,
+                            Enlem = 39.922486999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110968,
+                            Aciklama = "EGO durak no 10968.",
+                            Ad = "AŞTİ (10968)",
+                            Boylam = 32.813647000000003,
+                            Enlem = 39.917997999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110969,
+                            Aciklama = "EGO durak no 10969.",
+                            Ad = "AŞTİ (10969)",
+                            Boylam = 32.814211,
+                            Enlem = 39.918469999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110973,
+                            Aciklama = "EGO durak no 10973.",
+                            Ad = "Sayıştay (10973)",
+                            Boylam = 32.818440000000002,
+                            Enlem = 39.913449,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110975,
+                            Aciklama = "EGO durak no 10975.",
+                            Ad = "Hazine Ve Maliye Bakanlığı (10975)",
+                            Boylam = 32.818587999999998,
+                            Enlem = 39.913930999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110979,
+                            Aciklama = "EGO durak no 10979.",
+                            Ad = "Kültür Ve Turizm Bakanlığı (10979)",
+                            Boylam = 32.822006999999999,
+                            Enlem = 39.914653000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 110989,
+                            Aciklama = "EGO durak no 10989.",
+                            Ad = "Milli Kütüphane (10989)",
+                            Boylam = 32.827455,
+                            Enlem = 39.915427999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111093,
+                            Aciklama = "EGO durak no 11093.",
+                            Ad = "Kara Kuvvetleri Komutanlığı (11093)",
+                            Boylam = 32.837724999999999,
+                            Enlem = 39.915883999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111166,
+                            Aciklama = "EGO durak no 11166.",
+                            Ad = "774 Sk. (11166)",
+                            Boylam = 32.794944000000001,
+                            Enlem = 39.793920999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111167,
+                            Aciklama = "EGO durak no 11167.",
+                            Ad = "Eskidostlar Sitesi (11167)",
+                            Boylam = 32.757672999999997,
+                            Enlem = 39.776797000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111168,
+                            Aciklama = "EGO durak no 11168.",
+                            Ad = "Nesibe Aydın Okulları (11168)",
+                            Boylam = 32.765196000000003,
+                            Enlem = 39.780749999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111169,
+                            Aciklama = "EGO durak no 11169.",
+                            Ad = "Şiringölköy Sitesi (11169)",
+                            Boylam = 32.767710999999998,
+                            Enlem = 39.781387000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111170,
+                            Aciklama = "EGO durak no 11170.",
+                            Ad = "774 Sk. (11170)",
+                            Boylam = 32.794420000000002,
+                            Enlem = 39.793779000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111171,
+                            Aciklama = "EGO durak no 11171.",
+                            Ad = "Cemre Parkı (11171)",
+                            Boylam = 32.796394999999997,
+                            Enlem = 39.795582000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111172,
+                            Aciklama = "EGO durak no 11172.",
+                            Ad = "AVM 1.Durak (11172)",
+                            Boylam = 32.798462000000001,
+                            Enlem = 39.815900999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111173,
+                            Aciklama = "EGO durak no 11173.",
+                            Ad = "Cemre Parkı (11173)",
+                            Boylam = 32.797628000000003,
+                            Enlem = 39.796382999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111174,
+                            Aciklama = "EGO durak no 11174.",
+                            Ad = "Güney Sitesi (11174)",
+                            Boylam = 32.774984000000003,
+                            Enlem = 39.784899000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111177,
+                            Aciklama = "EGO durak no 11177.",
+                            Ad = "Güzel Yalı Evleri (11177)",
+                            Boylam = 32.793258000000002,
+                            Enlem = 39.791142000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111178,
+                            Aciklama = "EGO durak no 11178.",
+                            Ad = "Güzel Yalı Evleri (11178)",
+                            Boylam = 32.792878999999999,
+                            Enlem = 39.791220000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111179,
+                            Aciklama = "EGO durak no 11179.",
+                            Ad = "Gölkonakları (11179)",
+                            Boylam = 32.790283000000002,
+                            Enlem = 39.786144999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111180,
+                            Aciklama = "EGO durak no 11180.",
+                            Ad = "Gölkonakları (11180)",
+                            Boylam = 32.790134000000002,
+                            Enlem = 39.786372,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111181,
+                            Aciklama = "EGO durak no 11181.",
+                            Ad = "Mogan Parkı (11181)",
+                            Boylam = 32.786081000000003,
+                            Enlem = 39.781641999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111182,
+                            Aciklama = "EGO durak no 11182.",
+                            Ad = "Mogan Park (11182)",
+                            Boylam = 32.785797000000002,
+                            Enlem = 39.781860999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111183,
+                            Aciklama = "EGO durak no 11183.",
+                            Ad = "Patalya Hotel (11183)",
+                            Boylam = 32.780617999999997,
+                            Enlem = 39.779654000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111185,
+                            Aciklama = "EGO durak no 11185.",
+                            Ad = "Sayıştay Eğitim Merkezi (11185)",
+                            Boylam = 32.776657,
+                            Enlem = 39.775269999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111186,
+                            Aciklama = "EGO durak no 11186.",
+                            Ad = "Patalya Otel (11186)",
+                            Boylam = 32.780943999999998,
+                            Enlem = 39.779029000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111187,
+                            Aciklama = "EGO durak no 11187.",
+                            Ad = "Karçiçeği Sitesi (11187)",
+                            Boylam = 32.770586000000002,
+                            Enlem = 39.778792000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111204,
+                            Aciklama = "EGO durak no 11204.",
+                            Ad = "İncek Kavşağı (11204)",
+                            Boylam = 32.806775000000002,
+                            Enlem = 39.843724999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111205,
+                            Aciklama = "EGO durak no 11205.",
+                            Ad = "İncek Kavşağı (11205)",
+                            Boylam = 32.807395,
+                            Enlem = 39.843510000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111206,
+                            Aciklama = "EGO durak no 11206.",
+                            Ad = "Dikmen Kavşağı (11206)",
+                            Boylam = 32.810448999999998,
+                            Enlem = 39.848835000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111207,
+                            Aciklama = "EGO durak no 11207.",
+                            Ad = "Dikmen Kavşağı (11207)",
+                            Boylam = 32.810994000000001,
+                            Enlem = 39.850484999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111246,
+                            Aciklama = "EGO durak no 11246.",
+                            Ad = "Ankara Cd. (11246)",
+                            Boylam = 32.806828000000003,
+                            Enlem = 39.791403000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111252,
+                            Aciklama = "EGO durak no 11252.",
+                            Ad = "Üst Geçit (11252)",
+                            Boylam = 32.806733000000001,
+                            Enlem = 39.796011,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111253,
+                            Aciklama = "EGO durak no 11253.",
+                            Ad = "Fatma Ercan Cami (11253)",
+                            Boylam = 32.807070000000003,
+                            Enlem = 39.793208999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111258,
+                            Aciklama = "EGO durak no 11258.",
+                            Ad = "Baldudak İlkokulu (11258)",
+                            Boylam = 32.800150000000002,
+                            Enlem = 39.795909999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111260,
+                            Aciklama = "EGO durak no 11260.",
+                            Ad = "Jandarma (11260)",
+                            Boylam = 32.80312,
+                            Enlem = 39.792119,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111261,
+                            Aciklama = "EGO durak no 11261.",
+                            Ad = "Jandarma (11261)",
+                            Boylam = 32.802928999999999,
+                            Enlem = 39.792098000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111269,
+                            Aciklama = "EGO durak no 11269.",
+                            Ad = "Yunus Emre Parkı (11269)",
+                            Boylam = 32.802517000000002,
+                            Enlem = 39.803834000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111270,
+                            Aciklama = "EGO durak no 11270.",
+                            Ad = "Sanayi Sitesi (11270)",
+                            Boylam = 32.803075,
+                            Enlem = 39.808416000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111271,
+                            Aciklama = "EGO durak no 11271.",
+                            Ad = "Gölbaşı Sanayi Sitesi (11271)",
+                            Boylam = 32.803286,
+                            Enlem = 39.809249999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111272,
+                            Aciklama = "EGO durak no 11272.",
+                            Ad = "Şelale Parkı (11272)",
+                            Boylam = 32.803975000000001,
+                            Enlem = 39.805325000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111273,
+                            Aciklama = "EGO durak no 11273.",
+                            Ad = "Gölbaşı Mezarlığı (11273)",
+                            Boylam = 32.804147999999998,
+                            Enlem = 39.806418999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111275,
+                            Aciklama = "EGO durak no 11275.",
+                            Ad = "Gölbaşı Stadyumu (11275)",
+                            Boylam = 32.805509999999998,
+                            Enlem = 39.800566000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111281,
+                            Aciklama = "EGO durak no 11281.",
+                            Ad = "Üniversiteliler Sk. (11281)",
+                            Boylam = 32.802585999999998,
+                            Enlem = 39.799442999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111288,
+                            Aciklama = "EGO durak no 11288.",
+                            Ad = "Kurum Belge Arşivi (11288)",
+                            Boylam = 32.821680000000001,
+                            Enlem = 39.780866000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111290,
+                            Aciklama = "EGO durak no 11290.",
+                            Ad = "Seğmenler Sağlık Merkezi (11290)",
+                            Boylam = 32.812652,
+                            Enlem = 39.791117,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111293,
+                            Aciklama = "EGO durak no 11293.",
+                            Ad = "Seğmenler Sağlık Merkezi (11293)",
+                            Boylam = 32.812815000000001,
+                            Enlem = 39.791153999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111304,
+                            Aciklama = "EGO durak no 11304.",
+                            Ad = "Mevlana Parkı (11304)",
+                            Boylam = 32.809835,
+                            Enlem = 39.789521000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111312,
+                            Aciklama = "EGO durak no 11312.",
+                            Ad = "Seymenler (11312)",
+                            Boylam = 32.816491999999997,
+                            Enlem = 39.793027000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111313,
+                            Aciklama = "EGO durak no 11313.",
+                            Ad = "Şehit Oğuz Kaan Usta (11313)",
+                            Boylam = 32.812646999999998,
+                            Enlem = 39.792259999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111314,
+                            Aciklama = "EGO durak no 11314.",
+                            Ad = "Gölbaşı Belediyesi (11314)",
+                            Boylam = 32.804152000000002,
+                            Enlem = 39.788991000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111317,
+                            Aciklama = "EGO durak no 11317.",
+                            Ad = "Gölbaşı Kaymakamlık (11317)",
+                            Boylam = 32.807845,
+                            Enlem = 39.786527,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111319,
+                            Aciklama = "EGO durak no 11319.",
+                            Ad = "288 Sk. (11319)",
+                            Boylam = 32.811106000000002,
+                            Enlem = 39.786197999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111320,
+                            Aciklama = "EGO durak no 11320.",
+                            Ad = "Mevlana Camii (11320)",
+                            Boylam = 32.813611999999999,
+                            Enlem = 39.786501000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111321,
+                            Aciklama = "EGO durak no 11321.",
+                            Ad = "Seğmenler Mahallesi Muhtarlığı (11321)",
+                            Boylam = 32.815244,
+                            Enlem = 39.789534000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111323,
+                            Aciklama = "EGO durak no 11323.",
+                            Ad = "Gölbaşı Belediyesi (11323)",
+                            Boylam = 32.804256000000002,
+                            Enlem = 39.789160000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111326,
+                            Aciklama = "EGO durak no 11326.",
+                            Ad = "288 Sk. (11326)",
+                            Boylam = 32.811003999999997,
+                            Enlem = 39.786380000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111327,
+                            Aciklama = "EGO durak no 11327.",
+                            Ad = "Mevlana Camii (11327)",
+                            Boylam = 32.813617000000001,
+                            Enlem = 39.786625999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111328,
+                            Aciklama = "EGO durak no 11328.",
+                            Ad = "Seğmenler Mahallesi Muhtarlığı (11328)",
+                            Boylam = 32.815269999999998,
+                            Enlem = 39.789386,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111329,
+                            Aciklama = "EGO durak no 11329.",
+                            Ad = "Yabancı Diller (11329)",
+                            Boylam = 32.819113999999999,
+                            Enlem = 39.783127999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111339,
+                            Aciklama = "EGO durak no 11339.",
+                            Ad = "Öğretmenler Sitesi (11339)",
+                            Boylam = 32.819550999999997,
+                            Enlem = 39.788080000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111362,
+                            Aciklama = "EGO durak no 11362.",
+                            Ad = "Yıldız Camii (11362)",
+                            Boylam = 32.842761000000003,
+                            Enlem = 39.796469999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111367,
+                            Aciklama = "EGO durak no 11367.",
+                            Ad = "Gediz Sk. (11367)",
+                            Boylam = 32.840637999999998,
+                            Enlem = 39.791590999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111368,
+                            Aciklama = "EGO durak no 11368.",
+                            Ad = "Hilal Camii (11368)",
+                            Boylam = 32.843384999999998,
+                            Enlem = 39.790779000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111369,
+                            Aciklama = "EGO durak no 11369.",
+                            Ad = "Köyceğiz Gölü Cd. (11369)",
+                            Boylam = 32.843386000000002,
+                            Enlem = 39.793717000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111372,
+                            Aciklama = "EGO durak no 11372.",
+                            Ad = "Manyas Gölü Cd. (11372)",
+                            Boylam = 32.845171999999998,
+                            Enlem = 39.794483,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111373,
+                            Aciklama = "EGO durak no 11373.",
+                            Ad = "Şht.Sebahattin Koçak Anadolu İmam Hatip Lise (11373)",
+                            Boylam = 32.846563000000003,
+                            Enlem = 39.791694999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111374,
+                            Aciklama = "EGO durak no 11374.",
+                            Ad = "Sapanca Gölü Cd. (11374)",
+                            Boylam = 32.847752,
+                            Enlem = 39.795903000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111375,
+                            Aciklama = "EGO durak no 11375.",
+                            Ad = "Park Eymir Ticaret Merkezi (11375)",
+                            Boylam = 32.848928999999998,
+                            Enlem = 39.792546000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111376,
+                            Aciklama = "EGO durak no 11376.",
+                            Ad = "Akçay Cd. (11376)",
+                            Boylam = 32.850765000000003,
+                            Enlem = 39.794851000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111377,
+                            Aciklama = "EGO durak no 11377.",
+                            Ad = "Yedigöller Cd. (11377)",
+                            Boylam = 32.851277000000003,
+                            Enlem = 39.792293999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111383,
+                            Aciklama = "EGO durak no 11383.",
+                            Ad = "Eğirdir Gölü Cd. (11383)",
+                            Boylam = 32.839089999999999,
+                            Enlem = 39.794778999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111431,
+                            Aciklama = "EGO durak no 11431.",
+                            Ad = "Zübeyde Hanım Yurt Müdürlüğü (11431)",
+                            Boylam = 32.816561,
+                            Enlem = 39.927981000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111433,
+                            Aciklama = "EGO durak no 11433.",
+                            Ad = "Bahçelievler (11433)",
+                            Boylam = 32.816930999999997,
+                            Enlem = 39.927807999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111440,
+                            Aciklama = "EGO durak no 11440.",
+                            Ad = "Gazi Hastanesi (11440)",
+                            Boylam = 32.822192000000001,
+                            Enlem = 39.935409,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111442,
+                            Aciklama = "EGO durak no 11442.",
+                            Ad = "Gazi Hastanesi (11442)",
+                            Boylam = 32.822592,
+                            Enlem = 39.935198999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111462,
+                            Aciklama = "EGO durak no 11462.",
+                            Ad = "Diş Hekimliği Fakültesi (11462)",
+                            Boylam = 32.824651000000003,
+                            Enlem = 39.937880999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111467,
+                            Aciklama = "EGO durak no 11467.",
+                            Ad = "Etiler Ordu Evi (11467)",
+                            Boylam = 32.826628999999997,
+                            Enlem = 39.941158000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111469,
+                            Aciklama = "EGO durak no 11469.",
+                            Ad = "Etiler Ordu Evi (11469)",
+                            Boylam = 32.827458,
+                            Enlem = 39.94144,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111474,
+                            Aciklama = "EGO durak no 11474.",
+                            Ad = "Diş Hekimliği Fakültesi (11474)",
+                            Boylam = 32.824184000000002,
+                            Enlem = 39.937944999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111521,
+                            Aciklama = "EGO durak no 11521.",
+                            Ad = "Emniyet Sarayı (11521)",
+                            Boylam = 32.833669999999998,
+                            Enlem = 39.948822,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111527,
+                            Aciklama = "EGO durak no 11527.",
+                            Ad = "Atatürk Kültür Merkezi (11527)",
+                            Boylam = 32.842616,
+                            Enlem = 39.945563,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111554,
+                            Aciklama = "EGO durak no 11554.",
+                            Ad = "Çevikkuvvet (11554)",
+                            Boylam = 32.838858999999999,
+                            Enlem = 39.948345000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111558,
+                            Aciklama = "EGO durak no 11558.",
+                            Ad = "19 Mayıs Stadyumu (11558)",
+                            Boylam = 32.847830000000002,
+                            Enlem = 39.94173,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111615,
+                            Aciklama = "EGO durak no 11615.",
+                            Ad = "Kızılay (11615)",
+                            Boylam = 32.854474000000003,
+                            Enlem = 39.924163,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111620,
+                            Aciklama = "EGO durak no 11620.",
+                            Ad = "Kızılay (11620)",
+                            Boylam = 32.854573000000002,
+                            Enlem = 39.923226999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111648,
+                            Aciklama = "EGO durak no 11648.",
+                            Ad = "Opera (11648)",
+                            Boylam = 32.854025,
+                            Enlem = 39.936076,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111666,
+                            Aciklama = "EGO durak no 11666.",
+                            Ad = "Sıhhiye (11666)",
+                            Boylam = 32.854640000000003,
+                            Enlem = 39.928722,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111858,
+                            Aciklama = "EGO durak no 11858.",
+                            Ad = "Hacı Hasan Kavşağı (11858)",
+                            Boylam = 32.755628999999999,
+                            Enlem = 39.744777999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111868,
+                            Aciklama = "EGO durak no 11868.",
+                            Ad = "Aquapark (11868)",
+                            Boylam = 32.768123000000003,
+                            Enlem = 39.766747000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111870,
+                            Aciklama = "EGO durak no 11870.",
+                            Ad = "Çevre Ve Orman Bakanlığı Labaratuvarı (11870)",
+                            Boylam = 32.772669,
+                            Enlem = 39.770783000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111871,
+                            Aciklama = "EGO durak no 11871.",
+                            Ad = "Çevre Ve Orman Bakanlığı Labaratuvarı (11871)",
+                            Boylam = 32.772288000000003,
+                            Enlem = 39.770885999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111875,
+                            Aciklama = "EGO durak no 11875.",
+                            Ad = "Hacılar Kavşağı (11875)",
+                            Boylam = 32.764570999999997,
+                            Enlem = 39.761989999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111876,
+                            Aciklama = "EGO durak no 11876.",
+                            Ad = "431.Sk. (11876)",
+                            Boylam = 32.761870000000002,
+                            Enlem = 39.757680000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111879,
+                            Aciklama = "EGO durak no 11879.",
+                            Ad = "Cemil Özgür Villaları (11879)",
+                            Boylam = 32.765014999999998,
+                            Enlem = 39.774006999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111880,
+                            Aciklama = "EGO durak no 11880.",
+                            Ad = "Gökkuşağı Sitesi (11880)",
+                            Boylam = 32.744208,
+                            Enlem = 39.768020999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111881,
+                            Aciklama = "EGO durak no 11881.",
+                            Ad = "Üçhisar Sitesi (11881)",
+                            Boylam = 32.745806999999999,
+                            Enlem = 39.765895,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111980,
+                            Aciklama = "EGO durak no 11980.",
+                            Ad = "Karaoğlan Cami (11980)",
+                            Boylam = 32.832698000000001,
+                            Enlem = 39.736569000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111997,
+                            Aciklama = "EGO durak no 11997.",
+                            Ad = "Gençler Durağı (11997)",
+                            Boylam = 32.827185999999998,
+                            Enlem = 39.734879999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 111998,
+                            Aciklama = "EGO durak no 11998.",
+                            Ad = "Serpme Evler Durağı (11998)",
+                            Boylam = 32.832202000000002,
+                            Enlem = 39.738664999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112101,
+                            Aciklama = "EGO durak no 12101.",
+                            Ad = "Karayolları Genel Müdürlüğü (12101)",
+                            Boylam = 32.843494999999997,
+                            Enlem = 39.915016999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112102,
+                            Aciklama = "EGO durak no 12102.",
+                            Ad = "Karayolları Genel Müdürlüğü (12102)",
+                            Boylam = 32.843035,
+                            Enlem = 39.915517999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112213,
+                            Aciklama = "EGO durak no 12213.",
+                            Ad = "Milli Eğitim Bakanlığı (12213)",
+                            Boylam = 32.854058999999999,
+                            Enlem = 39.917095000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112218,
+                            Aciklama = "EGO durak no 12218.",
+                            Ad = "Güvenpark (12218)",
+                            Boylam = 32.854374,
+                            Enlem = 39.919324000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112513,
+                            Aciklama = "EGO durak no 12513.",
+                            Ad = "Sevgi Çiçeği İlköğretim Okulu (12513)",
+                            Boylam = 32.809119000000003,
+                            Enlem = 39.785409000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112514,
+                            Aciklama = "EGO durak no 12514.",
+                            Ad = "Cumhuriyet Parkı (12514)",
+                            Boylam = 32.807493000000001,
+                            Enlem = 39.784846000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112517,
+                            Aciklama = "EGO durak no 12517.",
+                            Ad = "Diş Hastanesi (12517)",
+                            Boylam = 32.808064000000002,
+                            Enlem = 39.784010000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112530,
+                            Aciklama = "EGO durak no 12530.",
+                            Ad = "Serkent Sitesi (12530)",
+                            Boylam = 32.808276999999997,
+                            Enlem = 39.766719999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112573,
+                            Aciklama = "EGO durak no 12573.",
+                            Ad = "Öğrenci Yurtları (12573)",
+                            Boylam = 32.810127999999999,
+                            Enlem = 39.783363000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112579,
+                            Aciklama = "EGO durak no 12579.",
+                            Ad = "Öğrenci Yurtları (12579)",
+                            Boylam = 32.810839999999999,
+                            Enlem = 39.783465999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112580,
+                            Aciklama = "EGO durak no 12580.",
+                            Ad = "Yurtlar (12580)",
+                            Boylam = 32.816811000000001,
+                            Enlem = 39.7791,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112585,
+                            Aciklama = "EGO durak no 12585.",
+                            Ad = "Şehit Oğuz Kaan Usta (12585)",
+                            Boylam = 32.812832,
+                            Enlem = 39.792088999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112586,
+                            Aciklama = "EGO durak no 12586.",
+                            Ad = "Seymenler (12586)",
+                            Boylam = 32.817563,
+                            Enlem = 39.793021000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112606,
+                            Aciklama = "EGO durak no 12606.",
+                            Ad = "Belmek (12606)",
+                            Boylam = 32.846693999999999,
+                            Enlem = 39.792622999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112632,
+                            Aciklama = "EGO durak no 12632.",
+                            Ad = "Öğretmenler Sitesi (12632)",
+                            Boylam = 32.819021999999997,
+                            Enlem = 39.788558000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112636,
+                            Aciklama = "EGO durak no 12636.",
+                            Ad = "Mevlana Parkı (12636)",
+                            Boylam = 32.809998999999998,
+                            Enlem = 39.789301999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112707,
+                            Aciklama = "EGO durak no 12707.",
+                            Ad = "Çeviker Konakları (12707)",
+                            Boylam = 32.745604,
+                            Enlem = 39.774360000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112708,
+                            Aciklama = "EGO durak no 12708.",
+                            Ad = "Gölbaşı Şehit Ahmet Özsoy Devlet Hastanesi (12708)",
+                            Boylam = 32.829611999999997,
+                            Enlem = 39.790078999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112709,
+                            Aciklama = "EGO durak no 12709.",
+                            Ad = "Gölbaşı Şehit Ahmet Özsoy Devlet Hastanesi (12709)",
+                            Boylam = 32.828667000000003,
+                            Enlem = 39.790435000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112710,
+                            Aciklama = "EGO durak no 12710.",
+                            Ad = "Tuz Gölü Cd. (12710)",
+                            Boylam = 32.844107999999999,
+                            Enlem = 39.788910999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112711,
+                            Aciklama = "EGO durak no 12711.",
+                            Ad = "Tuz Gölü Cd. (12711)",
+                            Boylam = 32.844054,
+                            Enlem = 39.788823000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112712,
+                            Aciklama = "EGO durak no 12712.",
+                            Ad = "Kreş Durağı (12712)",
+                            Boylam = 32.832836999999998,
+                            Enlem = 39.788713999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112713,
+                            Aciklama = "EGO durak no 12713.",
+                            Ad = "Kreş Durağı (12713)",
+                            Boylam = 32.833025999999997,
+                            Enlem = 39.788463999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112714,
+                            Aciklama = "EGO durak no 12714.",
+                            Ad = "Erdem Beyazıt Anadolu Lisesi (12714)",
+                            Boylam = 32.843263999999998,
+                            Enlem = 39.787258000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112715,
+                            Aciklama = "EGO durak no 12715.",
+                            Ad = "Erdem Beyazıt Anadolu Lisesi (12715)",
+                            Boylam = 32.842987000000001,
+                            Enlem = 39.78736,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112720,
+                            Aciklama = "EGO durak no 12720.",
+                            Ad = "Spor Bilimleri Fakültesi (12720)",
+                            Boylam = 32.821061999999998,
+                            Enlem = 39.778475,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112727,
+                            Aciklama = "EGO durak no 12727.",
+                            Ad = "Fizikçiler Sitesi (12727)",
+                            Boylam = 32.748122000000002,
+                            Enlem = 39.774985000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112728,
+                            Aciklama = "EGO durak no 12728.",
+                            Ad = "Gölbaşı Kaymakamlık (12728)",
+                            Boylam = 32.807806999999997,
+                            Enlem = 39.786524999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112746,
+                            Aciklama = "EGO durak no 12746.",
+                            Ad = "Ankara Üniversitesi Teknokent (12746)",
+                            Boylam = 32.813712000000002,
+                            Enlem = 39.782539999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112747,
+                            Aciklama = "EGO durak no 12747.",
+                            Ad = "Güvenpark (12747)",
+                            Boylam = 32.854384000000003,
+                            Enlem = 39.918967000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112754,
+                            Aciklama = "EGO durak no 12754.",
+                            Ad = "Bahçeli Park (12754)",
+                            Boylam = 32.818530000000003,
+                            Enlem = 39.785742999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112755,
+                            Aciklama = "EGO durak no 12755.",
+                            Ad = "Bahçeli Park (12755)",
+                            Boylam = 32.818662000000003,
+                            Enlem = 39.785553,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112758,
+                            Aciklama = "EGO durak no 12758.",
+                            Ad = "Akköprü (12758)",
+                            Boylam = 32.834496999999999,
+                            Enlem = 39.950622000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112765,
+                            Aciklama = "EGO durak no 12765.",
+                            Ad = "Şehir Parkı (12765)",
+                            Boylam = 32.822850000000003,
+                            Enlem = 39.792974000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112766,
+                            Aciklama = "EGO durak no 12766.",
+                            Ad = "Şehir Parkı (12766)",
+                            Boylam = 32.822229999999998,
+                            Enlem = 39.793244999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112804,
+                            Aciklama = "EGO durak no 12804.",
+                            Ad = "35.Cd. (12804)",
+                            Boylam = 32.817242,
+                            Enlem = 39.775060000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112806,
+                            Aciklama = "EGO durak no 12806.",
+                            Ad = "Gürşen Sitesi (12806)",
+                            Boylam = 32.813647000000003,
+                            Enlem = 39.774348000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112807,
+                            Aciklama = "EGO durak no 12807.",
+                            Ad = "Şenpınar Sitesi (12807)",
+                            Boylam = 32.810859999999998,
+                            Enlem = 39.774115000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112808,
+                            Aciklama = "EGO durak no 12808.",
+                            Ad = "Hanımlar Lokali (12808)",
+                            Boylam = 32.813949999999998,
+                            Enlem = 39.771006999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112809,
+                            Aciklama = "EGO durak no 12809.",
+                            Ad = "Yeşil Dostlar Sitesi (12809)",
+                            Boylam = 32.815109999999997,
+                            Enlem = 39.767980999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112810,
+                            Aciklama = "EGO durak no 12810.",
+                            Ad = "Papatya Sitesi (12810)",
+                            Boylam = 32.817784000000003,
+                            Enlem = 39.766666999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112811,
+                            Aciklama = "EGO durak no 12811.",
+                            Ad = "TRT Haberciler Evleri (12811)",
+                            Boylam = 32.822986,
+                            Enlem = 39.771023999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112812,
+                            Aciklama = "EGO durak no 12812.",
+                            Ad = "208.Sk. (12812)",
+                            Boylam = 32.826818000000003,
+                            Enlem = 39.773130000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 112826,
+                            Aciklama = "EGO durak no 12826.",
+                            Ad = "Turhan Dökmeci İlkokulu (12826)",
+                            Boylam = 32.810713,
+                            Enlem = 39.867719000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113114,
+                            Aciklama = "EGO durak no 13114.",
+                            Ad = "Serpme Evler Durağı (13114)",
+                            Boylam = 32.831961,
+                            Enlem = 39.740363000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113115,
+                            Aciklama = "EGO durak no 13115.",
+                            Ad = "Karaoğlan Cami (13115)",
+                            Boylam = 32.832504999999998,
+                            Enlem = 39.736584999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113116,
+                            Aciklama = "EGO durak no 13116.",
+                            Ad = "Gençler Durağı (13116)",
+                            Boylam = 32.827185999999998,
+                            Enlem = 39.734879999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113143,
+                            Aciklama = "EGO durak no 13143.",
+                            Ad = "Eymir Yurdu (13143)",
+                            Boylam = 32.836323,
+                            Enlem = 39.786839999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113144,
+                            Aciklama = "EGO durak no 13144.",
+                            Ad = "Safa Okulları (13144)",
+                            Boylam = 32.836181000000003,
+                            Enlem = 39.787382000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113157,
+                            Aciklama = "EGO durak no 13157.",
+                            Ad = "Adem Bilhan Uysal İlkokulu (13157)",
+                            Boylam = 32.853926999999999,
+                            Enlem = 39.794207,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113158,
+                            Aciklama = "EGO durak no 13158.",
+                            Ad = "Işıklı Göl Durağı (13158)",
+                            Boylam = 32.853561999999997,
+                            Enlem = 39.792552999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113165,
+                            Aciklama = "EGO durak no 13165.",
+                            Ad = "İmam Hatip Lisesi (13165)",
+                            Boylam = 32.825982000000003,
+                            Enlem = 39.792026,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113166,
+                            Aciklama = "EGO durak no 13166.",
+                            Ad = "İmam Hatip Lisesi (13166)",
+                            Boylam = 32.826082,
+                            Enlem = 39.792268999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113181,
+                            Aciklama = "EGO durak no 13181.",
+                            Ad = "Yabancı Diller (13181)",
+                            Boylam = 32.819159999999997,
+                            Enlem = 39.783250000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113182,
+                            Aciklama = "EGO durak no 13182.",
+                            Ad = "Kurum Belge Arşivi (13182)",
+                            Boylam = 32.821798999999999,
+                            Enlem = 39.780889999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113183,
+                            Aciklama = "EGO durak no 13183.",
+                            Ad = "Spor Bilimleri Fakültesi (13183)",
+                            Boylam = 32.821212000000003,
+                            Enlem = 39.778385,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113184,
+                            Aciklama = "EGO durak no 13184.",
+                            Ad = "Yurtlar (13184)",
+                            Boylam = 32.816780999999999,
+                            Enlem = 39.77899,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113185,
+                            Aciklama = "EGO durak no 13185.",
+                            Ad = "Ankara Üniversitesi Teknokent (13185)",
+                            Boylam = 32.814368999999999,
+                            Enlem = 39.782651000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113202,
+                            Aciklama = "EGO durak no 13202.",
+                            Ad = "Akpınar (13202)",
+                            Boylam = 32.809781999999998,
+                            Enlem = 39.858995999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113222,
+                            Aciklama = "EGO durak no 13222.",
+                            Ad = "Darüşşifa (13222)",
+                            Boylam = 32.798904999999998,
+                            Enlem = 39.799923,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113223,
+                            Aciklama = "EGO durak no 13223.",
+                            Ad = "Meslek Lisesi (13223)",
+                            Boylam = 32.799515,
+                            Enlem = 39.802396999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113224,
+                            Aciklama = "EGO durak no 13224.",
+                            Ad = "Şehit Gaffar Okkan (13224)",
+                            Boylam = 32.802354000000001,
+                            Enlem = 39.799394999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113225,
+                            Aciklama = "EGO durak no 13225.",
+                            Ad = "Osmanlı Parkı (13225)",
+                            Boylam = 32.801996000000003,
+                            Enlem = 39.795211999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113229,
+                            Aciklama = "EGO durak no 13229.",
+                            Ad = "Umut Park (13229)",
+                            Boylam = 32.812860999999998,
+                            Enlem = 39.761929000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113230,
+                            Aciklama = "EGO durak no 13230.",
+                            Ad = "Gölbaşı Anadolu Lisesi (13230)",
+                            Boylam = 32.820095999999999,
+                            Enlem = 39.768416000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113233,
+                            Aciklama = "EGO durak no 13233.",
+                            Ad = "Trafo Durağı (13233)",
+                            Boylam = 32.827390999999999,
+                            Enlem = 39.785426000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113234,
+                            Aciklama = "EGO durak no 13234.",
+                            Ad = "İbrahim Sıtkı Göçmen Parkı (13234)",
+                            Boylam = 32.821550999999999,
+                            Enlem = 39.787596999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113235,
+                            Aciklama = "EGO durak no 13235.",
+                            Ad = "Gölbaşı Şehit Özel Harekatçılar Öğrenci Yurdu (13235)",
+                            Boylam = 32.814844000000001,
+                            Enlem = 39.779262000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113525,
+                            Aciklama = "EGO durak no 13525.",
+                            Ad = "Özgür Sitesi (13525)",
+                            Boylam = 32.814365000000002,
+                            Enlem = 39.764360000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113804,
+                            Aciklama = "EGO durak no 13804.",
+                            Ad = "Milli İrade Öğrenci Yurdu (13804)",
+                            Boylam = 32.816943000000002,
+                            Enlem = 39.776539999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113805,
+                            Aciklama = "EGO durak no 13805.",
+                            Ad = "Milli İrade Öğrenci Yurdu (13805)",
+                            Boylam = 32.817216000000002,
+                            Enlem = 39.776681000000004,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113806,
+                            Aciklama = "EGO durak no 13806.",
+                            Ad = "Gölbaşı Şehit Özel Harekatçılar Öğrenci Yurdu (13806)",
+                            Boylam = 32.815190000000001,
+                            Enlem = 39.779108000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113842,
+                            Aciklama = "EGO durak no 13842.",
+                            Ad = "Karaoğlan Mahallesi (13842)",
+                            Boylam = 32.829858000000002,
+                            Enlem = 39.741467,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113843,
+                            Aciklama = "EGO durak no 13843.",
+                            Ad = "Karaoğlan Mahallesi (13843)",
+                            Boylam = 32.829855999999999,
+                            Enlem = 39.741664,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113856,
+                            Aciklama = "EGO durak no 13856.",
+                            Ad = "407.Sk. (13856)",
+                            Boylam = 32.803601,
+                            Enlem = 39.801707999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113898,
+                            Aciklama = "EGO durak no 13898.",
+                            Ad = "Karaoğlan Mahallesi (13898)",
+                            Boylam = 32.826255000000003,
+                            Enlem = 39.746994999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 113951,
+                            Aciklama = "EGO durak no 13951.",
+                            Ad = "492.Cd. (13951)",
+                            Boylam = 32.751429000000002,
+                            Enlem = 39.775770999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114022,
+                            Aciklama = "EGO durak no 14022.",
+                            Ad = "279.Cd. (14022)",
+                            Boylam = 32.807569999999998,
+                            Enlem = 39.789394000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114043,
+                            Aciklama = "EGO durak no 14043.",
+                            Ad = "Gölbaşı Hareket Noktası (14043)",
+                            Boylam = 32.815404000000001,
+                            Enlem = 39.767816000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114044,
+                            Aciklama = "EGO durak no 14044.",
+                            Ad = "Kır Çiçeği Evleri (14044)",
+                            Boylam = 32.816800999999998,
+                            Enlem = 39.772568,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114045,
+                            Aciklama = "EGO durak no 14045.",
+                            Ad = "Başkent Sitesi (14045)",
+                            Boylam = 32.81653,
+                            Enlem = 39.772776999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114052,
+                            Aciklama = "EGO durak no 14052.",
+                            Ad = "Yağmur Evler Sitesi (14052)",
+                            Boylam = 32.830609000000003,
+                            Enlem = 39.784205999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114059,
+                            Aciklama = "EGO durak no 14059.",
+                            Ad = "Yağmur Evler Sitesi (14059)",
+                            Boylam = 32.830568999999997,
+                            Enlem = 39.784044999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114122,
+                            Aciklama = "EGO durak no 14122.",
+                            Ad = "441.Sk. (14122)",
+                            Boylam = 32.758459000000002,
+                            Enlem = 39.76981,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114123,
+                            Aciklama = "EGO durak no 14123.",
+                            Ad = "Kırevleri Durağı (14123)",
+                            Boylam = 32.751027999999998,
+                            Enlem = 39.769396999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114142,
+                            Aciklama = "EGO durak no 14142.",
+                            Ad = "438.Cd. (14142)",
+                            Boylam = 32.765343000000001,
+                            Enlem = 39.769432999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114153,
+                            Aciklama = "EGO durak no 14153.",
+                            Ad = "Yunus Emre Parkı (14153)",
+                            Boylam = 32.802987999999999,
+                            Enlem = 39.803548999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114194,
+                            Aciklama = "EGO durak no 14194.",
+                            Ad = "35.Cd. (14194)",
+                            Boylam = 32.817518,
+                            Enlem = 39.774538,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114195,
+                            Aciklama = "EGO durak no 14195.",
+                            Ad = "Anaokulu (14195)",
+                            Boylam = 32.824947000000002,
+                            Enlem = 39.786341,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114196,
+                            Aciklama = "EGO durak no 14196.",
+                            Ad = "Anaokulu (14196)",
+                            Boylam = 32.824874999999999,
+                            Enlem = 39.786088999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114365,
+                            Aciklama = "EGO durak no 14365.",
+                            Ad = "607.Cd. (14365)",
+                            Boylam = 32.777631999999997,
+                            Enlem = 39.783374999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114379,
+                            Aciklama = "EGO durak no 14379.",
+                            Ad = "Haymana Yolu (14379)",
+                            Boylam = 32.759703999999999,
+                            Enlem = 39.753534999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114380,
+                            Aciklama = "EGO durak no 14380.",
+                            Ad = "Haymana Yolu (14380)",
+                            Boylam = 32.759984000000003,
+                            Enlem = 39.753314000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114385,
+                            Aciklama = "EGO durak no 14385.",
+                            Ad = "936.Sk. (14385)",
+                            Boylam = 32.811276999999997,
+                            Enlem = 39.791404,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114386,
+                            Aciklama = "EGO durak no 14386.",
+                            Ad = "936.Sk. (14386)",
+                            Boylam = 32.811408,
+                            Enlem = 39.791257000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114403,
+                            Aciklama = "EGO durak no 14403.",
+                            Ad = "Rüyakent Sitesi (14403)",
+                            Boylam = 32.818852999999997,
+                            Enlem = 39.755499,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114404,
+                            Aciklama = "EGO durak no 14404.",
+                            Ad = "Rüyakent Sitesi (14404)",
+                            Boylam = 32.818978000000001,
+                            Enlem = 39.755543000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114556,
+                            Aciklama = "EGO durak no 14556.",
+                            Ad = "Nilüfer Sk. (14556)",
+                            Boylam = 32.746008000000003,
+                            Enlem = 39.769036,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114610,
+                            Aciklama = "EGO durak no 14610.",
+                            Ad = "Hacılar Blv. (14610)",
+                            Boylam = 32.759264999999999,
+                            Enlem = 39.761994999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114659,
+                            Aciklama = "EGO durak no 14659.",
+                            Ad = "Luna Gölbaşı Sitesi (14659)",
+                            Boylam = 32.821838,
+                            Enlem = 39.764142999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114670,
+                            Aciklama = "EGO durak no 14670.",
+                            Ad = "Örencik Mahallesi (14670)",
+                            Boylam = 32.834237000000002,
+                            Enlem = 39.781067,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114671,
+                            Aciklama = "EGO durak no 14671.",
+                            Ad = "71.Cd. (14671)",
+                            Boylam = 32.816822999999999,
+                            Enlem = 39.757683999999998,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114672,
+                            Aciklama = "EGO durak no 14672.",
+                            Ad = "71.Cd. (14672)",
+                            Boylam = 32.816901000000001,
+                            Enlem = 39.757750999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114687,
+                            Aciklama = "EGO durak no 14687.",
+                            Ad = "Yunus Emre Camii (14687)",
+                            Boylam = 32.815877,
+                            Enlem = 39.769973,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114688,
+                            Aciklama = "EGO durak no 14688.",
+                            Ad = "Yunus Emre Camii (14688)",
+                            Boylam = 32.815537999999997,
+                            Enlem = 39.769975000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114700,
+                            Aciklama = "EGO durak no 14700.",
+                            Ad = "Örencik Mahallesi (14700)",
+                            Boylam = 32.834083,
+                            Enlem = 39.781101,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114702,
+                            Aciklama = "EGO durak no 14702.",
+                            Ad = "Gölbaşı Haymana Yolu (14702)",
+                            Boylam = 32.758014000000003,
+                            Enlem = 39.750160999999999,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 114703,
+                            Aciklama = "EGO durak no 14703.",
+                            Ad = "Gölbaşı Haymana Yolu (14703)",
+                            Boylam = 32.758197000000003,
+                            Enlem = 39.749876,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 130003,
+                            Aciklama = "EGO durak no 30003.",
+                            Ad = "Opera (30003)",
+                            Boylam = 32.854438000000002,
+                            Enlem = 39.936095000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 130004,
+                            Aciklama = "EGO durak no 30004.",
+                            Ad = "Sıhhiye (30004)",
+                            Boylam = 32.855248000000003,
+                            Enlem = 39.928584000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 130062,
+                            Aciklama = "EGO durak no 30062.",
+                            Ad = "Sıhhiye (30062)",
+                            Boylam = 32.855035000000001,
+                            Enlem = 39.929367999999997,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 130385,
+                            Aciklama = "EGO durak no 30385.",
+                            Ad = "Opera (30385)",
+                            Boylam = 32.854435000000002,
+                            Enlem = 39.936247000000002,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 140452,
+                            Aciklama = "EGO durak no 40452.",
+                            Ad = "Otel Durağı (40452)",
+                            Boylam = 32.851275999999999,
+                            Enlem = 39.939646000000003,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 140463,
+                            Aciklama = "EGO durak no 40463.",
+                            Ad = "Ulus Ziraat Bankası (40463)",
+                            Boylam = 32.854148000000002,
+                            Enlem = 39.939416000000001,
+                            Tur = "RingDuragi"
+                        },
+                        new
+                        {
+                            Id = 140465,
+                            Aciklama = "EGO durak no 40465.",
+                            Ad = "İlk Meclis Durağı (40465)",
+                            Boylam = 32.852773999999997,
+                            Enlem = 39.940998999999998,
                             Tur = "RingDuragi"
                         });
                 });
@@ -2360,18 +4646,146 @@ namespace KampusPortali.Migrations
                         new
                         {
                             Id = 1,
-                            Aciklama = "Yurtlardan başlayıp yemekhane, bölümler ve dekanlık üzerinden dönen hat.",
-                            Ad = "Ring 1 - Kampüs İçi",
+                            Aciklama = "EGO 101 · 43 km · yaklaşık 73 dakika.",
+                            Ad = "101 Gölbaşı-Haymana Yolu-Bahçelievler",
                             AktifMi = true,
-                            Renk = "#0d6efd"
+                            Renk = "#6A3D9A"
                         },
                         new
                         {
                             Id = 2,
-                            Aciklama = "Teknokent ile yurtlar ve mühendislik binaları arasında çalışır. Hafta sonu sefer yoktur.",
-                            Ad = "Ring 2 - Teknokent",
+                            Aciklama = "EGO 101-1 · 49 km · yaklaşık 83 dakika.",
+                            Ad = "101-1 Gölbaşı-Haymana Yolu-Bahçelievler-Karaoğlan Mahallesi",
                             AktifMi = true,
-                            Renk = "#198754"
+                            Renk = "#6A3D9A"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Aciklama = "EGO 104-1 · 28 km · yaklaşık 45 dakika.",
+                            Ad = "104-1 Gölbaşı-Akköprü",
+                            AktifMi = true,
+                            Renk = "#B03A2E"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Aciklama = "EGO 104-2 · 30 km · yaklaşık 60 dakika.",
+                            Ad = "104-2 Akköprü-Gölbaşı",
+                            AktifMi = true,
+                            Renk = "#B03A2E"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Aciklama = "EGO 105-1 · 29 km · yaklaşık 55 dakika.",
+                            Ad = "105-1 Gölbaşı-Kızılay-Ulus",
+                            AktifMi = true,
+                            Renk = "#CA6F1E"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Aciklama = "EGO 105-2 · 33 km · yaklaşık 70 dakika.",
+                            Ad = "105-2 Ulus-Kızılay-Gölbaşı",
+                            AktifMi = true,
+                            Renk = "#CA6F1E"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            Aciklama = "EGO 105-3 · 24 km · yaklaşık 60 dakika.",
+                            Ad = "105-3 Gölbaşı-Milli Kütüphane",
+                            AktifMi = true,
+                            Renk = "#CA6F1E"
+                        },
+                        new
+                        {
+                            Id = 8,
+                            Aciklama = "EGO 105-4 · 27 km · yaklaşık 60 dakika.",
+                            Ad = "105-4 Milli Kütüphane-Gölbaşı",
+                            AktifMi = true,
+                            Renk = "#CA6F1E"
+                        },
+                        new
+                        {
+                            Id = 9,
+                            Aciklama = "EGO 106-3 · 29 km · yaklaşık 55 dakika.",
+                            Ad = "106-3 Gölbaşı-Yurtlar-AŞTİ-Akköprü-Ulus",
+                            AktifMi = true,
+                            Renk = "#148F77"
+                        },
+                        new
+                        {
+                            Id = 10,
+                            Aciklama = "EGO 106-4 · 33 km · yaklaşık 53 dakika.",
+                            Ad = "106-4 Ulus-Kızılay-Gölbaşı-Yurtlar",
+                            AktifMi = true,
+                            Renk = "#148F77"
+                        },
+                        new
+                        {
+                            Id = 11,
+                            Aciklama = "EGO 107-6 · 66 km · yaklaşık 105 dakika.",
+                            Ad = "107-6 Gölbaşı-TOKİ-AŞTİ-Akköprü-Ulus",
+                            AktifMi = true,
+                            Renk = "#34495E"
+                        },
+                        new
+                        {
+                            Id = 12,
+                            Aciklama = "EGO 114 · 23 km · yaklaşık 40 dakika.",
+                            Ad = "114 Gölbaşı Yurtlar-AŞTİ-Akköprü",
+                            AktifMi = true,
+                            Renk = "#0E4A87"
+                        },
+                        new
+                        {
+                            Id = 13,
+                            Aciklama = "EGO 114-1 · 25 km · yaklaşık 45 dakika.",
+                            Ad = "114-1 Gölbaşı-Kampüs-Yurtlar-AŞTİ-Akköprü",
+                            AktifMi = true,
+                            Renk = "#0E4A87"
+                        },
+                        new
+                        {
+                            Id = 14,
+                            Aciklama = "EGO 114-2 · 25 km · yaklaşık 45 dakika.",
+                            Ad = "114-2 Akköprü-AŞTİ-Gölbaşı-Kampüs-Yurtlar",
+                            AktifMi = true,
+                            Renk = "#0E4A87"
+                        },
+                        new
+                        {
+                            Id = 15,
+                            Aciklama = "EGO 115 · 25 km · yaklaşık 50 dakika.",
+                            Ad = "115 Gölbaşı-Yurtlar-Kızılay-Ulus",
+                            AktifMi = true,
+                            Renk = "#2E7D32"
+                        },
+                        new
+                        {
+                            Id = 16,
+                            Aciklama = "EGO 115-1 · 27 km · yaklaşık 55 dakika.",
+                            Ad = "115-1 Gölbaşı-Kampüs-Yurtlar-Kızılay-Ulus",
+                            AktifMi = true,
+                            Renk = "#2E7D32"
+                        },
+                        new
+                        {
+                            Id = 17,
+                            Aciklama = "EGO 115-2 · 27 km · yaklaşık 55 dakika.",
+                            Ad = "115-2 Ulus-Kızılay Gölbaşı-Kampüs-Yurtlar",
+                            AktifMi = true,
+                            Renk = "#2E7D32"
+                        },
+                        new
+                        {
+                            Id = 18,
+                            Aciklama = "EGO 115-3 · 20 km · yaklaşık 55 dakika.",
+                            Ad = "115-3 Gölbaşı-Yurtlar-Milli Kütüphane",
+                            AktifMi = true,
+                            Renk = "#2E7D32"
                         });
                 });
 
@@ -2411,75 +4825,8571 @@ namespace KampusPortali.Migrations
                     b.HasData(
                         new
                         {
-                            Id = 1,
+                            Id = 1000001,
                             DakikaFarki = 0,
-                            MekanId = 26,
+                            MekanId = 114043,
                             RingHattiId = 1,
                             Sira = 1
                         },
                         new
                         {
-                            Id = 2,
-                            DakikaFarki = 3,
-                            MekanId = 27,
+                            Id = 1000002,
+                            DakikaFarki = 0,
+                            MekanId = 114687,
                             RingHattiId = 1,
                             Sira = 2
                         },
                         new
                         {
-                            Id = 3,
-                            DakikaFarki = 7,
-                            MekanId = 28,
+                            Id = 1000003,
+                            DakikaFarki = 1,
+                            MekanId = 114044,
                             RingHattiId = 1,
                             Sira = 3
                         },
                         new
                         {
-                            Id = 4,
-                            DakikaFarki = 11,
-                            MekanId = 29,
+                            Id = 1000004,
+                            DakikaFarki = 1,
+                            MekanId = 114194,
                             RingHattiId = 1,
                             Sira = 4
                         },
                         new
                         {
-                            Id = 5,
-                            DakikaFarki = 14,
-                            MekanId = 30,
+                            Id = 1000005,
+                            DakikaFarki = 2,
+                            MekanId = 113805,
                             RingHattiId = 1,
                             Sira = 5
                         },
                         new
                         {
-                            Id = 6,
+                            Id = 1000006,
+                            DakikaFarki = 2,
+                            MekanId = 113806,
+                            RingHattiId = 1,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000007,
+                            DakikaFarki = 3,
+                            MekanId = 113185,
+                            RingHattiId = 1,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000008,
+                            DakikaFarki = 4,
+                            MekanId = 112579,
+                            RingHattiId = 1,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000009,
+                            DakikaFarki = 4,
+                            MekanId = 112514,
+                            RingHattiId = 1,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000010,
+                            DakikaFarki = 6,
+                            MekanId = 111323,
+                            RingHattiId = 1,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000011,
+                            DakikaFarki = 6,
+                            MekanId = 111260,
+                            RingHattiId = 1,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000012,
+                            DakikaFarki = 7,
+                            MekanId = 111258,
+                            RingHattiId = 1,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000013,
+                            DakikaFarki = 8,
+                            MekanId = 111171,
+                            RingHattiId = 1,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000014,
+                            DakikaFarki = 9,
+                            MekanId = 111170,
+                            RingHattiId = 1,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000015,
+                            DakikaFarki = 9,
+                            MekanId = 111178,
+                            RingHattiId = 1,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000016,
+                            DakikaFarki = 10,
+                            MekanId = 111180,
+                            RingHattiId = 1,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000017,
+                            DakikaFarki = 11,
+                            MekanId = 111182,
+                            RingHattiId = 1,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000018,
+                            DakikaFarki = 12,
+                            MekanId = 111183,
+                            RingHattiId = 1,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000019,
+                            DakikaFarki = 13,
+                            MekanId = 114365,
+                            RingHattiId = 1,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000020,
+                            DakikaFarki = 14,
+                            MekanId = 111174,
+                            RingHattiId = 1,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000021,
+                            DakikaFarki = 14,
+                            MekanId = 110268,
+                            RingHattiId = 1,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000022,
+                            DakikaFarki = 16,
+                            MekanId = 111187,
+                            RingHattiId = 1,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000023,
+                            DakikaFarki = 16,
+                            MekanId = 111169,
+                            RingHattiId = 1,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000024,
+                            DakikaFarki = 17,
+                            MekanId = 111168,
+                            RingHattiId = 1,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000025,
+                            DakikaFarki = 19,
+                            MekanId = 110401,
+                            RingHattiId = 1,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000026,
+                            DakikaFarki = 20,
+                            MekanId = 113951,
+                            RingHattiId = 1,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000027,
+                            DakikaFarki = 20,
+                            MekanId = 112727,
+                            RingHattiId = 1,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000028,
+                            DakikaFarki = 21,
+                            MekanId = 112707,
+                            RingHattiId = 1,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000029,
+                            DakikaFarki = 23,
+                            MekanId = 111167,
+                            RingHattiId = 1,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000030,
+                            DakikaFarki = 23,
+                            MekanId = 110550,
+                            RingHattiId = 1,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000031,
+                            DakikaFarki = 24,
+                            MekanId = 111879,
+                            RingHattiId = 1,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000032,
+                            DakikaFarki = 24,
+                            MekanId = 110297,
+                            RingHattiId = 1,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000033,
+                            DakikaFarki = 25,
+                            MekanId = 111871,
+                            RingHattiId = 1,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000034,
+                            DakikaFarki = 27,
+                            MekanId = 114142,
+                            RingHattiId = 1,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000035,
+                            DakikaFarki = 28,
+                            MekanId = 114122,
+                            RingHattiId = 1,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000036,
+                            DakikaFarki = 29,
+                            MekanId = 114123,
+                            RingHattiId = 1,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000037,
+                            DakikaFarki = 30,
+                            MekanId = 114556,
+                            RingHattiId = 1,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000038,
+                            DakikaFarki = 31,
+                            MekanId = 111880,
+                            RingHattiId = 1,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000039,
+                            DakikaFarki = 31,
+                            MekanId = 111881,
+                            RingHattiId = 1,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000040,
+                            DakikaFarki = 34,
+                            MekanId = 114610,
+                            RingHattiId = 1,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000041,
+                            DakikaFarki = 35,
+                            MekanId = 111876,
+                            RingHattiId = 1,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000042,
+                            DakikaFarki = 36,
+                            MekanId = 114379,
+                            RingHattiId = 1,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000043,
+                            DakikaFarki = 37,
+                            MekanId = 114702,
+                            RingHattiId = 1,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000044,
+                            DakikaFarki = 38,
+                            MekanId = 111858,
+                            RingHattiId = 1,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000045,
+                            DakikaFarki = 39,
+                            MekanId = 114703,
+                            RingHattiId = 1,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000046,
+                            DakikaFarki = 40,
+                            MekanId = 114380,
+                            RingHattiId = 1,
+                            Sira = 46
+                        },
+                        new
+                        {
+                            Id = 1000047,
+                            DakikaFarki = 41,
+                            MekanId = 110883,
+                            RingHattiId = 1,
+                            Sira = 47
+                        },
+                        new
+                        {
+                            Id = 1000048,
+                            DakikaFarki = 42,
+                            MekanId = 111875,
+                            RingHattiId = 1,
+                            Sira = 48
+                        },
+                        new
+                        {
+                            Id = 1000049,
+                            DakikaFarki = 43,
+                            MekanId = 111868,
+                            RingHattiId = 1,
+                            Sira = 49
+                        },
+                        new
+                        {
+                            Id = 1000050,
+                            DakikaFarki = 44,
+                            MekanId = 111870,
+                            RingHattiId = 1,
+                            Sira = 50
+                        },
+                        new
+                        {
+                            Id = 1000051,
+                            DakikaFarki = 45,
+                            MekanId = 111185,
+                            RingHattiId = 1,
+                            Sira = 51
+                        },
+                        new
+                        {
+                            Id = 1000052,
+                            DakikaFarki = 46,
+                            MekanId = 111186,
+                            RingHattiId = 1,
+                            Sira = 52
+                        },
+                        new
+                        {
+                            Id = 1000053,
+                            DakikaFarki = 47,
+                            MekanId = 111181,
+                            RingHattiId = 1,
+                            Sira = 53
+                        },
+                        new
+                        {
+                            Id = 1000054,
+                            DakikaFarki = 48,
+                            MekanId = 111179,
+                            RingHattiId = 1,
+                            Sira = 54
+                        },
+                        new
+                        {
+                            Id = 1000055,
+                            DakikaFarki = 49,
+                            MekanId = 111177,
+                            RingHattiId = 1,
+                            Sira = 55
+                        },
+                        new
+                        {
+                            Id = 1000056,
+                            DakikaFarki = 49,
+                            MekanId = 111166,
+                            RingHattiId = 1,
+                            Sira = 56
+                        },
+                        new
+                        {
+                            Id = 1000057,
+                            DakikaFarki = 50,
+                            MekanId = 111173,
+                            RingHattiId = 1,
+                            Sira = 57
+                        },
+                        new
+                        {
+                            Id = 1000058,
+                            DakikaFarki = 51,
+                            MekanId = 113222,
+                            RingHattiId = 1,
+                            Sira = 58
+                        },
+                        new
+                        {
+                            Id = 1000059,
+                            DakikaFarki = 51,
+                            MekanId = 113223,
+                            RingHattiId = 1,
+                            Sira = 59
+                        },
+                        new
+                        {
+                            Id = 1000060,
+                            DakikaFarki = 52,
+                            MekanId = 111269,
+                            RingHattiId = 1,
+                            Sira = 60
+                        },
+                        new
+                        {
+                            Id = 1000061,
+                            DakikaFarki = 53,
+                            MekanId = 113224,
+                            RingHattiId = 1,
+                            Sira = 61
+                        },
+                        new
+                        {
+                            Id = 1000062,
+                            DakikaFarki = 53,
+                            MekanId = 113225,
+                            RingHattiId = 1,
+                            Sira = 62
+                        },
+                        new
+                        {
+                            Id = 1000063,
+                            DakikaFarki = 54,
+                            MekanId = 111261,
+                            RingHattiId = 1,
+                            Sira = 63
+                        },
+                        new
+                        {
+                            Id = 1000064,
+                            DakikaFarki = 55,
+                            MekanId = 111314,
+                            RingHattiId = 1,
+                            Sira = 64
+                        },
+                        new
+                        {
+                            Id = 1000065,
+                            DakikaFarki = 56,
+                            MekanId = 112517,
+                            RingHattiId = 1,
+                            Sira = 65
+                        },
+                        new
+                        {
+                            Id = 1000066,
+                            DakikaFarki = 57,
+                            MekanId = 112573,
+                            RingHattiId = 1,
+                            Sira = 66
+                        },
+                        new
+                        {
+                            Id = 1000067,
+                            DakikaFarki = 57,
+                            MekanId = 112746,
+                            RingHattiId = 1,
+                            Sira = 67
+                        },
+                        new
+                        {
+                            Id = 1000068,
+                            DakikaFarki = 58,
+                            MekanId = 113235,
+                            RingHattiId = 1,
+                            Sira = 68
+                        },
+                        new
+                        {
+                            Id = 1000069,
+                            DakikaFarki = 59,
+                            MekanId = 113804,
+                            RingHattiId = 1,
+                            Sira = 69
+                        },
+                        new
+                        {
+                            Id = 1000070,
+                            DakikaFarki = 59,
+                            MekanId = 112804,
+                            RingHattiId = 1,
+                            Sira = 70
+                        },
+                        new
+                        {
+                            Id = 1000071,
+                            DakikaFarki = 60,
+                            MekanId = 112806,
+                            RingHattiId = 1,
+                            Sira = 71
+                        },
+                        new
+                        {
+                            Id = 1000072,
+                            DakikaFarki = 60,
+                            MekanId = 112807,
+                            RingHattiId = 1,
+                            Sira = 72
+                        },
+                        new
+                        {
+                            Id = 1000073,
+                            DakikaFarki = 61,
+                            MekanId = 110113,
+                            RingHattiId = 1,
+                            Sira = 73
+                        },
+                        new
+                        {
+                            Id = 1000074,
+                            DakikaFarki = 62,
+                            MekanId = 112808,
+                            RingHattiId = 1,
+                            Sira = 74
+                        },
+                        new
+                        {
+                            Id = 1000075,
+                            DakikaFarki = 62,
+                            MekanId = 114688,
+                            RingHattiId = 1,
+                            Sira = 75
+                        },
+                        new
+                        {
+                            Id = 1000076,
+                            DakikaFarki = 63,
+                            MekanId = 112809,
+                            RingHattiId = 1,
+                            Sira = 76
+                        },
+                        new
+                        {
+                            Id = 1000077,
+                            DakikaFarki = 63,
+                            MekanId = 113525,
+                            RingHattiId = 1,
+                            Sira = 77
+                        },
+                        new
+                        {
+                            Id = 1000078,
+                            DakikaFarki = 64,
+                            MekanId = 113229,
+                            RingHattiId = 1,
+                            Sira = 78
+                        },
+                        new
+                        {
+                            Id = 1000079,
+                            DakikaFarki = 65,
+                            MekanId = 112530,
+                            RingHattiId = 1,
+                            Sira = 79
+                        },
+                        new
+                        {
+                            Id = 1000080,
+                            DakikaFarki = 67,
+                            MekanId = 112810,
+                            RingHattiId = 1,
+                            Sira = 80
+                        },
+                        new
+                        {
+                            Id = 1000081,
+                            DakikaFarki = 68,
+                            MekanId = 114659,
+                            RingHattiId = 1,
+                            Sira = 81
+                        },
+                        new
+                        {
+                            Id = 1000082,
+                            DakikaFarki = 69,
+                            MekanId = 113230,
+                            RingHattiId = 1,
+                            Sira = 82
+                        },
+                        new
+                        {
+                            Id = 1000083,
+                            DakikaFarki = 70,
+                            MekanId = 112811,
+                            RingHattiId = 1,
+                            Sira = 83
+                        },
+                        new
+                        {
+                            Id = 1000084,
+                            DakikaFarki = 70,
+                            MekanId = 112812,
+                            RingHattiId = 1,
+                            Sira = 84
+                        },
+                        new
+                        {
+                            Id = 1000085,
+                            DakikaFarki = 71,
+                            MekanId = 110017,
+                            RingHattiId = 1,
+                            Sira = 85
+                        },
+                        new
+                        {
+                            Id = 1000086,
+                            DakikaFarki = 73,
+                            MekanId = 114045,
+                            RingHattiId = 1,
+                            Sira = 86
+                        },
+                        new
+                        {
+                            Id = 1000087,
                             DakikaFarki = 0,
-                            MekanId = 31,
+                            MekanId = 114043,
                             RingHattiId = 2,
                             Sira = 1
                         },
                         new
                         {
-                            Id = 7,
-                            DakikaFarki = 6,
-                            MekanId = 26,
+                            Id = 1000088,
+                            DakikaFarki = 0,
+                            MekanId = 114687,
                             RingHattiId = 2,
                             Sira = 2
                         },
                         new
                         {
-                            Id = 8,
-                            DakikaFarki = 11,
-                            MekanId = 28,
+                            Id = 1000089,
+                            DakikaFarki = 1,
+                            MekanId = 114044,
                             RingHattiId = 2,
                             Sira = 3
                         },
                         new
                         {
-                            Id = 9,
-                            DakikaFarki = 15,
-                            MekanId = 29,
+                            Id = 1000090,
+                            DakikaFarki = 1,
+                            MekanId = 114194,
                             RingHattiId = 2,
                             Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000091,
+                            DakikaFarki = 2,
+                            MekanId = 113805,
+                            RingHattiId = 2,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000092,
+                            DakikaFarki = 2,
+                            MekanId = 113806,
+                            RingHattiId = 2,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000093,
+                            DakikaFarki = 3,
+                            MekanId = 113185,
+                            RingHattiId = 2,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000094,
+                            DakikaFarki = 3,
+                            MekanId = 112579,
+                            RingHattiId = 2,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000095,
+                            DakikaFarki = 4,
+                            MekanId = 112514,
+                            RingHattiId = 2,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000096,
+                            DakikaFarki = 6,
+                            MekanId = 111323,
+                            RingHattiId = 2,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000097,
+                            DakikaFarki = 6,
+                            MekanId = 111260,
+                            RingHattiId = 2,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000098,
+                            DakikaFarki = 7,
+                            MekanId = 111258,
+                            RingHattiId = 2,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000099,
+                            DakikaFarki = 8,
+                            MekanId = 111171,
+                            RingHattiId = 2,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000100,
+                            DakikaFarki = 8,
+                            MekanId = 111170,
+                            RingHattiId = 2,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000101,
+                            DakikaFarki = 9,
+                            MekanId = 111178,
+                            RingHattiId = 2,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000102,
+                            DakikaFarki = 10,
+                            MekanId = 111180,
+                            RingHattiId = 2,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000103,
+                            DakikaFarki = 11,
+                            MekanId = 111182,
+                            RingHattiId = 2,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000104,
+                            DakikaFarki = 12,
+                            MekanId = 111183,
+                            RingHattiId = 2,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000105,
+                            DakikaFarki = 13,
+                            MekanId = 111174,
+                            RingHattiId = 2,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000106,
+                            DakikaFarki = 14,
+                            MekanId = 110268,
+                            RingHattiId = 2,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000107,
+                            DakikaFarki = 15,
+                            MekanId = 111187,
+                            RingHattiId = 2,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000108,
+                            DakikaFarki = 16,
+                            MekanId = 111169,
+                            RingHattiId = 2,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000109,
+                            DakikaFarki = 17,
+                            MekanId = 111168,
+                            RingHattiId = 2,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000110,
+                            DakikaFarki = 18,
+                            MekanId = 110401,
+                            RingHattiId = 2,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000111,
+                            DakikaFarki = 20,
+                            MekanId = 112727,
+                            RingHattiId = 2,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000112,
+                            DakikaFarki = 20,
+                            MekanId = 112707,
+                            RingHattiId = 2,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000113,
+                            DakikaFarki = 22,
+                            MekanId = 111167,
+                            RingHattiId = 2,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000114,
+                            DakikaFarki = 23,
+                            MekanId = 110550,
+                            RingHattiId = 2,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000115,
+                            DakikaFarki = 23,
+                            MekanId = 111879,
+                            RingHattiId = 2,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000116,
+                            DakikaFarki = 24,
+                            MekanId = 110297,
+                            RingHattiId = 2,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000117,
+                            DakikaFarki = 25,
+                            MekanId = 111871,
+                            RingHattiId = 2,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000118,
+                            DakikaFarki = 26,
+                            MekanId = 114142,
+                            RingHattiId = 2,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000119,
+                            DakikaFarki = 27,
+                            MekanId = 114122,
+                            RingHattiId = 2,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000120,
+                            DakikaFarki = 28,
+                            MekanId = 114123,
+                            RingHattiId = 2,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000121,
+                            DakikaFarki = 30,
+                            MekanId = 111880,
+                            RingHattiId = 2,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000122,
+                            DakikaFarki = 30,
+                            MekanId = 111881,
+                            RingHattiId = 2,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000123,
+                            DakikaFarki = 33,
+                            MekanId = 114610,
+                            RingHattiId = 2,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000124,
+                            DakikaFarki = 34,
+                            MekanId = 111876,
+                            RingHattiId = 2,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000125,
+                            DakikaFarki = 35,
+                            MekanId = 114379,
+                            RingHattiId = 2,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000126,
+                            DakikaFarki = 36,
+                            MekanId = 114702,
+                            RingHattiId = 2,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000127,
+                            DakikaFarki = 37,
+                            MekanId = 111858,
+                            RingHattiId = 2,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000128,
+                            DakikaFarki = 38,
+                            MekanId = 114703,
+                            RingHattiId = 2,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000129,
+                            DakikaFarki = 39,
+                            MekanId = 114380,
+                            RingHattiId = 2,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000130,
+                            DakikaFarki = 40,
+                            MekanId = 110883,
+                            RingHattiId = 2,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000131,
+                            DakikaFarki = 40,
+                            MekanId = 111875,
+                            RingHattiId = 2,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000132,
+                            DakikaFarki = 41,
+                            MekanId = 111868,
+                            RingHattiId = 2,
+                            Sira = 46
+                        },
+                        new
+                        {
+                            Id = 1000133,
+                            DakikaFarki = 42,
+                            MekanId = 111870,
+                            RingHattiId = 2,
+                            Sira = 47
+                        },
+                        new
+                        {
+                            Id = 1000134,
+                            DakikaFarki = 43,
+                            MekanId = 111185,
+                            RingHattiId = 2,
+                            Sira = 48
+                        },
+                        new
+                        {
+                            Id = 1000135,
+                            DakikaFarki = 44,
+                            MekanId = 111186,
+                            RingHattiId = 2,
+                            Sira = 49
+                        },
+                        new
+                        {
+                            Id = 1000136,
+                            DakikaFarki = 45,
+                            MekanId = 111181,
+                            RingHattiId = 2,
+                            Sira = 50
+                        },
+                        new
+                        {
+                            Id = 1000137,
+                            DakikaFarki = 46,
+                            MekanId = 111179,
+                            RingHattiId = 2,
+                            Sira = 51
+                        },
+                        new
+                        {
+                            Id = 1000138,
+                            DakikaFarki = 47,
+                            MekanId = 111177,
+                            RingHattiId = 2,
+                            Sira = 52
+                        },
+                        new
+                        {
+                            Id = 1000139,
+                            DakikaFarki = 48,
+                            MekanId = 111166,
+                            RingHattiId = 2,
+                            Sira = 53
+                        },
+                        new
+                        {
+                            Id = 1000140,
+                            DakikaFarki = 49,
+                            MekanId = 111173,
+                            RingHattiId = 2,
+                            Sira = 54
+                        },
+                        new
+                        {
+                            Id = 1000141,
+                            DakikaFarki = 49,
+                            MekanId = 113222,
+                            RingHattiId = 2,
+                            Sira = 55
+                        },
+                        new
+                        {
+                            Id = 1000142,
+                            DakikaFarki = 50,
+                            MekanId = 113223,
+                            RingHattiId = 2,
+                            Sira = 56
+                        },
+                        new
+                        {
+                            Id = 1000143,
+                            DakikaFarki = 50,
+                            MekanId = 111269,
+                            RingHattiId = 2,
+                            Sira = 57
+                        },
+                        new
+                        {
+                            Id = 1000144,
+                            DakikaFarki = 51,
+                            MekanId = 113224,
+                            RingHattiId = 2,
+                            Sira = 58
+                        },
+                        new
+                        {
+                            Id = 1000145,
+                            DakikaFarki = 52,
+                            MekanId = 113225,
+                            RingHattiId = 2,
+                            Sira = 59
+                        },
+                        new
+                        {
+                            Id = 1000146,
+                            DakikaFarki = 53,
+                            MekanId = 111261,
+                            RingHattiId = 2,
+                            Sira = 60
+                        },
+                        new
+                        {
+                            Id = 1000147,
+                            DakikaFarki = 53,
+                            MekanId = 111314,
+                            RingHattiId = 2,
+                            Sira = 61
+                        },
+                        new
+                        {
+                            Id = 1000148,
+                            DakikaFarki = 55,
+                            MekanId = 112517,
+                            RingHattiId = 2,
+                            Sira = 62
+                        },
+                        new
+                        {
+                            Id = 1000149,
+                            DakikaFarki = 55,
+                            MekanId = 112573,
+                            RingHattiId = 2,
+                            Sira = 63
+                        },
+                        new
+                        {
+                            Id = 1000150,
+                            DakikaFarki = 56,
+                            MekanId = 112746,
+                            RingHattiId = 2,
+                            Sira = 64
+                        },
+                        new
+                        {
+                            Id = 1000151,
+                            DakikaFarki = 56,
+                            MekanId = 113235,
+                            RingHattiId = 2,
+                            Sira = 65
+                        },
+                        new
+                        {
+                            Id = 1000152,
+                            DakikaFarki = 57,
+                            MekanId = 113804,
+                            RingHattiId = 2,
+                            Sira = 66
+                        },
+                        new
+                        {
+                            Id = 1000153,
+                            DakikaFarki = 57,
+                            MekanId = 112804,
+                            RingHattiId = 2,
+                            Sira = 67
+                        },
+                        new
+                        {
+                            Id = 1000154,
+                            DakikaFarki = 58,
+                            MekanId = 112806,
+                            RingHattiId = 2,
+                            Sira = 68
+                        },
+                        new
+                        {
+                            Id = 1000155,
+                            DakikaFarki = 58,
+                            MekanId = 112807,
+                            RingHattiId = 2,
+                            Sira = 69
+                        },
+                        new
+                        {
+                            Id = 1000156,
+                            DakikaFarki = 59,
+                            MekanId = 110113,
+                            RingHattiId = 2,
+                            Sira = 70
+                        },
+                        new
+                        {
+                            Id = 1000157,
+                            DakikaFarki = 60,
+                            MekanId = 112808,
+                            RingHattiId = 2,
+                            Sira = 71
+                        },
+                        new
+                        {
+                            Id = 1000158,
+                            DakikaFarki = 61,
+                            MekanId = 114688,
+                            RingHattiId = 2,
+                            Sira = 72
+                        },
+                        new
+                        {
+                            Id = 1000159,
+                            DakikaFarki = 61,
+                            MekanId = 112809,
+                            RingHattiId = 2,
+                            Sira = 73
+                        },
+                        new
+                        {
+                            Id = 1000160,
+                            DakikaFarki = 62,
+                            MekanId = 113525,
+                            RingHattiId = 2,
+                            Sira = 74
+                        },
+                        new
+                        {
+                            Id = 1000161,
+                            DakikaFarki = 63,
+                            MekanId = 114671,
+                            RingHattiId = 2,
+                            Sira = 75
+                        },
+                        new
+                        {
+                            Id = 1000162,
+                            DakikaFarki = 63,
+                            MekanId = 114403,
+                            RingHattiId = 2,
+                            Sira = 76
+                        },
+                        new
+                        {
+                            Id = 1000163,
+                            DakikaFarki = 65,
+                            MekanId = 110028,
+                            RingHattiId = 2,
+                            Sira = 77
+                        },
+                        new
+                        {
+                            Id = 1000164,
+                            DakikaFarki = 67,
+                            MekanId = 113842,
+                            RingHattiId = 2,
+                            Sira = 78
+                        },
+                        new
+                        {
+                            Id = 1000165,
+                            DakikaFarki = 67,
+                            MekanId = 113114,
+                            RingHattiId = 2,
+                            Sira = 79
+                        },
+                        new
+                        {
+                            Id = 1000166,
+                            DakikaFarki = 68,
+                            MekanId = 113115,
+                            RingHattiId = 2,
+                            Sira = 80
+                        },
+                        new
+                        {
+                            Id = 1000167,
+                            DakikaFarki = 69,
+                            MekanId = 113116,
+                            RingHattiId = 2,
+                            Sira = 81
+                        },
+                        new
+                        {
+                            Id = 1000168,
+                            DakikaFarki = 69,
+                            MekanId = 111997,
+                            RingHattiId = 2,
+                            Sira = 82
+                        },
+                        new
+                        {
+                            Id = 1000169,
+                            DakikaFarki = 70,
+                            MekanId = 111980,
+                            RingHattiId = 2,
+                            Sira = 83
+                        },
+                        new
+                        {
+                            Id = 1000170,
+                            DakikaFarki = 70,
+                            MekanId = 111998,
+                            RingHattiId = 2,
+                            Sira = 84
+                        },
+                        new
+                        {
+                            Id = 1000171,
+                            DakikaFarki = 71,
+                            MekanId = 113843,
+                            RingHattiId = 2,
+                            Sira = 85
+                        },
+                        new
+                        {
+                            Id = 1000172,
+                            DakikaFarki = 72,
+                            MekanId = 113898,
+                            RingHattiId = 2,
+                            Sira = 86
+                        },
+                        new
+                        {
+                            Id = 1000173,
+                            DakikaFarki = 74,
+                            MekanId = 114404,
+                            RingHattiId = 2,
+                            Sira = 87
+                        },
+                        new
+                        {
+                            Id = 1000174,
+                            DakikaFarki = 75,
+                            MekanId = 114672,
+                            RingHattiId = 2,
+                            Sira = 88
+                        },
+                        new
+                        {
+                            Id = 1000175,
+                            DakikaFarki = 76,
+                            MekanId = 113229,
+                            RingHattiId = 2,
+                            Sira = 89
+                        },
+                        new
+                        {
+                            Id = 1000176,
+                            DakikaFarki = 77,
+                            MekanId = 112530,
+                            RingHattiId = 2,
+                            Sira = 90
+                        },
+                        new
+                        {
+                            Id = 1000177,
+                            DakikaFarki = 79,
+                            MekanId = 112810,
+                            RingHattiId = 2,
+                            Sira = 91
+                        },
+                        new
+                        {
+                            Id = 1000178,
+                            DakikaFarki = 79,
+                            MekanId = 113230,
+                            RingHattiId = 2,
+                            Sira = 92
+                        },
+                        new
+                        {
+                            Id = 1000179,
+                            DakikaFarki = 80,
+                            MekanId = 112811,
+                            RingHattiId = 2,
+                            Sira = 93
+                        },
+                        new
+                        {
+                            Id = 1000180,
+                            DakikaFarki = 81,
+                            MekanId = 112812,
+                            RingHattiId = 2,
+                            Sira = 94
+                        },
+                        new
+                        {
+                            Id = 1000181,
+                            DakikaFarki = 81,
+                            MekanId = 110017,
+                            RingHattiId = 2,
+                            Sira = 95
+                        },
+                        new
+                        {
+                            Id = 1000182,
+                            DakikaFarki = 83,
+                            MekanId = 114045,
+                            RingHattiId = 2,
+                            Sira = 96
+                        },
+                        new
+                        {
+                            Id = 1000183,
+                            DakikaFarki = 0,
+                            MekanId = 114043,
+                            RingHattiId = 3,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000184,
+                            DakikaFarki = 0,
+                            MekanId = 114687,
+                            RingHattiId = 3,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000185,
+                            DakikaFarki = 1,
+                            MekanId = 114044,
+                            RingHattiId = 3,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000186,
+                            DakikaFarki = 1,
+                            MekanId = 114194,
+                            RingHattiId = 3,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000187,
+                            DakikaFarki = 2,
+                            MekanId = 113805,
+                            RingHattiId = 3,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000188,
+                            DakikaFarki = 2,
+                            MekanId = 113806,
+                            RingHattiId = 3,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000189,
+                            DakikaFarki = 3,
+                            MekanId = 113185,
+                            RingHattiId = 3,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000190,
+                            DakikaFarki = 3,
+                            MekanId = 112579,
+                            RingHattiId = 3,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000191,
+                            DakikaFarki = 4,
+                            MekanId = 112514,
+                            RingHattiId = 3,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000192,
+                            DakikaFarki = 4,
+                            MekanId = 111317,
+                            RingHattiId = 3,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000193,
+                            DakikaFarki = 5,
+                            MekanId = 111319,
+                            RingHattiId = 3,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000194,
+                            DakikaFarki = 5,
+                            MekanId = 111320,
+                            RingHattiId = 3,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000195,
+                            DakikaFarki = 6,
+                            MekanId = 112755,
+                            RingHattiId = 3,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000196,
+                            DakikaFarki = 7,
+                            MekanId = 110116,
+                            RingHattiId = 3,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000197,
+                            DakikaFarki = 8,
+                            MekanId = 110396,
+                            RingHattiId = 3,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000198,
+                            DakikaFarki = 8,
+                            MekanId = 114670,
+                            RingHattiId = 3,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000199,
+                            DakikaFarki = 9,
+                            MekanId = 110399,
+                            RingHattiId = 3,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000200,
+                            DakikaFarki = 9,
+                            MekanId = 114052,
+                            RingHattiId = 3,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000201,
+                            DakikaFarki = 10,
+                            MekanId = 113233,
+                            RingHattiId = 3,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000202,
+                            DakikaFarki = 10,
+                            MekanId = 114195,
+                            RingHattiId = 3,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000203,
+                            DakikaFarki = 11,
+                            MekanId = 113234,
+                            RingHattiId = 3,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000204,
+                            DakikaFarki = 11,
+                            MekanId = 112632,
+                            RingHattiId = 3,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000205,
+                            DakikaFarki = 12,
+                            MekanId = 111321,
+                            RingHattiId = 3,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000206,
+                            DakikaFarki = 12,
+                            MekanId = 111293,
+                            RingHattiId = 3,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000207,
+                            DakikaFarki = 13,
+                            MekanId = 114385,
+                            RingHattiId = 3,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000208,
+                            DakikaFarki = 13,
+                            MekanId = 111304,
+                            RingHattiId = 3,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000209,
+                            DakikaFarki = 13,
+                            MekanId = 114022,
+                            RingHattiId = 3,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000210,
+                            DakikaFarki = 14,
+                            MekanId = 111246,
+                            RingHattiId = 3,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000211,
+                            DakikaFarki = 14,
+                            MekanId = 111253,
+                            RingHattiId = 3,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000212,
+                            DakikaFarki = 15,
+                            MekanId = 111252,
+                            RingHattiId = 3,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000213,
+                            DakikaFarki = 16,
+                            MekanId = 111275,
+                            RingHattiId = 3,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000214,
+                            DakikaFarki = 17,
+                            MekanId = 111273,
+                            RingHattiId = 3,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000215,
+                            DakikaFarki = 17,
+                            MekanId = 111271,
+                            RingHattiId = 3,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000216,
+                            DakikaFarki = 19,
+                            MekanId = 111172,
+                            RingHattiId = 3,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000217,
+                            DakikaFarki = 19,
+                            MekanId = 110741,
+                            RingHattiId = 3,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000218,
+                            DakikaFarki = 20,
+                            MekanId = 110739,
+                            RingHattiId = 3,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000219,
+                            DakikaFarki = 24,
+                            MekanId = 111205,
+                            RingHattiId = 3,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000220,
+                            DakikaFarki = 26,
+                            MekanId = 111207,
+                            RingHattiId = 3,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000221,
+                            DakikaFarki = 27,
+                            MekanId = 110856,
+                            RingHattiId = 3,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000222,
+                            DakikaFarki = 27,
+                            MekanId = 113202,
+                            RingHattiId = 3,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000223,
+                            DakikaFarki = 29,
+                            MekanId = 110858,
+                            RingHattiId = 3,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000224,
+                            DakikaFarki = 30,
+                            MekanId = 110860,
+                            RingHattiId = 3,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000225,
+                            DakikaFarki = 31,
+                            MekanId = 110862,
+                            RingHattiId = 3,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000226,
+                            DakikaFarki = 31,
+                            MekanId = 110864,
+                            RingHattiId = 3,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000227,
+                            DakikaFarki = 32,
+                            MekanId = 110865,
+                            RingHattiId = 3,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000228,
+                            DakikaFarki = 33,
+                            MekanId = 110930,
+                            RingHattiId = 3,
+                            Sira = 46
+                        },
+                        new
+                        {
+                            Id = 1000229,
+                            DakikaFarki = 34,
+                            MekanId = 110933,
+                            RingHattiId = 3,
+                            Sira = 47
+                        },
+                        new
+                        {
+                            Id = 1000230,
+                            DakikaFarki = 35,
+                            MekanId = 110870,
+                            RingHattiId = 3,
+                            Sira = 48
+                        },
+                        new
+                        {
+                            Id = 1000231,
+                            DakikaFarki = 36,
+                            MekanId = 110872,
+                            RingHattiId = 3,
+                            Sira = 49
+                        },
+                        new
+                        {
+                            Id = 1000232,
+                            DakikaFarki = 37,
+                            MekanId = 110873,
+                            RingHattiId = 3,
+                            Sira = 50
+                        },
+                        new
+                        {
+                            Id = 1000233,
+                            DakikaFarki = 38,
+                            MekanId = 110969,
+                            RingHattiId = 3,
+                            Sira = 51
+                        },
+                        new
+                        {
+                            Id = 1000234,
+                            DakikaFarki = 40,
+                            MekanId = 111433,
+                            RingHattiId = 3,
+                            Sira = 52
+                        },
+                        new
+                        {
+                            Id = 1000235,
+                            DakikaFarki = 42,
+                            MekanId = 111442,
+                            RingHattiId = 3,
+                            Sira = 53
+                        },
+                        new
+                        {
+                            Id = 1000236,
+                            DakikaFarki = 42,
+                            MekanId = 111462,
+                            RingHattiId = 3,
+                            Sira = 54
+                        },
+                        new
+                        {
+                            Id = 1000237,
+                            DakikaFarki = 43,
+                            MekanId = 111469,
+                            RingHattiId = 3,
+                            Sira = 55
+                        },
+                        new
+                        {
+                            Id = 1000238,
+                            DakikaFarki = 44,
+                            MekanId = 111521,
+                            RingHattiId = 3,
+                            Sira = 56
+                        },
+                        new
+                        {
+                            Id = 1000239,
+                            DakikaFarki = 45,
+                            MekanId = 112758,
+                            RingHattiId = 3,
+                            Sira = 57
+                        },
+                        new
+                        {
+                            Id = 1000240,
+                            DakikaFarki = 0,
+                            MekanId = 112758,
+                            RingHattiId = 4,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000241,
+                            DakikaFarki = 2,
+                            MekanId = 111467,
+                            RingHattiId = 4,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000242,
+                            DakikaFarki = 3,
+                            MekanId = 111474,
+                            RingHattiId = 4,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000243,
+                            DakikaFarki = 4,
+                            MekanId = 111440,
+                            RingHattiId = 4,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000244,
+                            DakikaFarki = 6,
+                            MekanId = 111431,
+                            RingHattiId = 4,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000245,
+                            DakikaFarki = 7,
+                            MekanId = 110967,
+                            RingHattiId = 4,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000246,
+                            DakikaFarki = 8,
+                            MekanId = 110968,
+                            RingHattiId = 4,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000247,
+                            DakikaFarki = 10,
+                            MekanId = 110871,
+                            RingHattiId = 4,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000248,
+                            DakikaFarki = 11,
+                            MekanId = 110869,
+                            RingHattiId = 4,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000249,
+                            DakikaFarki = 12,
+                            MekanId = 110926,
+                            RingHattiId = 4,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000250,
+                            DakikaFarki = 13,
+                            MekanId = 110931,
+                            RingHattiId = 4,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000251,
+                            DakikaFarki = 14,
+                            MekanId = 110928,
+                            RingHattiId = 4,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000252,
+                            DakikaFarki = 16,
+                            MekanId = 110863,
+                            RingHattiId = 4,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000253,
+                            DakikaFarki = 17,
+                            MekanId = 110861,
+                            RingHattiId = 4,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000254,
+                            DakikaFarki = 17,
+                            MekanId = 110859,
+                            RingHattiId = 4,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000255,
+                            DakikaFarki = 18,
+                            MekanId = 110857,
+                            RingHattiId = 4,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000256,
+                            DakikaFarki = 19,
+                            MekanId = 110855,
+                            RingHattiId = 4,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000257,
+                            DakikaFarki = 20,
+                            MekanId = 110854,
+                            RingHattiId = 4,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000258,
+                            DakikaFarki = 24,
+                            MekanId = 111206,
+                            RingHattiId = 4,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000259,
+                            DakikaFarki = 25,
+                            MekanId = 111204,
+                            RingHattiId = 4,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000260,
+                            DakikaFarki = 31,
+                            MekanId = 110740,
+                            RingHattiId = 4,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000261,
+                            DakikaFarki = 34,
+                            MekanId = 111270,
+                            RingHattiId = 4,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000262,
+                            DakikaFarki = 34,
+                            MekanId = 111272,
+                            RingHattiId = 4,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000263,
+                            DakikaFarki = 35,
+                            MekanId = 113856,
+                            RingHattiId = 4,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000264,
+                            DakikaFarki = 36,
+                            MekanId = 113224,
+                            RingHattiId = 4,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000265,
+                            DakikaFarki = 37,
+                            MekanId = 113225,
+                            RingHattiId = 4,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000266,
+                            DakikaFarki = 38,
+                            MekanId = 111261,
+                            RingHattiId = 4,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000267,
+                            DakikaFarki = 38,
+                            MekanId = 111314,
+                            RingHattiId = 4,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000268,
+                            DakikaFarki = 40,
+                            MekanId = 112728,
+                            RingHattiId = 4,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000269,
+                            DakikaFarki = 41,
+                            MekanId = 112636,
+                            RingHattiId = 4,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000270,
+                            DakikaFarki = 41,
+                            MekanId = 114386,
+                            RingHattiId = 4,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000271,
+                            DakikaFarki = 41,
+                            MekanId = 111290,
+                            RingHattiId = 4,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000272,
+                            DakikaFarki = 42,
+                            MekanId = 111328,
+                            RingHattiId = 4,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000273,
+                            DakikaFarki = 43,
+                            MekanId = 111339,
+                            RingHattiId = 4,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000274,
+                            DakikaFarki = 43,
+                            MekanId = 110410,
+                            RingHattiId = 4,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000275,
+                            DakikaFarki = 44,
+                            MekanId = 114196,
+                            RingHattiId = 4,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000276,
+                            DakikaFarki = 44,
+                            MekanId = 110403,
+                            RingHattiId = 4,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000277,
+                            DakikaFarki = 45,
+                            MekanId = 114059,
+                            RingHattiId = 4,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000278,
+                            DakikaFarki = 45,
+                            MekanId = 110400,
+                            RingHattiId = 4,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000279,
+                            DakikaFarki = 46,
+                            MekanId = 114700,
+                            RingHattiId = 4,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000280,
+                            DakikaFarki = 47,
+                            MekanId = 110397,
+                            RingHattiId = 4,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000281,
+                            DakikaFarki = 48,
+                            MekanId = 110139,
+                            RingHattiId = 4,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000282,
+                            DakikaFarki = 49,
+                            MekanId = 112754,
+                            RingHattiId = 4,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000283,
+                            DakikaFarki = 50,
+                            MekanId = 111327,
+                            RingHattiId = 4,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000284,
+                            DakikaFarki = 50,
+                            MekanId = 111326,
+                            RingHattiId = 4,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000285,
+                            DakikaFarki = 51,
+                            MekanId = 112513,
+                            RingHattiId = 4,
+                            Sira = 46
+                        },
+                        new
+                        {
+                            Id = 1000286,
+                            DakikaFarki = 51,
+                            MekanId = 112517,
+                            RingHattiId = 4,
+                            Sira = 47
+                        },
+                        new
+                        {
+                            Id = 1000287,
+                            DakikaFarki = 52,
+                            MekanId = 112573,
+                            RingHattiId = 4,
+                            Sira = 48
+                        },
+                        new
+                        {
+                            Id = 1000288,
+                            DakikaFarki = 52,
+                            MekanId = 112746,
+                            RingHattiId = 4,
+                            Sira = 49
+                        },
+                        new
+                        {
+                            Id = 1000289,
+                            DakikaFarki = 54,
+                            MekanId = 113184,
+                            RingHattiId = 4,
+                            Sira = 50
+                        },
+                        new
+                        {
+                            Id = 1000290,
+                            DakikaFarki = 54,
+                            MekanId = 113183,
+                            RingHattiId = 4,
+                            Sira = 51
+                        },
+                        new
+                        {
+                            Id = 1000291,
+                            DakikaFarki = 55,
+                            MekanId = 113182,
+                            RingHattiId = 4,
+                            Sira = 52
+                        },
+                        new
+                        {
+                            Id = 1000292,
+                            DakikaFarki = 56,
+                            MekanId = 113181,
+                            RingHattiId = 4,
+                            Sira = 53
+                        },
+                        new
+                        {
+                            Id = 1000293,
+                            DakikaFarki = 57,
+                            MekanId = 113235,
+                            RingHattiId = 4,
+                            Sira = 54
+                        },
+                        new
+                        {
+                            Id = 1000294,
+                            DakikaFarki = 58,
+                            MekanId = 113804,
+                            RingHattiId = 4,
+                            Sira = 55
+                        },
+                        new
+                        {
+                            Id = 1000295,
+                            DakikaFarki = 58,
+                            MekanId = 112804,
+                            RingHattiId = 4,
+                            Sira = 56
+                        },
+                        new
+                        {
+                            Id = 1000296,
+                            DakikaFarki = 59,
+                            MekanId = 114045,
+                            RingHattiId = 4,
+                            Sira = 57
+                        },
+                        new
+                        {
+                            Id = 1000297,
+                            DakikaFarki = 60,
+                            MekanId = 114688,
+                            RingHattiId = 4,
+                            Sira = 58
+                        },
+                        new
+                        {
+                            Id = 1000298,
+                            DakikaFarki = 60,
+                            MekanId = 112809,
+                            RingHattiId = 4,
+                            Sira = 59
+                        },
+                        new
+                        {
+                            Id = 1000299,
+                            DakikaFarki = 0,
+                            MekanId = 114043,
+                            RingHattiId = 5,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000300,
+                            DakikaFarki = 0,
+                            MekanId = 114687,
+                            RingHattiId = 5,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000301,
+                            DakikaFarki = 1,
+                            MekanId = 114044,
+                            RingHattiId = 5,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000302,
+                            DakikaFarki = 1,
+                            MekanId = 114194,
+                            RingHattiId = 5,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000303,
+                            DakikaFarki = 2,
+                            MekanId = 113805,
+                            RingHattiId = 5,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000304,
+                            DakikaFarki = 2,
+                            MekanId = 113806,
+                            RingHattiId = 5,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000305,
+                            DakikaFarki = 3,
+                            MekanId = 113185,
+                            RingHattiId = 5,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000306,
+                            DakikaFarki = 4,
+                            MekanId = 112579,
+                            RingHattiId = 5,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000307,
+                            DakikaFarki = 5,
+                            MekanId = 112514,
+                            RingHattiId = 5,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000308,
+                            DakikaFarki = 5,
+                            MekanId = 111317,
+                            RingHattiId = 5,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000309,
+                            DakikaFarki = 6,
+                            MekanId = 111319,
+                            RingHattiId = 5,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000310,
+                            DakikaFarki = 6,
+                            MekanId = 111320,
+                            RingHattiId = 5,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000311,
+                            DakikaFarki = 7,
+                            MekanId = 112755,
+                            RingHattiId = 5,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000312,
+                            DakikaFarki = 8,
+                            MekanId = 110116,
+                            RingHattiId = 5,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000313,
+                            DakikaFarki = 9,
+                            MekanId = 110396,
+                            RingHattiId = 5,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000314,
+                            DakikaFarki = 10,
+                            MekanId = 114670,
+                            RingHattiId = 5,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000315,
+                            DakikaFarki = 10,
+                            MekanId = 110399,
+                            RingHattiId = 5,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000316,
+                            DakikaFarki = 11,
+                            MekanId = 114052,
+                            RingHattiId = 5,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000317,
+                            DakikaFarki = 11,
+                            MekanId = 113233,
+                            RingHattiId = 5,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000318,
+                            DakikaFarki = 12,
+                            MekanId = 114195,
+                            RingHattiId = 5,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000319,
+                            DakikaFarki = 12,
+                            MekanId = 113234,
+                            RingHattiId = 5,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000320,
+                            DakikaFarki = 13,
+                            MekanId = 112632,
+                            RingHattiId = 5,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000321,
+                            DakikaFarki = 13,
+                            MekanId = 111321,
+                            RingHattiId = 5,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000322,
+                            DakikaFarki = 14,
+                            MekanId = 111293,
+                            RingHattiId = 5,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000323,
+                            DakikaFarki = 14,
+                            MekanId = 114385,
+                            RingHattiId = 5,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000324,
+                            DakikaFarki = 15,
+                            MekanId = 111304,
+                            RingHattiId = 5,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000325,
+                            DakikaFarki = 15,
+                            MekanId = 114022,
+                            RingHattiId = 5,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000326,
+                            DakikaFarki = 16,
+                            MekanId = 111246,
+                            RingHattiId = 5,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000327,
+                            DakikaFarki = 16,
+                            MekanId = 111253,
+                            RingHattiId = 5,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000328,
+                            DakikaFarki = 17,
+                            MekanId = 111252,
+                            RingHattiId = 5,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000329,
+                            DakikaFarki = 18,
+                            MekanId = 111275,
+                            RingHattiId = 5,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000330,
+                            DakikaFarki = 19,
+                            MekanId = 111273,
+                            RingHattiId = 5,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000331,
+                            DakikaFarki = 20,
+                            MekanId = 111271,
+                            RingHattiId = 5,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000332,
+                            DakikaFarki = 21,
+                            MekanId = 111172,
+                            RingHattiId = 5,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000333,
+                            DakikaFarki = 22,
+                            MekanId = 110741,
+                            RingHattiId = 5,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000334,
+                            DakikaFarki = 23,
+                            MekanId = 110739,
+                            RingHattiId = 5,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000335,
+                            DakikaFarki = 28,
+                            MekanId = 111205,
+                            RingHattiId = 5,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000336,
+                            DakikaFarki = 30,
+                            MekanId = 111207,
+                            RingHattiId = 5,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000337,
+                            DakikaFarki = 31,
+                            MekanId = 110856,
+                            RingHattiId = 5,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000338,
+                            DakikaFarki = 31,
+                            MekanId = 113202,
+                            RingHattiId = 5,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000339,
+                            DakikaFarki = 33,
+                            MekanId = 110858,
+                            RingHattiId = 5,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000340,
+                            DakikaFarki = 34,
+                            MekanId = 110860,
+                            RingHattiId = 5,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000341,
+                            DakikaFarki = 35,
+                            MekanId = 110862,
+                            RingHattiId = 5,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000342,
+                            DakikaFarki = 36,
+                            MekanId = 110864,
+                            RingHattiId = 5,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000343,
+                            DakikaFarki = 36,
+                            MekanId = 110865,
+                            RingHattiId = 5,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000344,
+                            DakikaFarki = 38,
+                            MekanId = 110930,
+                            RingHattiId = 5,
+                            Sira = 46
+                        },
+                        new
+                        {
+                            Id = 1000345,
+                            DakikaFarki = 39,
+                            MekanId = 110933,
+                            RingHattiId = 5,
+                            Sira = 47
+                        },
+                        new
+                        {
+                            Id = 1000346,
+                            DakikaFarki = 40,
+                            MekanId = 110870,
+                            RingHattiId = 5,
+                            Sira = 48
+                        },
+                        new
+                        {
+                            Id = 1000347,
+                            DakikaFarki = 41,
+                            MekanId = 110872,
+                            RingHattiId = 5,
+                            Sira = 49
+                        },
+                        new
+                        {
+                            Id = 1000348,
+                            DakikaFarki = 42,
+                            MekanId = 110873,
+                            RingHattiId = 5,
+                            Sira = 50
+                        },
+                        new
+                        {
+                            Id = 1000349,
+                            DakikaFarki = 43,
+                            MekanId = 110973,
+                            RingHattiId = 5,
+                            Sira = 51
+                        },
+                        new
+                        {
+                            Id = 1000350,
+                            DakikaFarki = 45,
+                            MekanId = 110989,
+                            RingHattiId = 5,
+                            Sira = 52
+                        },
+                        new
+                        {
+                            Id = 1000351,
+                            DakikaFarki = 46,
+                            MekanId = 111093,
+                            RingHattiId = 5,
+                            Sira = 53
+                        },
+                        new
+                        {
+                            Id = 1000352,
+                            DakikaFarki = 47,
+                            MekanId = 112101,
+                            RingHattiId = 5,
+                            Sira = 54
+                        },
+                        new
+                        {
+                            Id = 1000353,
+                            DakikaFarki = 50,
+                            MekanId = 112218,
+                            RingHattiId = 5,
+                            Sira = 55
+                        },
+                        new
+                        {
+                            Id = 1000354,
+                            DakikaFarki = 51,
+                            MekanId = 111620,
+                            RingHattiId = 5,
+                            Sira = 56
+                        },
+                        new
+                        {
+                            Id = 1000355,
+                            DakikaFarki = 52,
+                            MekanId = 130062,
+                            RingHattiId = 5,
+                            Sira = 57
+                        },
+                        new
+                        {
+                            Id = 1000356,
+                            DakikaFarki = 54,
+                            MekanId = 130003,
+                            RingHattiId = 5,
+                            Sira = 58
+                        },
+                        new
+                        {
+                            Id = 1000357,
+                            DakikaFarki = 55,
+                            MekanId = 140452,
+                            RingHattiId = 5,
+                            Sira = 59
+                        },
+                        new
+                        {
+                            Id = 1000358,
+                            DakikaFarki = 0,
+                            MekanId = 140463,
+                            RingHattiId = 6,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000359,
+                            DakikaFarki = 1,
+                            MekanId = 111648,
+                            RingHattiId = 6,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000360,
+                            DakikaFarki = 3,
+                            MekanId = 111666,
+                            RingHattiId = 6,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000361,
+                            DakikaFarki = 4,
+                            MekanId = 111615,
+                            RingHattiId = 6,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000362,
+                            DakikaFarki = 5,
+                            MekanId = 112213,
+                            RingHattiId = 6,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000363,
+                            DakikaFarki = 9,
+                            MekanId = 112102,
+                            RingHattiId = 6,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000364,
+                            DakikaFarki = 12,
+                            MekanId = 110964,
+                            RingHattiId = 6,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000365,
+                            DakikaFarki = 13,
+                            MekanId = 110979,
+                            RingHattiId = 6,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000366,
+                            DakikaFarki = 14,
+                            MekanId = 110975,
+                            RingHattiId = 6,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000367,
+                            DakikaFarki = 15,
+                            MekanId = 110871,
+                            RingHattiId = 6,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000368,
+                            DakikaFarki = 17,
+                            MekanId = 110869,
+                            RingHattiId = 6,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000369,
+                            DakikaFarki = 18,
+                            MekanId = 110926,
+                            RingHattiId = 6,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000370,
+                            DakikaFarki = 19,
+                            MekanId = 110931,
+                            RingHattiId = 6,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000371,
+                            DakikaFarki = 20,
+                            MekanId = 110928,
+                            RingHattiId = 6,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000372,
+                            DakikaFarki = 22,
+                            MekanId = 110863,
+                            RingHattiId = 6,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000373,
+                            DakikaFarki = 23,
+                            MekanId = 110861,
+                            RingHattiId = 6,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000374,
+                            DakikaFarki = 24,
+                            MekanId = 110859,
+                            RingHattiId = 6,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000375,
+                            DakikaFarki = 25,
+                            MekanId = 110857,
+                            RingHattiId = 6,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000376,
+                            DakikaFarki = 26,
+                            MekanId = 110855,
+                            RingHattiId = 6,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000377,
+                            DakikaFarki = 27,
+                            MekanId = 110854,
+                            RingHattiId = 6,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000378,
+                            DakikaFarki = 31,
+                            MekanId = 111206,
+                            RingHattiId = 6,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000379,
+                            DakikaFarki = 32,
+                            MekanId = 111204,
+                            RingHattiId = 6,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000380,
+                            DakikaFarki = 39,
+                            MekanId = 110740,
+                            RingHattiId = 6,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000381,
+                            DakikaFarki = 41,
+                            MekanId = 111270,
+                            RingHattiId = 6,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000382,
+                            DakikaFarki = 42,
+                            MekanId = 111272,
+                            RingHattiId = 6,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000383,
+                            DakikaFarki = 43,
+                            MekanId = 113856,
+                            RingHattiId = 6,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000384,
+                            DakikaFarki = 44,
+                            MekanId = 113224,
+                            RingHattiId = 6,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000385,
+                            DakikaFarki = 45,
+                            MekanId = 113225,
+                            RingHattiId = 6,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000386,
+                            DakikaFarki = 46,
+                            MekanId = 111261,
+                            RingHattiId = 6,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000387,
+                            DakikaFarki = 46,
+                            MekanId = 111314,
+                            RingHattiId = 6,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000388,
+                            DakikaFarki = 48,
+                            MekanId = 112728,
+                            RingHattiId = 6,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000389,
+                            DakikaFarki = 49,
+                            MekanId = 112636,
+                            RingHattiId = 6,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000390,
+                            DakikaFarki = 49,
+                            MekanId = 114386,
+                            RingHattiId = 6,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000391,
+                            DakikaFarki = 50,
+                            MekanId = 111290,
+                            RingHattiId = 6,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000392,
+                            DakikaFarki = 51,
+                            MekanId = 111328,
+                            RingHattiId = 6,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000393,
+                            DakikaFarki = 51,
+                            MekanId = 111339,
+                            RingHattiId = 6,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000394,
+                            DakikaFarki = 52,
+                            MekanId = 110410,
+                            RingHattiId = 6,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000395,
+                            DakikaFarki = 52,
+                            MekanId = 114196,
+                            RingHattiId = 6,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000396,
+                            DakikaFarki = 53,
+                            MekanId = 110403,
+                            RingHattiId = 6,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000397,
+                            DakikaFarki = 54,
+                            MekanId = 114059,
+                            RingHattiId = 6,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000398,
+                            DakikaFarki = 54,
+                            MekanId = 110400,
+                            RingHattiId = 6,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000399,
+                            DakikaFarki = 55,
+                            MekanId = 114700,
+                            RingHattiId = 6,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000400,
+                            DakikaFarki = 56,
+                            MekanId = 110397,
+                            RingHattiId = 6,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000401,
+                            DakikaFarki = 57,
+                            MekanId = 110139,
+                            RingHattiId = 6,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000402,
+                            DakikaFarki = 58,
+                            MekanId = 112754,
+                            RingHattiId = 6,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000403,
+                            DakikaFarki = 59,
+                            MekanId = 111327,
+                            RingHattiId = 6,
+                            Sira = 46
+                        },
+                        new
+                        {
+                            Id = 1000404,
+                            DakikaFarki = 59,
+                            MekanId = 111326,
+                            RingHattiId = 6,
+                            Sira = 47
+                        },
+                        new
+                        {
+                            Id = 1000405,
+                            DakikaFarki = 60,
+                            MekanId = 112513,
+                            RingHattiId = 6,
+                            Sira = 48
+                        },
+                        new
+                        {
+                            Id = 1000406,
+                            DakikaFarki = 61,
+                            MekanId = 112517,
+                            RingHattiId = 6,
+                            Sira = 49
+                        },
+                        new
+                        {
+                            Id = 1000407,
+                            DakikaFarki = 61,
+                            MekanId = 112573,
+                            RingHattiId = 6,
+                            Sira = 50
+                        },
+                        new
+                        {
+                            Id = 1000408,
+                            DakikaFarki = 62,
+                            MekanId = 112746,
+                            RingHattiId = 6,
+                            Sira = 51
+                        },
+                        new
+                        {
+                            Id = 1000409,
+                            DakikaFarki = 63,
+                            MekanId = 113184,
+                            RingHattiId = 6,
+                            Sira = 52
+                        },
+                        new
+                        {
+                            Id = 1000410,
+                            DakikaFarki = 64,
+                            MekanId = 113183,
+                            RingHattiId = 6,
+                            Sira = 53
+                        },
+                        new
+                        {
+                            Id = 1000411,
+                            DakikaFarki = 65,
+                            MekanId = 113182,
+                            RingHattiId = 6,
+                            Sira = 54
+                        },
+                        new
+                        {
+                            Id = 1000412,
+                            DakikaFarki = 65,
+                            MekanId = 113181,
+                            RingHattiId = 6,
+                            Sira = 55
+                        },
+                        new
+                        {
+                            Id = 1000413,
+                            DakikaFarki = 67,
+                            MekanId = 113235,
+                            RingHattiId = 6,
+                            Sira = 56
+                        },
+                        new
+                        {
+                            Id = 1000414,
+                            DakikaFarki = 68,
+                            MekanId = 113804,
+                            RingHattiId = 6,
+                            Sira = 57
+                        },
+                        new
+                        {
+                            Id = 1000415,
+                            DakikaFarki = 68,
+                            MekanId = 112804,
+                            RingHattiId = 6,
+                            Sira = 58
+                        },
+                        new
+                        {
+                            Id = 1000416,
+                            DakikaFarki = 69,
+                            MekanId = 114045,
+                            RingHattiId = 6,
+                            Sira = 59
+                        },
+                        new
+                        {
+                            Id = 1000417,
+                            DakikaFarki = 70,
+                            MekanId = 114688,
+                            RingHattiId = 6,
+                            Sira = 60
+                        },
+                        new
+                        {
+                            Id = 1000418,
+                            DakikaFarki = 70,
+                            MekanId = 112809,
+                            RingHattiId = 6,
+                            Sira = 61
+                        },
+                        new
+                        {
+                            Id = 1000419,
+                            DakikaFarki = 0,
+                            MekanId = 114043,
+                            RingHattiId = 7,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000420,
+                            DakikaFarki = 1,
+                            MekanId = 114687,
+                            RingHattiId = 7,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000421,
+                            DakikaFarki = 1,
+                            MekanId = 114044,
+                            RingHattiId = 7,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000422,
+                            DakikaFarki = 2,
+                            MekanId = 114194,
+                            RingHattiId = 7,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000423,
+                            DakikaFarki = 3,
+                            MekanId = 113805,
+                            RingHattiId = 7,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000424,
+                            DakikaFarki = 3,
+                            MekanId = 113806,
+                            RingHattiId = 7,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000425,
+                            DakikaFarki = 4,
+                            MekanId = 113185,
+                            RingHattiId = 7,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000426,
+                            DakikaFarki = 5,
+                            MekanId = 112579,
+                            RingHattiId = 7,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000427,
+                            DakikaFarki = 6,
+                            MekanId = 112514,
+                            RingHattiId = 7,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000428,
+                            DakikaFarki = 7,
+                            MekanId = 111317,
+                            RingHattiId = 7,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000429,
+                            DakikaFarki = 8,
+                            MekanId = 111319,
+                            RingHattiId = 7,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000430,
+                            DakikaFarki = 8,
+                            MekanId = 111320,
+                            RingHattiId = 7,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000431,
+                            DakikaFarki = 9,
+                            MekanId = 112755,
+                            RingHattiId = 7,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000432,
+                            DakikaFarki = 10,
+                            MekanId = 110116,
+                            RingHattiId = 7,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000433,
+                            DakikaFarki = 12,
+                            MekanId = 110396,
+                            RingHattiId = 7,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000434,
+                            DakikaFarki = 13,
+                            MekanId = 114670,
+                            RingHattiId = 7,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000435,
+                            DakikaFarki = 14,
+                            MekanId = 110399,
+                            RingHattiId = 7,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000436,
+                            DakikaFarki = 14,
+                            MekanId = 114052,
+                            RingHattiId = 7,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000437,
+                            DakikaFarki = 15,
+                            MekanId = 113233,
+                            RingHattiId = 7,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000438,
+                            DakikaFarki = 16,
+                            MekanId = 114195,
+                            RingHattiId = 7,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000439,
+                            DakikaFarki = 17,
+                            MekanId = 113234,
+                            RingHattiId = 7,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000440,
+                            DakikaFarki = 17,
+                            MekanId = 112632,
+                            RingHattiId = 7,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000441,
+                            DakikaFarki = 18,
+                            MekanId = 111321,
+                            RingHattiId = 7,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000442,
+                            DakikaFarki = 19,
+                            MekanId = 111293,
+                            RingHattiId = 7,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000443,
+                            DakikaFarki = 19,
+                            MekanId = 114385,
+                            RingHattiId = 7,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000444,
+                            DakikaFarki = 20,
+                            MekanId = 111304,
+                            RingHattiId = 7,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000445,
+                            DakikaFarki = 21,
+                            MekanId = 114022,
+                            RingHattiId = 7,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000446,
+                            DakikaFarki = 21,
+                            MekanId = 111246,
+                            RingHattiId = 7,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000447,
+                            DakikaFarki = 22,
+                            MekanId = 111253,
+                            RingHattiId = 7,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000448,
+                            DakikaFarki = 23,
+                            MekanId = 111252,
+                            RingHattiId = 7,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000449,
+                            DakikaFarki = 24,
+                            MekanId = 111275,
+                            RingHattiId = 7,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000450,
+                            DakikaFarki = 26,
+                            MekanId = 111273,
+                            RingHattiId = 7,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000451,
+                            DakikaFarki = 27,
+                            MekanId = 111271,
+                            RingHattiId = 7,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000452,
+                            DakikaFarki = 29,
+                            MekanId = 111172,
+                            RingHattiId = 7,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000453,
+                            DakikaFarki = 30,
+                            MekanId = 110741,
+                            RingHattiId = 7,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000454,
+                            DakikaFarki = 31,
+                            MekanId = 110739,
+                            RingHattiId = 7,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000455,
+                            DakikaFarki = 37,
+                            MekanId = 111205,
+                            RingHattiId = 7,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000456,
+                            DakikaFarki = 40,
+                            MekanId = 111207,
+                            RingHattiId = 7,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000457,
+                            DakikaFarki = 41,
+                            MekanId = 110856,
+                            RingHattiId = 7,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000458,
+                            DakikaFarki = 42,
+                            MekanId = 113202,
+                            RingHattiId = 7,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000459,
+                            DakikaFarki = 45,
+                            MekanId = 110858,
+                            RingHattiId = 7,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000460,
+                            DakikaFarki = 46,
+                            MekanId = 110860,
+                            RingHattiId = 7,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000461,
+                            DakikaFarki = 47,
+                            MekanId = 110862,
+                            RingHattiId = 7,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000462,
+                            DakikaFarki = 48,
+                            MekanId = 110864,
+                            RingHattiId = 7,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000463,
+                            DakikaFarki = 49,
+                            MekanId = 110865,
+                            RingHattiId = 7,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000464,
+                            DakikaFarki = 51,
+                            MekanId = 110930,
+                            RingHattiId = 7,
+                            Sira = 46
+                        },
+                        new
+                        {
+                            Id = 1000465,
+                            DakikaFarki = 52,
+                            MekanId = 110933,
+                            RingHattiId = 7,
+                            Sira = 47
+                        },
+                        new
+                        {
+                            Id = 1000466,
+                            DakikaFarki = 54,
+                            MekanId = 110870,
+                            RingHattiId = 7,
+                            Sira = 48
+                        },
+                        new
+                        {
+                            Id = 1000467,
+                            DakikaFarki = 55,
+                            MekanId = 110872,
+                            RingHattiId = 7,
+                            Sira = 49
+                        },
+                        new
+                        {
+                            Id = 1000468,
+                            DakikaFarki = 57,
+                            MekanId = 110873,
+                            RingHattiId = 7,
+                            Sira = 50
+                        },
+                        new
+                        {
+                            Id = 1000469,
+                            DakikaFarki = 58,
+                            MekanId = 110973,
+                            RingHattiId = 7,
+                            Sira = 51
+                        },
+                        new
+                        {
+                            Id = 1000470,
+                            DakikaFarki = 60,
+                            MekanId = 110989,
+                            RingHattiId = 7,
+                            Sira = 52
+                        },
+                        new
+                        {
+                            Id = 1000471,
+                            DakikaFarki = 0,
+                            MekanId = 110964,
+                            RingHattiId = 8,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000472,
+                            DakikaFarki = 1,
+                            MekanId = 110979,
+                            RingHattiId = 8,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000473,
+                            DakikaFarki = 1,
+                            MekanId = 110975,
+                            RingHattiId = 8,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000474,
+                            DakikaFarki = 3,
+                            MekanId = 110871,
+                            RingHattiId = 8,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000475,
+                            DakikaFarki = 5,
+                            MekanId = 110869,
+                            RingHattiId = 8,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000476,
+                            DakikaFarki = 6,
+                            MekanId = 110926,
+                            RingHattiId = 8,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000477,
+                            DakikaFarki = 7,
+                            MekanId = 110931,
+                            RingHattiId = 8,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000478,
+                            DakikaFarki = 8,
+                            MekanId = 110928,
+                            RingHattiId = 8,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000479,
+                            DakikaFarki = 11,
+                            MekanId = 110863,
+                            RingHattiId = 8,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000480,
+                            DakikaFarki = 11,
+                            MekanId = 110861,
+                            RingHattiId = 8,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000481,
+                            DakikaFarki = 12,
+                            MekanId = 110859,
+                            RingHattiId = 8,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000482,
+                            DakikaFarki = 13,
+                            MekanId = 110857,
+                            RingHattiId = 8,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000483,
+                            DakikaFarki = 14,
+                            MekanId = 110855,
+                            RingHattiId = 8,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000484,
+                            DakikaFarki = 15,
+                            MekanId = 110854,
+                            RingHattiId = 8,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000485,
+                            DakikaFarki = 19,
+                            MekanId = 111206,
+                            RingHattiId = 8,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000486,
+                            DakikaFarki = 21,
+                            MekanId = 111204,
+                            RingHattiId = 8,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000487,
+                            DakikaFarki = 28,
+                            MekanId = 110740,
+                            RingHattiId = 8,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000488,
+                            DakikaFarki = 30,
+                            MekanId = 111270,
+                            RingHattiId = 8,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000489,
+                            DakikaFarki = 31,
+                            MekanId = 111272,
+                            RingHattiId = 8,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000490,
+                            DakikaFarki = 32,
+                            MekanId = 113856,
+                            RingHattiId = 8,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000491,
+                            DakikaFarki = 33,
+                            MekanId = 113224,
+                            RingHattiId = 8,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000492,
+                            DakikaFarki = 34,
+                            MekanId = 113225,
+                            RingHattiId = 8,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000493,
+                            DakikaFarki = 35,
+                            MekanId = 111261,
+                            RingHattiId = 8,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000494,
+                            DakikaFarki = 36,
+                            MekanId = 111314,
+                            RingHattiId = 8,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000495,
+                            DakikaFarki = 37,
+                            MekanId = 112728,
+                            RingHattiId = 8,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000496,
+                            DakikaFarki = 38,
+                            MekanId = 112636,
+                            RingHattiId = 8,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000497,
+                            DakikaFarki = 39,
+                            MekanId = 114386,
+                            RingHattiId = 8,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000498,
+                            DakikaFarki = 39,
+                            MekanId = 111290,
+                            RingHattiId = 8,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000499,
+                            DakikaFarki = 40,
+                            MekanId = 111328,
+                            RingHattiId = 8,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000500,
+                            DakikaFarki = 41,
+                            MekanId = 111339,
+                            RingHattiId = 8,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000501,
+                            DakikaFarki = 41,
+                            MekanId = 110410,
+                            RingHattiId = 8,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000502,
+                            DakikaFarki = 42,
+                            MekanId = 114196,
+                            RingHattiId = 8,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000503,
+                            DakikaFarki = 42,
+                            MekanId = 110403,
+                            RingHattiId = 8,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000504,
+                            DakikaFarki = 43,
+                            MekanId = 114059,
+                            RingHattiId = 8,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000505,
+                            DakikaFarki = 43,
+                            MekanId = 110400,
+                            RingHattiId = 8,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000506,
+                            DakikaFarki = 44,
+                            MekanId = 114700,
+                            RingHattiId = 8,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000507,
+                            DakikaFarki = 45,
+                            MekanId = 110397,
+                            RingHattiId = 8,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000508,
+                            DakikaFarki = 47,
+                            MekanId = 110139,
+                            RingHattiId = 8,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000509,
+                            DakikaFarki = 48,
+                            MekanId = 112754,
+                            RingHattiId = 8,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000510,
+                            DakikaFarki = 49,
+                            MekanId = 111327,
+                            RingHattiId = 8,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000511,
+                            DakikaFarki = 49,
+                            MekanId = 111326,
+                            RingHattiId = 8,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000512,
+                            DakikaFarki = 50,
+                            MekanId = 112513,
+                            RingHattiId = 8,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000513,
+                            DakikaFarki = 50,
+                            MekanId = 112517,
+                            RingHattiId = 8,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000514,
+                            DakikaFarki = 51,
+                            MekanId = 112573,
+                            RingHattiId = 8,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000515,
+                            DakikaFarki = 51,
+                            MekanId = 112746,
+                            RingHattiId = 8,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000516,
+                            DakikaFarki = 53,
+                            MekanId = 113184,
+                            RingHattiId = 8,
+                            Sira = 46
+                        },
+                        new
+                        {
+                            Id = 1000517,
+                            DakikaFarki = 54,
+                            MekanId = 113183,
+                            RingHattiId = 8,
+                            Sira = 47
+                        },
+                        new
+                        {
+                            Id = 1000518,
+                            DakikaFarki = 54,
+                            MekanId = 113182,
+                            RingHattiId = 8,
+                            Sira = 48
+                        },
+                        new
+                        {
+                            Id = 1000519,
+                            DakikaFarki = 55,
+                            MekanId = 113181,
+                            RingHattiId = 8,
+                            Sira = 49
+                        },
+                        new
+                        {
+                            Id = 1000520,
+                            DakikaFarki = 57,
+                            MekanId = 113235,
+                            RingHattiId = 8,
+                            Sira = 50
+                        },
+                        new
+                        {
+                            Id = 1000521,
+                            DakikaFarki = 58,
+                            MekanId = 113804,
+                            RingHattiId = 8,
+                            Sira = 51
+                        },
+                        new
+                        {
+                            Id = 1000522,
+                            DakikaFarki = 58,
+                            MekanId = 112804,
+                            RingHattiId = 8,
+                            Sira = 52
+                        },
+                        new
+                        {
+                            Id = 1000523,
+                            DakikaFarki = 59,
+                            MekanId = 114045,
+                            RingHattiId = 8,
+                            Sira = 53
+                        },
+                        new
+                        {
+                            Id = 1000524,
+                            DakikaFarki = 60,
+                            MekanId = 114688,
+                            RingHattiId = 8,
+                            Sira = 54
+                        },
+                        new
+                        {
+                            Id = 1000525,
+                            DakikaFarki = 60,
+                            MekanId = 112809,
+                            RingHattiId = 8,
+                            Sira = 55
+                        },
+                        new
+                        {
+                            Id = 1000526,
+                            DakikaFarki = 0,
+                            MekanId = 114043,
+                            RingHattiId = 9,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000527,
+                            DakikaFarki = 0,
+                            MekanId = 114687,
+                            RingHattiId = 9,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000528,
+                            DakikaFarki = 1,
+                            MekanId = 114044,
+                            RingHattiId = 9,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000529,
+                            DakikaFarki = 1,
+                            MekanId = 114194,
+                            RingHattiId = 9,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000530,
+                            DakikaFarki = 2,
+                            MekanId = 113805,
+                            RingHattiId = 9,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000531,
+                            DakikaFarki = 3,
+                            MekanId = 113806,
+                            RingHattiId = 9,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000532,
+                            DakikaFarki = 3,
+                            MekanId = 113185,
+                            RingHattiId = 9,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000533,
+                            DakikaFarki = 4,
+                            MekanId = 112579,
+                            RingHattiId = 9,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000534,
+                            DakikaFarki = 5,
+                            MekanId = 112514,
+                            RingHattiId = 9,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000535,
+                            DakikaFarki = 5,
+                            MekanId = 111317,
+                            RingHattiId = 9,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000536,
+                            DakikaFarki = 6,
+                            MekanId = 111319,
+                            RingHattiId = 9,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000537,
+                            DakikaFarki = 6,
+                            MekanId = 111320,
+                            RingHattiId = 9,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000538,
+                            DakikaFarki = 7,
+                            MekanId = 112755,
+                            RingHattiId = 9,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000539,
+                            DakikaFarki = 8,
+                            MekanId = 110116,
+                            RingHattiId = 9,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000540,
+                            DakikaFarki = 9,
+                            MekanId = 110396,
+                            RingHattiId = 9,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000541,
+                            DakikaFarki = 10,
+                            MekanId = 114670,
+                            RingHattiId = 9,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000542,
+                            DakikaFarki = 11,
+                            MekanId = 110399,
+                            RingHattiId = 9,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000543,
+                            DakikaFarki = 11,
+                            MekanId = 114052,
+                            RingHattiId = 9,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000544,
+                            DakikaFarki = 11,
+                            MekanId = 113233,
+                            RingHattiId = 9,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000545,
+                            DakikaFarki = 12,
+                            MekanId = 114195,
+                            RingHattiId = 9,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000546,
+                            DakikaFarki = 13,
+                            MekanId = 113234,
+                            RingHattiId = 9,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000547,
+                            DakikaFarki = 13,
+                            MekanId = 112632,
+                            RingHattiId = 9,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000548,
+                            DakikaFarki = 14,
+                            MekanId = 111321,
+                            RingHattiId = 9,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000549,
+                            DakikaFarki = 14,
+                            MekanId = 111293,
+                            RingHattiId = 9,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000550,
+                            DakikaFarki = 15,
+                            MekanId = 114385,
+                            RingHattiId = 9,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000551,
+                            DakikaFarki = 15,
+                            MekanId = 111304,
+                            RingHattiId = 9,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000552,
+                            DakikaFarki = 16,
+                            MekanId = 114022,
+                            RingHattiId = 9,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000553,
+                            DakikaFarki = 16,
+                            MekanId = 111246,
+                            RingHattiId = 9,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000554,
+                            DakikaFarki = 17,
+                            MekanId = 111253,
+                            RingHattiId = 9,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000555,
+                            DakikaFarki = 17,
+                            MekanId = 111252,
+                            RingHattiId = 9,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000556,
+                            DakikaFarki = 18,
+                            MekanId = 111275,
+                            RingHattiId = 9,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000557,
+                            DakikaFarki = 19,
+                            MekanId = 111273,
+                            RingHattiId = 9,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000558,
+                            DakikaFarki = 20,
+                            MekanId = 111271,
+                            RingHattiId = 9,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000559,
+                            DakikaFarki = 22,
+                            MekanId = 111172,
+                            RingHattiId = 9,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000560,
+                            DakikaFarki = 22,
+                            MekanId = 110741,
+                            RingHattiId = 9,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000561,
+                            DakikaFarki = 23,
+                            MekanId = 110739,
+                            RingHattiId = 9,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000562,
+                            DakikaFarki = 28,
+                            MekanId = 111205,
+                            RingHattiId = 9,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000563,
+                            DakikaFarki = 30,
+                            MekanId = 111207,
+                            RingHattiId = 9,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000564,
+                            DakikaFarki = 31,
+                            MekanId = 110856,
+                            RingHattiId = 9,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000565,
+                            DakikaFarki = 32,
+                            MekanId = 113202,
+                            RingHattiId = 9,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000566,
+                            DakikaFarki = 34,
+                            MekanId = 110858,
+                            RingHattiId = 9,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000567,
+                            DakikaFarki = 35,
+                            MekanId = 110860,
+                            RingHattiId = 9,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000568,
+                            DakikaFarki = 36,
+                            MekanId = 110862,
+                            RingHattiId = 9,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000569,
+                            DakikaFarki = 36,
+                            MekanId = 110864,
+                            RingHattiId = 9,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000570,
+                            DakikaFarki = 37,
+                            MekanId = 110865,
+                            RingHattiId = 9,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000571,
+                            DakikaFarki = 39,
+                            MekanId = 110930,
+                            RingHattiId = 9,
+                            Sira = 46
+                        },
+                        new
+                        {
+                            Id = 1000572,
+                            DakikaFarki = 40,
+                            MekanId = 110933,
+                            RingHattiId = 9,
+                            Sira = 47
+                        },
+                        new
+                        {
+                            Id = 1000573,
+                            DakikaFarki = 41,
+                            MekanId = 110870,
+                            RingHattiId = 9,
+                            Sira = 48
+                        },
+                        new
+                        {
+                            Id = 1000574,
+                            DakikaFarki = 42,
+                            MekanId = 110872,
+                            RingHattiId = 9,
+                            Sira = 49
+                        },
+                        new
+                        {
+                            Id = 1000575,
+                            DakikaFarki = 43,
+                            MekanId = 110873,
+                            RingHattiId = 9,
+                            Sira = 50
+                        },
+                        new
+                        {
+                            Id = 1000576,
+                            DakikaFarki = 45,
+                            MekanId = 110969,
+                            RingHattiId = 9,
+                            Sira = 51
+                        },
+                        new
+                        {
+                            Id = 1000577,
+                            DakikaFarki = 47,
+                            MekanId = 111433,
+                            RingHattiId = 9,
+                            Sira = 52
+                        },
+                        new
+                        {
+                            Id = 1000578,
+                            DakikaFarki = 49,
+                            MekanId = 111442,
+                            RingHattiId = 9,
+                            Sira = 53
+                        },
+                        new
+                        {
+                            Id = 1000579,
+                            DakikaFarki = 49,
+                            MekanId = 111462,
+                            RingHattiId = 9,
+                            Sira = 54
+                        },
+                        new
+                        {
+                            Id = 1000580,
+                            DakikaFarki = 50,
+                            MekanId = 111469,
+                            RingHattiId = 9,
+                            Sira = 55
+                        },
+                        new
+                        {
+                            Id = 1000581,
+                            DakikaFarki = 52,
+                            MekanId = 111521,
+                            RingHattiId = 9,
+                            Sira = 56
+                        },
+                        new
+                        {
+                            Id = 1000582,
+                            DakikaFarki = 53,
+                            MekanId = 111554,
+                            RingHattiId = 9,
+                            Sira = 57
+                        },
+                        new
+                        {
+                            Id = 1000583,
+                            DakikaFarki = 54,
+                            MekanId = 111527,
+                            RingHattiId = 9,
+                            Sira = 58
+                        },
+                        new
+                        {
+                            Id = 1000584,
+                            DakikaFarki = 55,
+                            MekanId = 111558,
+                            RingHattiId = 9,
+                            Sira = 59
+                        },
+                        new
+                        {
+                            Id = 1000585,
+                            DakikaFarki = 0,
+                            MekanId = 140463,
+                            RingHattiId = 10,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000586,
+                            DakikaFarki = 1,
+                            MekanId = 111648,
+                            RingHattiId = 10,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000587,
+                            DakikaFarki = 2,
+                            MekanId = 111666,
+                            RingHattiId = 10,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000588,
+                            DakikaFarki = 3,
+                            MekanId = 111615,
+                            RingHattiId = 10,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000589,
+                            DakikaFarki = 4,
+                            MekanId = 112213,
+                            RingHattiId = 10,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000590,
+                            DakikaFarki = 7,
+                            MekanId = 112102,
+                            RingHattiId = 10,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000591,
+                            DakikaFarki = 9,
+                            MekanId = 110964,
+                            RingHattiId = 10,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000592,
+                            DakikaFarki = 10,
+                            MekanId = 110979,
+                            RingHattiId = 10,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000593,
+                            DakikaFarki = 10,
+                            MekanId = 110975,
+                            RingHattiId = 10,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000594,
+                            DakikaFarki = 12,
+                            MekanId = 110871,
+                            RingHattiId = 10,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000595,
+                            DakikaFarki = 13,
+                            MekanId = 110869,
+                            RingHattiId = 10,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000596,
+                            DakikaFarki = 14,
+                            MekanId = 110926,
+                            RingHattiId = 10,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000597,
+                            DakikaFarki = 14,
+                            MekanId = 110931,
+                            RingHattiId = 10,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000598,
+                            DakikaFarki = 15,
+                            MekanId = 110928,
+                            RingHattiId = 10,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000599,
+                            DakikaFarki = 17,
+                            MekanId = 110863,
+                            RingHattiId = 10,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000600,
+                            DakikaFarki = 18,
+                            MekanId = 110861,
+                            RingHattiId = 10,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000601,
+                            DakikaFarki = 18,
+                            MekanId = 110859,
+                            RingHattiId = 10,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000602,
+                            DakikaFarki = 19,
+                            MekanId = 110857,
+                            RingHattiId = 10,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000603,
+                            DakikaFarki = 20,
+                            MekanId = 110855,
+                            RingHattiId = 10,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000604,
+                            DakikaFarki = 20,
+                            MekanId = 110854,
+                            RingHattiId = 10,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000605,
+                            DakikaFarki = 23,
+                            MekanId = 111206,
+                            RingHattiId = 10,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000606,
+                            DakikaFarki = 24,
+                            MekanId = 111204,
+                            RingHattiId = 10,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000607,
+                            DakikaFarki = 29,
+                            MekanId = 110740,
+                            RingHattiId = 10,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000608,
+                            DakikaFarki = 31,
+                            MekanId = 111270,
+                            RingHattiId = 10,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000609,
+                            DakikaFarki = 32,
+                            MekanId = 111272,
+                            RingHattiId = 10,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000610,
+                            DakikaFarki = 33,
+                            MekanId = 113856,
+                            RingHattiId = 10,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000611,
+                            DakikaFarki = 33,
+                            MekanId = 113224,
+                            RingHattiId = 10,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000612,
+                            DakikaFarki = 34,
+                            MekanId = 113225,
+                            RingHattiId = 10,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000613,
+                            DakikaFarki = 35,
+                            MekanId = 111261,
+                            RingHattiId = 10,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000614,
+                            DakikaFarki = 35,
+                            MekanId = 111314,
+                            RingHattiId = 10,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000615,
+                            DakikaFarki = 36,
+                            MekanId = 112728,
+                            RingHattiId = 10,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000616,
+                            DakikaFarki = 37,
+                            MekanId = 112636,
+                            RingHattiId = 10,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000617,
+                            DakikaFarki = 37,
+                            MekanId = 114386,
+                            RingHattiId = 10,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000618,
+                            DakikaFarki = 38,
+                            MekanId = 111290,
+                            RingHattiId = 10,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000619,
+                            DakikaFarki = 38,
+                            MekanId = 111328,
+                            RingHattiId = 10,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000620,
+                            DakikaFarki = 39,
+                            MekanId = 111339,
+                            RingHattiId = 10,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000621,
+                            DakikaFarki = 39,
+                            MekanId = 110410,
+                            RingHattiId = 10,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000622,
+                            DakikaFarki = 40,
+                            MekanId = 114196,
+                            RingHattiId = 10,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000623,
+                            DakikaFarki = 40,
+                            MekanId = 110403,
+                            RingHattiId = 10,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000624,
+                            DakikaFarki = 41,
+                            MekanId = 114059,
+                            RingHattiId = 10,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000625,
+                            DakikaFarki = 41,
+                            MekanId = 110400,
+                            RingHattiId = 10,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000626,
+                            DakikaFarki = 42,
+                            MekanId = 114700,
+                            RingHattiId = 10,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000627,
+                            DakikaFarki = 42,
+                            MekanId = 110397,
+                            RingHattiId = 10,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000628,
+                            DakikaFarki = 43,
+                            MekanId = 110139,
+                            RingHattiId = 10,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000629,
+                            DakikaFarki = 44,
+                            MekanId = 112754,
+                            RingHattiId = 10,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000630,
+                            DakikaFarki = 45,
+                            MekanId = 111327,
+                            RingHattiId = 10,
+                            Sira = 46
+                        },
+                        new
+                        {
+                            Id = 1000631,
+                            DakikaFarki = 45,
+                            MekanId = 111326,
+                            RingHattiId = 10,
+                            Sira = 47
+                        },
+                        new
+                        {
+                            Id = 1000632,
+                            DakikaFarki = 45,
+                            MekanId = 112513,
+                            RingHattiId = 10,
+                            Sira = 48
+                        },
+                        new
+                        {
+                            Id = 1000633,
+                            DakikaFarki = 46,
+                            MekanId = 112517,
+                            RingHattiId = 10,
+                            Sira = 49
+                        },
+                        new
+                        {
+                            Id = 1000634,
+                            DakikaFarki = 46,
+                            MekanId = 112573,
+                            RingHattiId = 10,
+                            Sira = 50
+                        },
+                        new
+                        {
+                            Id = 1000635,
+                            DakikaFarki = 47,
+                            MekanId = 112746,
+                            RingHattiId = 10,
+                            Sira = 51
+                        },
+                        new
+                        {
+                            Id = 1000636,
+                            DakikaFarki = 48,
+                            MekanId = 113184,
+                            RingHattiId = 10,
+                            Sira = 52
+                        },
+                        new
+                        {
+                            Id = 1000637,
+                            DakikaFarki = 48,
+                            MekanId = 113183,
+                            RingHattiId = 10,
+                            Sira = 53
+                        },
+                        new
+                        {
+                            Id = 1000638,
+                            DakikaFarki = 49,
+                            MekanId = 113182,
+                            RingHattiId = 10,
+                            Sira = 54
+                        },
+                        new
+                        {
+                            Id = 1000639,
+                            DakikaFarki = 50,
+                            MekanId = 113181,
+                            RingHattiId = 10,
+                            Sira = 55
+                        },
+                        new
+                        {
+                            Id = 1000640,
+                            DakikaFarki = 51,
+                            MekanId = 113235,
+                            RingHattiId = 10,
+                            Sira = 56
+                        },
+                        new
+                        {
+                            Id = 1000641,
+                            DakikaFarki = 51,
+                            MekanId = 113804,
+                            RingHattiId = 10,
+                            Sira = 57
+                        },
+                        new
+                        {
+                            Id = 1000642,
+                            DakikaFarki = 52,
+                            MekanId = 112804,
+                            RingHattiId = 10,
+                            Sira = 58
+                        },
+                        new
+                        {
+                            Id = 1000643,
+                            DakikaFarki = 52,
+                            MekanId = 114045,
+                            RingHattiId = 10,
+                            Sira = 59
+                        },
+                        new
+                        {
+                            Id = 1000644,
+                            DakikaFarki = 53,
+                            MekanId = 114688,
+                            RingHattiId = 10,
+                            Sira = 60
+                        },
+                        new
+                        {
+                            Id = 1000645,
+                            DakikaFarki = 53,
+                            MekanId = 112809,
+                            RingHattiId = 10,
+                            Sira = 61
+                        },
+                        new
+                        {
+                            Id = 1000646,
+                            DakikaFarki = 0,
+                            MekanId = 140463,
+                            RingHattiId = 11,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000647,
+                            DakikaFarki = 1,
+                            MekanId = 111648,
+                            RingHattiId = 11,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000648,
+                            DakikaFarki = 2,
+                            MekanId = 111666,
+                            RingHattiId = 11,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000649,
+                            DakikaFarki = 3,
+                            MekanId = 111615,
+                            RingHattiId = 11,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000650,
+                            DakikaFarki = 4,
+                            MekanId = 112213,
+                            RingHattiId = 11,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000651,
+                            DakikaFarki = 6,
+                            MekanId = 112102,
+                            RingHattiId = 11,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000652,
+                            DakikaFarki = 9,
+                            MekanId = 110964,
+                            RingHattiId = 11,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000653,
+                            DakikaFarki = 9,
+                            MekanId = 110122,
+                            RingHattiId = 11,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000654,
+                            DakikaFarki = 10,
+                            MekanId = 110975,
+                            RingHattiId = 11,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000655,
+                            DakikaFarki = 11,
+                            MekanId = 110871,
+                            RingHattiId = 11,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000656,
+                            DakikaFarki = 13,
+                            MekanId = 110869,
+                            RingHattiId = 11,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000657,
+                            DakikaFarki = 13,
+                            MekanId = 110926,
+                            RingHattiId = 11,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000658,
+                            DakikaFarki = 14,
+                            MekanId = 110931,
+                            RingHattiId = 11,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000659,
+                            DakikaFarki = 15,
+                            MekanId = 110928,
+                            RingHattiId = 11,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000660,
+                            DakikaFarki = 17,
+                            MekanId = 110863,
+                            RingHattiId = 11,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000661,
+                            DakikaFarki = 17,
+                            MekanId = 110861,
+                            RingHattiId = 11,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000662,
+                            DakikaFarki = 18,
+                            MekanId = 110859,
+                            RingHattiId = 11,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000663,
+                            DakikaFarki = 18,
+                            MekanId = 110857,
+                            RingHattiId = 11,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000664,
+                            DakikaFarki = 19,
+                            MekanId = 110855,
+                            RingHattiId = 11,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000665,
+                            DakikaFarki = 20,
+                            MekanId = 110854,
+                            RingHattiId = 11,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000666,
+                            DakikaFarki = 23,
+                            MekanId = 111206,
+                            RingHattiId = 11,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000667,
+                            DakikaFarki = 24,
+                            MekanId = 111204,
+                            RingHattiId = 11,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000668,
+                            DakikaFarki = 29,
+                            MekanId = 110740,
+                            RingHattiId = 11,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000669,
+                            DakikaFarki = 31,
+                            MekanId = 111270,
+                            RingHattiId = 11,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000670,
+                            DakikaFarki = 31,
+                            MekanId = 111272,
+                            RingHattiId = 11,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000671,
+                            DakikaFarki = 32,
+                            MekanId = 113856,
+                            RingHattiId = 11,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000672,
+                            DakikaFarki = 32,
+                            MekanId = 113224,
+                            RingHattiId = 11,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000673,
+                            DakikaFarki = 33,
+                            MekanId = 113225,
+                            RingHattiId = 11,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000674,
+                            DakikaFarki = 34,
+                            MekanId = 111261,
+                            RingHattiId = 11,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000675,
+                            DakikaFarki = 34,
+                            MekanId = 111314,
+                            RingHattiId = 11,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000676,
+                            DakikaFarki = 36,
+                            MekanId = 112517,
+                            RingHattiId = 11,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000677,
+                            DakikaFarki = 36,
+                            MekanId = 112573,
+                            RingHattiId = 11,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000678,
+                            DakikaFarki = 37,
+                            MekanId = 112746,
+                            RingHattiId = 11,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000679,
+                            DakikaFarki = 37,
+                            MekanId = 113235,
+                            RingHattiId = 11,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000680,
+                            DakikaFarki = 38,
+                            MekanId = 113804,
+                            RingHattiId = 11,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000681,
+                            DakikaFarki = 38,
+                            MekanId = 112804,
+                            RingHattiId = 11,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000682,
+                            DakikaFarki = 39,
+                            MekanId = 114045,
+                            RingHattiId = 11,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000683,
+                            DakikaFarki = 39,
+                            MekanId = 114688,
+                            RingHattiId = 11,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000684,
+                            DakikaFarki = 40,
+                            MekanId = 112809,
+                            RingHattiId = 11,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000685,
+                            DakikaFarki = 40,
+                            MekanId = 114043,
+                            RingHattiId = 11,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000686,
+                            DakikaFarki = 40,
+                            MekanId = 114687,
+                            RingHattiId = 11,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000687,
+                            DakikaFarki = 41,
+                            MekanId = 114044,
+                            RingHattiId = 11,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000688,
+                            DakikaFarki = 41,
+                            MekanId = 114194,
+                            RingHattiId = 11,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000689,
+                            DakikaFarki = 41,
+                            MekanId = 113805,
+                            RingHattiId = 11,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000690,
+                            DakikaFarki = 42,
+                            MekanId = 113806,
+                            RingHattiId = 11,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000691,
+                            DakikaFarki = 42,
+                            MekanId = 113185,
+                            RingHattiId = 11,
+                            Sira = 46
+                        },
+                        new
+                        {
+                            Id = 1000692,
+                            DakikaFarki = 43,
+                            MekanId = 112579,
+                            RingHattiId = 11,
+                            Sira = 47
+                        },
+                        new
+                        {
+                            Id = 1000693,
+                            DakikaFarki = 44,
+                            MekanId = 112514,
+                            RingHattiId = 11,
+                            Sira = 48
+                        },
+                        new
+                        {
+                            Id = 1000694,
+                            DakikaFarki = 44,
+                            MekanId = 112728,
+                            RingHattiId = 11,
+                            Sira = 49
+                        },
+                        new
+                        {
+                            Id = 1000695,
+                            DakikaFarki = 44,
+                            MekanId = 111319,
+                            RingHattiId = 11,
+                            Sira = 50
+                        },
+                        new
+                        {
+                            Id = 1000696,
+                            DakikaFarki = 45,
+                            MekanId = 111320,
+                            RingHattiId = 11,
+                            Sira = 51
+                        },
+                        new
+                        {
+                            Id = 1000697,
+                            DakikaFarki = 45,
+                            MekanId = 112755,
+                            RingHattiId = 11,
+                            Sira = 52
+                        },
+                        new
+                        {
+                            Id = 1000698,
+                            DakikaFarki = 46,
+                            MekanId = 110116,
+                            RingHattiId = 11,
+                            Sira = 53
+                        },
+                        new
+                        {
+                            Id = 1000699,
+                            DakikaFarki = 47,
+                            MekanId = 110396,
+                            RingHattiId = 11,
+                            Sira = 54
+                        },
+                        new
+                        {
+                            Id = 1000700,
+                            DakikaFarki = 48,
+                            MekanId = 114670,
+                            RingHattiId = 11,
+                            Sira = 55
+                        },
+                        new
+                        {
+                            Id = 1000701,
+                            DakikaFarki = 48,
+                            MekanId = 110399,
+                            RingHattiId = 11,
+                            Sira = 56
+                        },
+                        new
+                        {
+                            Id = 1000702,
+                            DakikaFarki = 49,
+                            MekanId = 114052,
+                            RingHattiId = 11,
+                            Sira = 57
+                        },
+                        new
+                        {
+                            Id = 1000703,
+                            DakikaFarki = 49,
+                            MekanId = 113233,
+                            RingHattiId = 11,
+                            Sira = 58
+                        },
+                        new
+                        {
+                            Id = 1000704,
+                            DakikaFarki = 50,
+                            MekanId = 114195,
+                            RingHattiId = 11,
+                            Sira = 59
+                        },
+                        new
+                        {
+                            Id = 1000705,
+                            DakikaFarki = 50,
+                            MekanId = 113234,
+                            RingHattiId = 11,
+                            Sira = 60
+                        },
+                        new
+                        {
+                            Id = 1000706,
+                            DakikaFarki = 50,
+                            MekanId = 112632,
+                            RingHattiId = 11,
+                            Sira = 61
+                        },
+                        new
+                        {
+                            Id = 1000707,
+                            DakikaFarki = 51,
+                            MekanId = 111321,
+                            RingHattiId = 11,
+                            Sira = 62
+                        },
+                        new
+                        {
+                            Id = 1000708,
+                            DakikaFarki = 51,
+                            MekanId = 111293,
+                            RingHattiId = 11,
+                            Sira = 63
+                        },
+                        new
+                        {
+                            Id = 1000709,
+                            DakikaFarki = 52,
+                            MekanId = 112585,
+                            RingHattiId = 11,
+                            Sira = 64
+                        },
+                        new
+                        {
+                            Id = 1000710,
+                            DakikaFarki = 52,
+                            MekanId = 112586,
+                            RingHattiId = 11,
+                            Sira = 65
+                        },
+                        new
+                        {
+                            Id = 1000711,
+                            DakikaFarki = 53,
+                            MekanId = 112765,
+                            RingHattiId = 11,
+                            Sira = 66
+                        },
+                        new
+                        {
+                            Id = 1000712,
+                            DakikaFarki = 54,
+                            MekanId = 113165,
+                            RingHattiId = 11,
+                            Sira = 67
+                        },
+                        new
+                        {
+                            Id = 1000713,
+                            DakikaFarki = 54,
+                            MekanId = 112709,
+                            RingHattiId = 11,
+                            Sira = 68
+                        },
+                        new
+                        {
+                            Id = 1000714,
+                            DakikaFarki = 55,
+                            MekanId = 112713,
+                            RingHattiId = 11,
+                            Sira = 69
+                        },
+                        new
+                        {
+                            Id = 1000715,
+                            DakikaFarki = 55,
+                            MekanId = 113143,
+                            RingHattiId = 11,
+                            Sira = 70
+                        },
+                        new
+                        {
+                            Id = 1000716,
+                            DakikaFarki = 56,
+                            MekanId = 112714,
+                            RingHattiId = 11,
+                            Sira = 71
+                        },
+                        new
+                        {
+                            Id = 1000717,
+                            DakikaFarki = 57,
+                            MekanId = 112710,
+                            RingHattiId = 11,
+                            Sira = 72
+                        },
+                        new
+                        {
+                            Id = 1000718,
+                            DakikaFarki = 57,
+                            MekanId = 111367,
+                            RingHattiId = 11,
+                            Sira = 73
+                        },
+                        new
+                        {
+                            Id = 1000719,
+                            DakikaFarki = 58,
+                            MekanId = 111383,
+                            RingHattiId = 11,
+                            Sira = 74
+                        },
+                        new
+                        {
+                            Id = 1000720,
+                            DakikaFarki = 59,
+                            MekanId = 111369,
+                            RingHattiId = 11,
+                            Sira = 75
+                        },
+                        new
+                        {
+                            Id = 1000721,
+                            DakikaFarki = 59,
+                            MekanId = 112606,
+                            RingHattiId = 11,
+                            Sira = 76
+                        },
+                        new
+                        {
+                            Id = 1000722,
+                            DakikaFarki = 60,
+                            MekanId = 111375,
+                            RingHattiId = 11,
+                            Sira = 77
+                        },
+                        new
+                        {
+                            Id = 1000723,
+                            DakikaFarki = 61,
+                            MekanId = 111372,
+                            RingHattiId = 11,
+                            Sira = 78
+                        },
+                        new
+                        {
+                            Id = 1000724,
+                            DakikaFarki = 61,
+                            MekanId = 111362,
+                            RingHattiId = 11,
+                            Sira = 79
+                        },
+                        new
+                        {
+                            Id = 1000725,
+                            DakikaFarki = 62,
+                            MekanId = 111374,
+                            RingHattiId = 11,
+                            Sira = 80
+                        },
+                        new
+                        {
+                            Id = 1000726,
+                            DakikaFarki = 62,
+                            MekanId = 111376,
+                            RingHattiId = 11,
+                            Sira = 81
+                        },
+                        new
+                        {
+                            Id = 1000727,
+                            DakikaFarki = 63,
+                            MekanId = 113157,
+                            RingHattiId = 11,
+                            Sira = 82
+                        },
+                        new
+                        {
+                            Id = 1000728,
+                            DakikaFarki = 63,
+                            MekanId = 113158,
+                            RingHattiId = 11,
+                            Sira = 83
+                        },
+                        new
+                        {
+                            Id = 1000729,
+                            DakikaFarki = 64,
+                            MekanId = 111377,
+                            RingHattiId = 11,
+                            Sira = 84
+                        },
+                        new
+                        {
+                            Id = 1000730,
+                            DakikaFarki = 64,
+                            MekanId = 111373,
+                            RingHattiId = 11,
+                            Sira = 85
+                        },
+                        new
+                        {
+                            Id = 1000731,
+                            DakikaFarki = 65,
+                            MekanId = 111368,
+                            RingHattiId = 11,
+                            Sira = 86
+                        },
+                        new
+                        {
+                            Id = 1000732,
+                            DakikaFarki = 65,
+                            MekanId = 112711,
+                            RingHattiId = 11,
+                            Sira = 87
+                        },
+                        new
+                        {
+                            Id = 1000733,
+                            DakikaFarki = 66,
+                            MekanId = 112715,
+                            RingHattiId = 11,
+                            Sira = 88
+                        },
+                        new
+                        {
+                            Id = 1000734,
+                            DakikaFarki = 67,
+                            MekanId = 113144,
+                            RingHattiId = 11,
+                            Sira = 89
+                        },
+                        new
+                        {
+                            Id = 1000735,
+                            DakikaFarki = 67,
+                            MekanId = 112712,
+                            RingHattiId = 11,
+                            Sira = 90
+                        },
+                        new
+                        {
+                            Id = 1000736,
+                            DakikaFarki = 68,
+                            MekanId = 112708,
+                            RingHattiId = 11,
+                            Sira = 91
+                        },
+                        new
+                        {
+                            Id = 1000737,
+                            DakikaFarki = 68,
+                            MekanId = 113166,
+                            RingHattiId = 11,
+                            Sira = 92
+                        },
+                        new
+                        {
+                            Id = 1000738,
+                            DakikaFarki = 69,
+                            MekanId = 112766,
+                            RingHattiId = 11,
+                            Sira = 93
+                        },
+                        new
+                        {
+                            Id = 1000739,
+                            DakikaFarki = 70,
+                            MekanId = 111312,
+                            RingHattiId = 11,
+                            Sira = 94
+                        },
+                        new
+                        {
+                            Id = 1000740,
+                            DakikaFarki = 70,
+                            MekanId = 111313,
+                            RingHattiId = 11,
+                            Sira = 95
+                        },
+                        new
+                        {
+                            Id = 1000741,
+                            DakikaFarki = 71,
+                            MekanId = 114385,
+                            RingHattiId = 11,
+                            Sira = 96
+                        },
+                        new
+                        {
+                            Id = 1000742,
+                            DakikaFarki = 71,
+                            MekanId = 111304,
+                            RingHattiId = 11,
+                            Sira = 97
+                        },
+                        new
+                        {
+                            Id = 1000743,
+                            DakikaFarki = 71,
+                            MekanId = 114022,
+                            RingHattiId = 11,
+                            Sira = 98
+                        },
+                        new
+                        {
+                            Id = 1000744,
+                            DakikaFarki = 72,
+                            MekanId = 111246,
+                            RingHattiId = 11,
+                            Sira = 99
+                        },
+                        new
+                        {
+                            Id = 1000745,
+                            DakikaFarki = 72,
+                            MekanId = 111253,
+                            RingHattiId = 11,
+                            Sira = 100
+                        },
+                        new
+                        {
+                            Id = 1000746,
+                            DakikaFarki = 73,
+                            MekanId = 111252,
+                            RingHattiId = 11,
+                            Sira = 101
+                        },
+                        new
+                        {
+                            Id = 1000747,
+                            DakikaFarki = 74,
+                            MekanId = 111275,
+                            RingHattiId = 11,
+                            Sira = 102
+                        },
+                        new
+                        {
+                            Id = 1000748,
+                            DakikaFarki = 75,
+                            MekanId = 111273,
+                            RingHattiId = 11,
+                            Sira = 103
+                        },
+                        new
+                        {
+                            Id = 1000749,
+                            DakikaFarki = 75,
+                            MekanId = 111271,
+                            RingHattiId = 11,
+                            Sira = 104
+                        },
+                        new
+                        {
+                            Id = 1000750,
+                            DakikaFarki = 77,
+                            MekanId = 111172,
+                            RingHattiId = 11,
+                            Sira = 105
+                        },
+                        new
+                        {
+                            Id = 1000751,
+                            DakikaFarki = 77,
+                            MekanId = 110741,
+                            RingHattiId = 11,
+                            Sira = 106
+                        },
+                        new
+                        {
+                            Id = 1000752,
+                            DakikaFarki = 78,
+                            MekanId = 110739,
+                            RingHattiId = 11,
+                            Sira = 107
+                        },
+                        new
+                        {
+                            Id = 1000753,
+                            DakikaFarki = 82,
+                            MekanId = 111205,
+                            RingHattiId = 11,
+                            Sira = 108
+                        },
+                        new
+                        {
+                            Id = 1000754,
+                            DakikaFarki = 83,
+                            MekanId = 111207,
+                            RingHattiId = 11,
+                            Sira = 109
+                        },
+                        new
+                        {
+                            Id = 1000755,
+                            DakikaFarki = 84,
+                            MekanId = 110856,
+                            RingHattiId = 11,
+                            Sira = 110
+                        },
+                        new
+                        {
+                            Id = 1000756,
+                            DakikaFarki = 85,
+                            MekanId = 113202,
+                            RingHattiId = 11,
+                            Sira = 111
+                        },
+                        new
+                        {
+                            Id = 1000757,
+                            DakikaFarki = 86,
+                            MekanId = 112826,
+                            RingHattiId = 11,
+                            Sira = 112
+                        },
+                        new
+                        {
+                            Id = 1000758,
+                            DakikaFarki = 87,
+                            MekanId = 110860,
+                            RingHattiId = 11,
+                            Sira = 113
+                        },
+                        new
+                        {
+                            Id = 1000759,
+                            DakikaFarki = 88,
+                            MekanId = 110862,
+                            RingHattiId = 11,
+                            Sira = 114
+                        },
+                        new
+                        {
+                            Id = 1000760,
+                            DakikaFarki = 89,
+                            MekanId = 110864,
+                            RingHattiId = 11,
+                            Sira = 115
+                        },
+                        new
+                        {
+                            Id = 1000761,
+                            DakikaFarki = 89,
+                            MekanId = 110865,
+                            RingHattiId = 11,
+                            Sira = 116
+                        },
+                        new
+                        {
+                            Id = 1000762,
+                            DakikaFarki = 91,
+                            MekanId = 110930,
+                            RingHattiId = 11,
+                            Sira = 117
+                        },
+                        new
+                        {
+                            Id = 1000763,
+                            DakikaFarki = 91,
+                            MekanId = 110933,
+                            RingHattiId = 11,
+                            Sira = 118
+                        },
+                        new
+                        {
+                            Id = 1000764,
+                            DakikaFarki = 92,
+                            MekanId = 110870,
+                            RingHattiId = 11,
+                            Sira = 119
+                        },
+                        new
+                        {
+                            Id = 1000765,
+                            DakikaFarki = 93,
+                            MekanId = 110872,
+                            RingHattiId = 11,
+                            Sira = 120
+                        },
+                        new
+                        {
+                            Id = 1000766,
+                            DakikaFarki = 94,
+                            MekanId = 110873,
+                            RingHattiId = 11,
+                            Sira = 121
+                        },
+                        new
+                        {
+                            Id = 1000767,
+                            DakikaFarki = 96,
+                            MekanId = 110969,
+                            RingHattiId = 11,
+                            Sira = 122
+                        },
+                        new
+                        {
+                            Id = 1000768,
+                            DakikaFarki = 97,
+                            MekanId = 111433,
+                            RingHattiId = 11,
+                            Sira = 123
+                        },
+                        new
+                        {
+                            Id = 1000769,
+                            DakikaFarki = 99,
+                            MekanId = 111442,
+                            RingHattiId = 11,
+                            Sira = 124
+                        },
+                        new
+                        {
+                            Id = 1000770,
+                            DakikaFarki = 99,
+                            MekanId = 111462,
+                            RingHattiId = 11,
+                            Sira = 125
+                        },
+                        new
+                        {
+                            Id = 1000771,
+                            DakikaFarki = 100,
+                            MekanId = 111469,
+                            RingHattiId = 11,
+                            Sira = 126
+                        },
+                        new
+                        {
+                            Id = 1000772,
+                            DakikaFarki = 102,
+                            MekanId = 111521,
+                            RingHattiId = 11,
+                            Sira = 127
+                        },
+                        new
+                        {
+                            Id = 1000773,
+                            DakikaFarki = 103,
+                            MekanId = 111527,
+                            RingHattiId = 11,
+                            Sira = 128
+                        },
+                        new
+                        {
+                            Id = 1000774,
+                            DakikaFarki = 104,
+                            MekanId = 111558,
+                            RingHattiId = 11,
+                            Sira = 129
+                        },
+                        new
+                        {
+                            Id = 1000775,
+                            DakikaFarki = 105,
+                            MekanId = 140465,
+                            RingHattiId = 11,
+                            Sira = 130
+                        },
+                        new
+                        {
+                            Id = 1000776,
+                            DakikaFarki = 0,
+                            MekanId = 114043,
+                            RingHattiId = 12,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000777,
+                            DakikaFarki = 0,
+                            MekanId = 114687,
+                            RingHattiId = 12,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000778,
+                            DakikaFarki = 1,
+                            MekanId = 114044,
+                            RingHattiId = 12,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000779,
+                            DakikaFarki = 1,
+                            MekanId = 114194,
+                            RingHattiId = 12,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000780,
+                            DakikaFarki = 2,
+                            MekanId = 113805,
+                            RingHattiId = 12,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000781,
+                            DakikaFarki = 2,
+                            MekanId = 113806,
+                            RingHattiId = 12,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000782,
+                            DakikaFarki = 3,
+                            MekanId = 113185,
+                            RingHattiId = 12,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000783,
+                            DakikaFarki = 4,
+                            MekanId = 112579,
+                            RingHattiId = 12,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000784,
+                            DakikaFarki = 4,
+                            MekanId = 112514,
+                            RingHattiId = 12,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000785,
+                            DakikaFarki = 6,
+                            MekanId = 111323,
+                            RingHattiId = 12,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000786,
+                            DakikaFarki = 6,
+                            MekanId = 111260,
+                            RingHattiId = 12,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000787,
+                            DakikaFarki = 7,
+                            MekanId = 110079,
+                            RingHattiId = 12,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000788,
+                            DakikaFarki = 8,
+                            MekanId = 111281,
+                            RingHattiId = 12,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000789,
+                            DakikaFarki = 8,
+                            MekanId = 110062,
+                            RingHattiId = 12,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000790,
+                            DakikaFarki = 9,
+                            MekanId = 114153,
+                            RingHattiId = 12,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000791,
+                            DakikaFarki = 10,
+                            MekanId = 111273,
+                            RingHattiId = 12,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000792,
+                            DakikaFarki = 11,
+                            MekanId = 111271,
+                            RingHattiId = 12,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000793,
+                            DakikaFarki = 12,
+                            MekanId = 111172,
+                            RingHattiId = 12,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000794,
+                            DakikaFarki = 13,
+                            MekanId = 110741,
+                            RingHattiId = 12,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000795,
+                            DakikaFarki = 13,
+                            MekanId = 110739,
+                            RingHattiId = 12,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000796,
+                            DakikaFarki = 18,
+                            MekanId = 111205,
+                            RingHattiId = 12,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000797,
+                            DakikaFarki = 20,
+                            MekanId = 111207,
+                            RingHattiId = 12,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000798,
+                            DakikaFarki = 20,
+                            MekanId = 110856,
+                            RingHattiId = 12,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000799,
+                            DakikaFarki = 21,
+                            MekanId = 113202,
+                            RingHattiId = 12,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000800,
+                            DakikaFarki = 23,
+                            MekanId = 110858,
+                            RingHattiId = 12,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000801,
+                            DakikaFarki = 24,
+                            MekanId = 110860,
+                            RingHattiId = 12,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000802,
+                            DakikaFarki = 25,
+                            MekanId = 110862,
+                            RingHattiId = 12,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000803,
+                            DakikaFarki = 25,
+                            MekanId = 110864,
+                            RingHattiId = 12,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000804,
+                            DakikaFarki = 26,
+                            MekanId = 110865,
+                            RingHattiId = 12,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000805,
+                            DakikaFarki = 28,
+                            MekanId = 110930,
+                            RingHattiId = 12,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000806,
+                            DakikaFarki = 28,
+                            MekanId = 110933,
+                            RingHattiId = 12,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000807,
+                            DakikaFarki = 29,
+                            MekanId = 110870,
+                            RingHattiId = 12,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000808,
+                            DakikaFarki = 30,
+                            MekanId = 110872,
+                            RingHattiId = 12,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000809,
+                            DakikaFarki = 31,
+                            MekanId = 110873,
+                            RingHattiId = 12,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000810,
+                            DakikaFarki = 33,
+                            MekanId = 110969,
+                            RingHattiId = 12,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000811,
+                            DakikaFarki = 35,
+                            MekanId = 111433,
+                            RingHattiId = 12,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000812,
+                            DakikaFarki = 36,
+                            MekanId = 111442,
+                            RingHattiId = 12,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000813,
+                            DakikaFarki = 37,
+                            MekanId = 111462,
+                            RingHattiId = 12,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000814,
+                            DakikaFarki = 38,
+                            MekanId = 111469,
+                            RingHattiId = 12,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000815,
+                            DakikaFarki = 39,
+                            MekanId = 111521,
+                            RingHattiId = 12,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000816,
+                            DakikaFarki = 40,
+                            MekanId = 112758,
+                            RingHattiId = 12,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000817,
+                            DakikaFarki = 0,
+                            MekanId = 114043,
+                            RingHattiId = 13,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000818,
+                            DakikaFarki = 0,
+                            MekanId = 114687,
+                            RingHattiId = 13,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000819,
+                            DakikaFarki = 1,
+                            MekanId = 114044,
+                            RingHattiId = 13,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000820,
+                            DakikaFarki = 1,
+                            MekanId = 114194,
+                            RingHattiId = 13,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000821,
+                            DakikaFarki = 2,
+                            MekanId = 113805,
+                            RingHattiId = 13,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000822,
+                            DakikaFarki = 2,
+                            MekanId = 113806,
+                            RingHattiId = 13,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000823,
+                            DakikaFarki = 4,
+                            MekanId = 111329,
+                            RingHattiId = 13,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000824,
+                            DakikaFarki = 4,
+                            MekanId = 111288,
+                            RingHattiId = 13,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000825,
+                            DakikaFarki = 5,
+                            MekanId = 112720,
+                            RingHattiId = 13,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000826,
+                            DakikaFarki = 6,
+                            MekanId = 112580,
+                            RingHattiId = 13,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000827,
+                            DakikaFarki = 7,
+                            MekanId = 113185,
+                            RingHattiId = 13,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000828,
+                            DakikaFarki = 7,
+                            MekanId = 112579,
+                            RingHattiId = 13,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000829,
+                            DakikaFarki = 8,
+                            MekanId = 112514,
+                            RingHattiId = 13,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000830,
+                            DakikaFarki = 10,
+                            MekanId = 111323,
+                            RingHattiId = 13,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000831,
+                            DakikaFarki = 10,
+                            MekanId = 111260,
+                            RingHattiId = 13,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000832,
+                            DakikaFarki = 11,
+                            MekanId = 110079,
+                            RingHattiId = 13,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000833,
+                            DakikaFarki = 12,
+                            MekanId = 111281,
+                            RingHattiId = 13,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000834,
+                            DakikaFarki = 12,
+                            MekanId = 110062,
+                            RingHattiId = 13,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000835,
+                            DakikaFarki = 13,
+                            MekanId = 114153,
+                            RingHattiId = 13,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000836,
+                            DakikaFarki = 14,
+                            MekanId = 111273,
+                            RingHattiId = 13,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000837,
+                            DakikaFarki = 15,
+                            MekanId = 111271,
+                            RingHattiId = 13,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000838,
+                            DakikaFarki = 16,
+                            MekanId = 111172,
+                            RingHattiId = 13,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000839,
+                            DakikaFarki = 17,
+                            MekanId = 110741,
+                            RingHattiId = 13,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000840,
+                            DakikaFarki = 18,
+                            MekanId = 110739,
+                            RingHattiId = 13,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000841,
+                            DakikaFarki = 22,
+                            MekanId = 111205,
+                            RingHattiId = 13,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000842,
+                            DakikaFarki = 24,
+                            MekanId = 111207,
+                            RingHattiId = 13,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000843,
+                            DakikaFarki = 25,
+                            MekanId = 110856,
+                            RingHattiId = 13,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000844,
+                            DakikaFarki = 26,
+                            MekanId = 113202,
+                            RingHattiId = 13,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000845,
+                            DakikaFarki = 27,
+                            MekanId = 110858,
+                            RingHattiId = 13,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000846,
+                            DakikaFarki = 28,
+                            MekanId = 110860,
+                            RingHattiId = 13,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000847,
+                            DakikaFarki = 29,
+                            MekanId = 110862,
+                            RingHattiId = 13,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000848,
+                            DakikaFarki = 30,
+                            MekanId = 110864,
+                            RingHattiId = 13,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000849,
+                            DakikaFarki = 30,
+                            MekanId = 110865,
+                            RingHattiId = 13,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000850,
+                            DakikaFarki = 32,
+                            MekanId = 110930,
+                            RingHattiId = 13,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000851,
+                            DakikaFarki = 33,
+                            MekanId = 110933,
+                            RingHattiId = 13,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000852,
+                            DakikaFarki = 34,
+                            MekanId = 110870,
+                            RingHattiId = 13,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000853,
+                            DakikaFarki = 35,
+                            MekanId = 110872,
+                            RingHattiId = 13,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000854,
+                            DakikaFarki = 36,
+                            MekanId = 110873,
+                            RingHattiId = 13,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000855,
+                            DakikaFarki = 38,
+                            MekanId = 110969,
+                            RingHattiId = 13,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000856,
+                            DakikaFarki = 39,
+                            MekanId = 111433,
+                            RingHattiId = 13,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000857,
+                            DakikaFarki = 41,
+                            MekanId = 111442,
+                            RingHattiId = 13,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000858,
+                            DakikaFarki = 42,
+                            MekanId = 111462,
+                            RingHattiId = 13,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000859,
+                            DakikaFarki = 43,
+                            MekanId = 111469,
+                            RingHattiId = 13,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000860,
+                            DakikaFarki = 44,
+                            MekanId = 111521,
+                            RingHattiId = 13,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000861,
+                            DakikaFarki = 45,
+                            MekanId = 112758,
+                            RingHattiId = 13,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000862,
+                            DakikaFarki = 0,
+                            MekanId = 112758,
+                            RingHattiId = 14,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000863,
+                            DakikaFarki = 2,
+                            MekanId = 111467,
+                            RingHattiId = 14,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000864,
+                            DakikaFarki = 3,
+                            MekanId = 111474,
+                            RingHattiId = 14,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000865,
+                            DakikaFarki = 4,
+                            MekanId = 111440,
+                            RingHattiId = 14,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000866,
+                            DakikaFarki = 5,
+                            MekanId = 111431,
+                            RingHattiId = 14,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000867,
+                            DakikaFarki = 7,
+                            MekanId = 110967,
+                            RingHattiId = 14,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000868,
+                            DakikaFarki = 7,
+                            MekanId = 110968,
+                            RingHattiId = 14,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000869,
+                            DakikaFarki = 9,
+                            MekanId = 110871,
+                            RingHattiId = 14,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000870,
+                            DakikaFarki = 10,
+                            MekanId = 110869,
+                            RingHattiId = 14,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000871,
+                            DakikaFarki = 11,
+                            MekanId = 110926,
+                            RingHattiId = 14,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000872,
+                            DakikaFarki = 12,
+                            MekanId = 110931,
+                            RingHattiId = 14,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000873,
+                            DakikaFarki = 13,
+                            MekanId = 110928,
+                            RingHattiId = 14,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000874,
+                            DakikaFarki = 15,
+                            MekanId = 110863,
+                            RingHattiId = 14,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000875,
+                            DakikaFarki = 15,
+                            MekanId = 110861,
+                            RingHattiId = 14,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000876,
+                            DakikaFarki = 16,
+                            MekanId = 110859,
+                            RingHattiId = 14,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000877,
+                            DakikaFarki = 17,
+                            MekanId = 110857,
+                            RingHattiId = 14,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000878,
+                            DakikaFarki = 18,
+                            MekanId = 110855,
+                            RingHattiId = 14,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000879,
+                            DakikaFarki = 19,
+                            MekanId = 110854,
+                            RingHattiId = 14,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000880,
+                            DakikaFarki = 22,
+                            MekanId = 111206,
+                            RingHattiId = 14,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000881,
+                            DakikaFarki = 23,
+                            MekanId = 111204,
+                            RingHattiId = 14,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000882,
+                            DakikaFarki = 29,
+                            MekanId = 110740,
+                            RingHattiId = 14,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000883,
+                            DakikaFarki = 31,
+                            MekanId = 111270,
+                            RingHattiId = 14,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000884,
+                            DakikaFarki = 32,
+                            MekanId = 111272,
+                            RingHattiId = 14,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000885,
+                            DakikaFarki = 32,
+                            MekanId = 113856,
+                            RingHattiId = 14,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000886,
+                            DakikaFarki = 33,
+                            MekanId = 113224,
+                            RingHattiId = 14,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000887,
+                            DakikaFarki = 34,
+                            MekanId = 113225,
+                            RingHattiId = 14,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000888,
+                            DakikaFarki = 35,
+                            MekanId = 111261,
+                            RingHattiId = 14,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000889,
+                            DakikaFarki = 35,
+                            MekanId = 111314,
+                            RingHattiId = 14,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000890,
+                            DakikaFarki = 37,
+                            MekanId = 112517,
+                            RingHattiId = 14,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000891,
+                            DakikaFarki = 37,
+                            MekanId = 112573,
+                            RingHattiId = 14,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000892,
+                            DakikaFarki = 38,
+                            MekanId = 112746,
+                            RingHattiId = 14,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000893,
+                            DakikaFarki = 39,
+                            MekanId = 113184,
+                            RingHattiId = 14,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000894,
+                            DakikaFarki = 40,
+                            MekanId = 113183,
+                            RingHattiId = 14,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000895,
+                            DakikaFarki = 40,
+                            MekanId = 113182,
+                            RingHattiId = 14,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000896,
+                            DakikaFarki = 41,
+                            MekanId = 113181,
+                            RingHattiId = 14,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000897,
+                            DakikaFarki = 43,
+                            MekanId = 113235,
+                            RingHattiId = 14,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000898,
+                            DakikaFarki = 43,
+                            MekanId = 113804,
+                            RingHattiId = 14,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000899,
+                            DakikaFarki = 44,
+                            MekanId = 112804,
+                            RingHattiId = 14,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000900,
+                            DakikaFarki = 44,
+                            MekanId = 114045,
+                            RingHattiId = 14,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000901,
+                            DakikaFarki = 45,
+                            MekanId = 114688,
+                            RingHattiId = 14,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000902,
+                            DakikaFarki = 45,
+                            MekanId = 112809,
+                            RingHattiId = 14,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000903,
+                            DakikaFarki = 0,
+                            MekanId = 114043,
+                            RingHattiId = 15,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000904,
+                            DakikaFarki = 0,
+                            MekanId = 114687,
+                            RingHattiId = 15,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000905,
+                            DakikaFarki = 1,
+                            MekanId = 114044,
+                            RingHattiId = 15,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000906,
+                            DakikaFarki = 2,
+                            MekanId = 114194,
+                            RingHattiId = 15,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000907,
+                            DakikaFarki = 2,
+                            MekanId = 113805,
+                            RingHattiId = 15,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000908,
+                            DakikaFarki = 3,
+                            MekanId = 113806,
+                            RingHattiId = 15,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000909,
+                            DakikaFarki = 4,
+                            MekanId = 113185,
+                            RingHattiId = 15,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000910,
+                            DakikaFarki = 4,
+                            MekanId = 112579,
+                            RingHattiId = 15,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000911,
+                            DakikaFarki = 5,
+                            MekanId = 112514,
+                            RingHattiId = 15,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000912,
+                            DakikaFarki = 7,
+                            MekanId = 111323,
+                            RingHattiId = 15,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000913,
+                            DakikaFarki = 8,
+                            MekanId = 111260,
+                            RingHattiId = 15,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000914,
+                            DakikaFarki = 9,
+                            MekanId = 110079,
+                            RingHattiId = 15,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000915,
+                            DakikaFarki = 9,
+                            MekanId = 111281,
+                            RingHattiId = 15,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000916,
+                            DakikaFarki = 10,
+                            MekanId = 110062,
+                            RingHattiId = 15,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000917,
+                            DakikaFarki = 10,
+                            MekanId = 114153,
+                            RingHattiId = 15,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000918,
+                            DakikaFarki = 12,
+                            MekanId = 111273,
+                            RingHattiId = 15,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000919,
+                            DakikaFarki = 12,
+                            MekanId = 111271,
+                            RingHattiId = 15,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000920,
+                            DakikaFarki = 14,
+                            MekanId = 111172,
+                            RingHattiId = 15,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000921,
+                            DakikaFarki = 15,
+                            MekanId = 110741,
+                            RingHattiId = 15,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000922,
+                            DakikaFarki = 16,
+                            MekanId = 110739,
+                            RingHattiId = 15,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000923,
+                            DakikaFarki = 21,
+                            MekanId = 111205,
+                            RingHattiId = 15,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000924,
+                            DakikaFarki = 23,
+                            MekanId = 111207,
+                            RingHattiId = 15,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000925,
+                            DakikaFarki = 24,
+                            MekanId = 110856,
+                            RingHattiId = 15,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000926,
+                            DakikaFarki = 25,
+                            MekanId = 113202,
+                            RingHattiId = 15,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000927,
+                            DakikaFarki = 27,
+                            MekanId = 110858,
+                            RingHattiId = 15,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000928,
+                            DakikaFarki = 28,
+                            MekanId = 110860,
+                            RingHattiId = 15,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000929,
+                            DakikaFarki = 29,
+                            MekanId = 110862,
+                            RingHattiId = 15,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000930,
+                            DakikaFarki = 30,
+                            MekanId = 110864,
+                            RingHattiId = 15,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000931,
+                            DakikaFarki = 30,
+                            MekanId = 110865,
+                            RingHattiId = 15,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000932,
+                            DakikaFarki = 32,
+                            MekanId = 110930,
+                            RingHattiId = 15,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000933,
+                            DakikaFarki = 33,
+                            MekanId = 110933,
+                            RingHattiId = 15,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000934,
+                            DakikaFarki = 34,
+                            MekanId = 110870,
+                            RingHattiId = 15,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000935,
+                            DakikaFarki = 35,
+                            MekanId = 110872,
+                            RingHattiId = 15,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000936,
+                            DakikaFarki = 37,
+                            MekanId = 110873,
+                            RingHattiId = 15,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000937,
+                            DakikaFarki = 38,
+                            MekanId = 110973,
+                            RingHattiId = 15,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000938,
+                            DakikaFarki = 39,
+                            MekanId = 110989,
+                            RingHattiId = 15,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000939,
+                            DakikaFarki = 41,
+                            MekanId = 111093,
+                            RingHattiId = 15,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000940,
+                            DakikaFarki = 42,
+                            MekanId = 112101,
+                            RingHattiId = 15,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000941,
+                            DakikaFarki = 45,
+                            MekanId = 112747,
+                            RingHattiId = 15,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000942,
+                            DakikaFarki = 46,
+                            MekanId = 111620,
+                            RingHattiId = 15,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000943,
+                            DakikaFarki = 47,
+                            MekanId = 130004,
+                            RingHattiId = 15,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000944,
+                            DakikaFarki = 49,
+                            MekanId = 130385,
+                            RingHattiId = 15,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000945,
+                            DakikaFarki = 50,
+                            MekanId = 140452,
+                            RingHattiId = 15,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000946,
+                            DakikaFarki = 0,
+                            MekanId = 114043,
+                            RingHattiId = 16,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000947,
+                            DakikaFarki = 0,
+                            MekanId = 114687,
+                            RingHattiId = 16,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000948,
+                            DakikaFarki = 1,
+                            MekanId = 114044,
+                            RingHattiId = 16,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000949,
+                            DakikaFarki = 2,
+                            MekanId = 114194,
+                            RingHattiId = 16,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000950,
+                            DakikaFarki = 2,
+                            MekanId = 113805,
+                            RingHattiId = 16,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000951,
+                            DakikaFarki = 3,
+                            MekanId = 113806,
+                            RingHattiId = 16,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000952,
+                            DakikaFarki = 4,
+                            MekanId = 111329,
+                            RingHattiId = 16,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1000953,
+                            DakikaFarki = 5,
+                            MekanId = 111288,
+                            RingHattiId = 16,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1000954,
+                            DakikaFarki = 6,
+                            MekanId = 112720,
+                            RingHattiId = 16,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1000955,
+                            DakikaFarki = 7,
+                            MekanId = 112580,
+                            RingHattiId = 16,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1000956,
+                            DakikaFarki = 8,
+                            MekanId = 113185,
+                            RingHattiId = 16,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1000957,
+                            DakikaFarki = 8,
+                            MekanId = 112579,
+                            RingHattiId = 16,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1000958,
+                            DakikaFarki = 9,
+                            MekanId = 112514,
+                            RingHattiId = 16,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1000959,
+                            DakikaFarki = 11,
+                            MekanId = 111323,
+                            RingHattiId = 16,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1000960,
+                            DakikaFarki = 12,
+                            MekanId = 111260,
+                            RingHattiId = 16,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1000961,
+                            DakikaFarki = 13,
+                            MekanId = 110079,
+                            RingHattiId = 16,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1000962,
+                            DakikaFarki = 14,
+                            MekanId = 111281,
+                            RingHattiId = 16,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1000963,
+                            DakikaFarki = 14,
+                            MekanId = 110062,
+                            RingHattiId = 16,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1000964,
+                            DakikaFarki = 15,
+                            MekanId = 114153,
+                            RingHattiId = 16,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1000965,
+                            DakikaFarki = 16,
+                            MekanId = 111273,
+                            RingHattiId = 16,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1000966,
+                            DakikaFarki = 17,
+                            MekanId = 111271,
+                            RingHattiId = 16,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1000967,
+                            DakikaFarki = 19,
+                            MekanId = 111172,
+                            RingHattiId = 16,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1000968,
+                            DakikaFarki = 19,
+                            MekanId = 110741,
+                            RingHattiId = 16,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1000969,
+                            DakikaFarki = 20,
+                            MekanId = 110739,
+                            RingHattiId = 16,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1000970,
+                            DakikaFarki = 26,
+                            MekanId = 111205,
+                            RingHattiId = 16,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1000971,
+                            DakikaFarki = 27,
+                            MekanId = 111207,
+                            RingHattiId = 16,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1000972,
+                            DakikaFarki = 29,
+                            MekanId = 110856,
+                            RingHattiId = 16,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1000973,
+                            DakikaFarki = 29,
+                            MekanId = 113202,
+                            RingHattiId = 16,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1000974,
+                            DakikaFarki = 31,
+                            MekanId = 110858,
+                            RingHattiId = 16,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1000975,
+                            DakikaFarki = 33,
+                            MekanId = 110860,
+                            RingHattiId = 16,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1000976,
+                            DakikaFarki = 34,
+                            MekanId = 110862,
+                            RingHattiId = 16,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1000977,
+                            DakikaFarki = 34,
+                            MekanId = 110864,
+                            RingHattiId = 16,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1000978,
+                            DakikaFarki = 35,
+                            MekanId = 110865,
+                            RingHattiId = 16,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1000979,
+                            DakikaFarki = 37,
+                            MekanId = 110930,
+                            RingHattiId = 16,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1000980,
+                            DakikaFarki = 38,
+                            MekanId = 110933,
+                            RingHattiId = 16,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1000981,
+                            DakikaFarki = 39,
+                            MekanId = 110870,
+                            RingHattiId = 16,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1000982,
+                            DakikaFarki = 40,
+                            MekanId = 110872,
+                            RingHattiId = 16,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1000983,
+                            DakikaFarki = 41,
+                            MekanId = 110873,
+                            RingHattiId = 16,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1000984,
+                            DakikaFarki = 42,
+                            MekanId = 110973,
+                            RingHattiId = 16,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1000985,
+                            DakikaFarki = 44,
+                            MekanId = 110989,
+                            RingHattiId = 16,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1000986,
+                            DakikaFarki = 46,
+                            MekanId = 111093,
+                            RingHattiId = 16,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1000987,
+                            DakikaFarki = 47,
+                            MekanId = 112101,
+                            RingHattiId = 16,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1000988,
+                            DakikaFarki = 50,
+                            MekanId = 112747,
+                            RingHattiId = 16,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1000989,
+                            DakikaFarki = 51,
+                            MekanId = 111620,
+                            RingHattiId = 16,
+                            Sira = 44
+                        },
+                        new
+                        {
+                            Id = 1000990,
+                            DakikaFarki = 52,
+                            MekanId = 130004,
+                            RingHattiId = 16,
+                            Sira = 45
+                        },
+                        new
+                        {
+                            Id = 1000991,
+                            DakikaFarki = 54,
+                            MekanId = 130385,
+                            RingHattiId = 16,
+                            Sira = 46
+                        },
+                        new
+                        {
+                            Id = 1000992,
+                            DakikaFarki = 55,
+                            MekanId = 140452,
+                            RingHattiId = 16,
+                            Sira = 47
+                        },
+                        new
+                        {
+                            Id = 1000993,
+                            DakikaFarki = 0,
+                            MekanId = 140463,
+                            RingHattiId = 17,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1000994,
+                            DakikaFarki = 1,
+                            MekanId = 111648,
+                            RingHattiId = 17,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1000995,
+                            DakikaFarki = 2,
+                            MekanId = 111666,
+                            RingHattiId = 17,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1000996,
+                            DakikaFarki = 4,
+                            MekanId = 111615,
+                            RingHattiId = 17,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1000997,
+                            DakikaFarki = 5,
+                            MekanId = 112213,
+                            RingHattiId = 17,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1000998,
+                            DakikaFarki = 8,
+                            MekanId = 112102,
+                            RingHattiId = 17,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1000999,
+                            DakikaFarki = 12,
+                            MekanId = 110964,
+                            RingHattiId = 17,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1001000,
+                            DakikaFarki = 12,
+                            MekanId = 110979,
+                            RingHattiId = 17,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1001001,
+                            DakikaFarki = 13,
+                            MekanId = 110975,
+                            RingHattiId = 17,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1001002,
+                            DakikaFarki = 15,
+                            MekanId = 110871,
+                            RingHattiId = 17,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1001003,
+                            DakikaFarki = 16,
+                            MekanId = 110869,
+                            RingHattiId = 17,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1001004,
+                            DakikaFarki = 17,
+                            MekanId = 110926,
+                            RingHattiId = 17,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1001005,
+                            DakikaFarki = 18,
+                            MekanId = 110931,
+                            RingHattiId = 17,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1001006,
+                            DakikaFarki = 19,
+                            MekanId = 110928,
+                            RingHattiId = 17,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1001007,
+                            DakikaFarki = 21,
+                            MekanId = 110863,
+                            RingHattiId = 17,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1001008,
+                            DakikaFarki = 22,
+                            MekanId = 110861,
+                            RingHattiId = 17,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1001009,
+                            DakikaFarki = 22,
+                            MekanId = 110859,
+                            RingHattiId = 17,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1001010,
+                            DakikaFarki = 24,
+                            MekanId = 110857,
+                            RingHattiId = 17,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1001011,
+                            DakikaFarki = 25,
+                            MekanId = 110855,
+                            RingHattiId = 17,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1001012,
+                            DakikaFarki = 25,
+                            MekanId = 110854,
+                            RingHattiId = 17,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1001013,
+                            DakikaFarki = 29,
+                            MekanId = 111206,
+                            RingHattiId = 17,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1001014,
+                            DakikaFarki = 30,
+                            MekanId = 111204,
+                            RingHattiId = 17,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1001015,
+                            DakikaFarki = 37,
+                            MekanId = 110740,
+                            RingHattiId = 17,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1001016,
+                            DakikaFarki = 39,
+                            MekanId = 111270,
+                            RingHattiId = 17,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1001017,
+                            DakikaFarki = 40,
+                            MekanId = 111272,
+                            RingHattiId = 17,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1001018,
+                            DakikaFarki = 41,
+                            MekanId = 113856,
+                            RingHattiId = 17,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1001019,
+                            DakikaFarki = 42,
+                            MekanId = 113224,
+                            RingHattiId = 17,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1001020,
+                            DakikaFarki = 43,
+                            MekanId = 113225,
+                            RingHattiId = 17,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1001021,
+                            DakikaFarki = 43,
+                            MekanId = 111261,
+                            RingHattiId = 17,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1001022,
+                            DakikaFarki = 44,
+                            MekanId = 111314,
+                            RingHattiId = 17,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1001023,
+                            DakikaFarki = 46,
+                            MekanId = 112517,
+                            RingHattiId = 17,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1001024,
+                            DakikaFarki = 47,
+                            MekanId = 112573,
+                            RingHattiId = 17,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1001025,
+                            DakikaFarki = 47,
+                            MekanId = 112746,
+                            RingHattiId = 17,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1001026,
+                            DakikaFarki = 48,
+                            MekanId = 113184,
+                            RingHattiId = 17,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1001027,
+                            DakikaFarki = 49,
+                            MekanId = 113183,
+                            RingHattiId = 17,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1001028,
+                            DakikaFarki = 50,
+                            MekanId = 113182,
+                            RingHattiId = 17,
+                            Sira = 36
+                        },
+                        new
+                        {
+                            Id = 1001029,
+                            DakikaFarki = 51,
+                            MekanId = 113181,
+                            RingHattiId = 17,
+                            Sira = 37
+                        },
+                        new
+                        {
+                            Id = 1001030,
+                            DakikaFarki = 52,
+                            MekanId = 113235,
+                            RingHattiId = 17,
+                            Sira = 38
+                        },
+                        new
+                        {
+                            Id = 1001031,
+                            DakikaFarki = 53,
+                            MekanId = 113804,
+                            RingHattiId = 17,
+                            Sira = 39
+                        },
+                        new
+                        {
+                            Id = 1001032,
+                            DakikaFarki = 53,
+                            MekanId = 112804,
+                            RingHattiId = 17,
+                            Sira = 40
+                        },
+                        new
+                        {
+                            Id = 1001033,
+                            DakikaFarki = 54,
+                            MekanId = 114045,
+                            RingHattiId = 17,
+                            Sira = 41
+                        },
+                        new
+                        {
+                            Id = 1001034,
+                            DakikaFarki = 55,
+                            MekanId = 114688,
+                            RingHattiId = 17,
+                            Sira = 42
+                        },
+                        new
+                        {
+                            Id = 1001035,
+                            DakikaFarki = 55,
+                            MekanId = 112809,
+                            RingHattiId = 17,
+                            Sira = 43
+                        },
+                        new
+                        {
+                            Id = 1001036,
+                            DakikaFarki = 0,
+                            MekanId = 114043,
+                            RingHattiId = 18,
+                            Sira = 1
+                        },
+                        new
+                        {
+                            Id = 1001037,
+                            DakikaFarki = 1,
+                            MekanId = 114687,
+                            RingHattiId = 18,
+                            Sira = 2
+                        },
+                        new
+                        {
+                            Id = 1001038,
+                            DakikaFarki = 2,
+                            MekanId = 114044,
+                            RingHattiId = 18,
+                            Sira = 3
+                        },
+                        new
+                        {
+                            Id = 1001039,
+                            DakikaFarki = 2,
+                            MekanId = 114194,
+                            RingHattiId = 18,
+                            Sira = 4
+                        },
+                        new
+                        {
+                            Id = 1001040,
+                            DakikaFarki = 3,
+                            MekanId = 113805,
+                            RingHattiId = 18,
+                            Sira = 5
+                        },
+                        new
+                        {
+                            Id = 1001041,
+                            DakikaFarki = 4,
+                            MekanId = 113806,
+                            RingHattiId = 18,
+                            Sira = 6
+                        },
+                        new
+                        {
+                            Id = 1001042,
+                            DakikaFarki = 5,
+                            MekanId = 113185,
+                            RingHattiId = 18,
+                            Sira = 7
+                        },
+                        new
+                        {
+                            Id = 1001043,
+                            DakikaFarki = 6,
+                            MekanId = 112579,
+                            RingHattiId = 18,
+                            Sira = 8
+                        },
+                        new
+                        {
+                            Id = 1001044,
+                            DakikaFarki = 7,
+                            MekanId = 112514,
+                            RingHattiId = 18,
+                            Sira = 9
+                        },
+                        new
+                        {
+                            Id = 1001045,
+                            DakikaFarki = 10,
+                            MekanId = 111323,
+                            RingHattiId = 18,
+                            Sira = 10
+                        },
+                        new
+                        {
+                            Id = 1001046,
+                            DakikaFarki = 11,
+                            MekanId = 111260,
+                            RingHattiId = 18,
+                            Sira = 11
+                        },
+                        new
+                        {
+                            Id = 1001047,
+                            DakikaFarki = 12,
+                            MekanId = 110079,
+                            RingHattiId = 18,
+                            Sira = 12
+                        },
+                        new
+                        {
+                            Id = 1001048,
+                            DakikaFarki = 13,
+                            MekanId = 111281,
+                            RingHattiId = 18,
+                            Sira = 13
+                        },
+                        new
+                        {
+                            Id = 1001049,
+                            DakikaFarki = 14,
+                            MekanId = 110062,
+                            RingHattiId = 18,
+                            Sira = 14
+                        },
+                        new
+                        {
+                            Id = 1001050,
+                            DakikaFarki = 14,
+                            MekanId = 114153,
+                            RingHattiId = 18,
+                            Sira = 15
+                        },
+                        new
+                        {
+                            Id = 1001051,
+                            DakikaFarki = 16,
+                            MekanId = 111273,
+                            RingHattiId = 18,
+                            Sira = 16
+                        },
+                        new
+                        {
+                            Id = 1001052,
+                            DakikaFarki = 17,
+                            MekanId = 111271,
+                            RingHattiId = 18,
+                            Sira = 17
+                        },
+                        new
+                        {
+                            Id = 1001053,
+                            DakikaFarki = 20,
+                            MekanId = 111172,
+                            RingHattiId = 18,
+                            Sira = 18
+                        },
+                        new
+                        {
+                            Id = 1001054,
+                            DakikaFarki = 21,
+                            MekanId = 110741,
+                            RingHattiId = 18,
+                            Sira = 19
+                        },
+                        new
+                        {
+                            Id = 1001055,
+                            DakikaFarki = 22,
+                            MekanId = 110739,
+                            RingHattiId = 18,
+                            Sira = 20
+                        },
+                        new
+                        {
+                            Id = 1001056,
+                            DakikaFarki = 30,
+                            MekanId = 111205,
+                            RingHattiId = 18,
+                            Sira = 21
+                        },
+                        new
+                        {
+                            Id = 1001057,
+                            DakikaFarki = 32,
+                            MekanId = 111207,
+                            RingHattiId = 18,
+                            Sira = 22
+                        },
+                        new
+                        {
+                            Id = 1001058,
+                            DakikaFarki = 34,
+                            MekanId = 110856,
+                            RingHattiId = 18,
+                            Sira = 23
+                        },
+                        new
+                        {
+                            Id = 1001059,
+                            DakikaFarki = 35,
+                            MekanId = 113202,
+                            RingHattiId = 18,
+                            Sira = 24
+                        },
+                        new
+                        {
+                            Id = 1001060,
+                            DakikaFarki = 38,
+                            MekanId = 110858,
+                            RingHattiId = 18,
+                            Sira = 25
+                        },
+                        new
+                        {
+                            Id = 1001061,
+                            DakikaFarki = 39,
+                            MekanId = 110860,
+                            RingHattiId = 18,
+                            Sira = 26
+                        },
+                        new
+                        {
+                            Id = 1001062,
+                            DakikaFarki = 41,
+                            MekanId = 110862,
+                            RingHattiId = 18,
+                            Sira = 27
+                        },
+                        new
+                        {
+                            Id = 1001063,
+                            DakikaFarki = 41,
+                            MekanId = 110864,
+                            RingHattiId = 18,
+                            Sira = 28
+                        },
+                        new
+                        {
+                            Id = 1001064,
+                            DakikaFarki = 42,
+                            MekanId = 110865,
+                            RingHattiId = 18,
+                            Sira = 29
+                        },
+                        new
+                        {
+                            Id = 1001065,
+                            DakikaFarki = 45,
+                            MekanId = 110930,
+                            RingHattiId = 18,
+                            Sira = 30
+                        },
+                        new
+                        {
+                            Id = 1001066,
+                            DakikaFarki = 47,
+                            MekanId = 110933,
+                            RingHattiId = 18,
+                            Sira = 31
+                        },
+                        new
+                        {
+                            Id = 1001067,
+                            DakikaFarki = 48,
+                            MekanId = 110870,
+                            RingHattiId = 18,
+                            Sira = 32
+                        },
+                        new
+                        {
+                            Id = 1001068,
+                            DakikaFarki = 50,
+                            MekanId = 110872,
+                            RingHattiId = 18,
+                            Sira = 33
+                        },
+                        new
+                        {
+                            Id = 1001069,
+                            DakikaFarki = 51,
+                            MekanId = 110873,
+                            RingHattiId = 18,
+                            Sira = 34
+                        },
+                        new
+                        {
+                            Id = 1001070,
+                            DakikaFarki = 53,
+                            MekanId = 110973,
+                            RingHattiId = 18,
+                            Sira = 35
+                        },
+                        new
+                        {
+                            Id = 1001071,
+                            DakikaFarki = 55,
+                            MekanId = 110989,
+                            RingHattiId = 18,
+                            Sira = 36
                         });
                 });
 
@@ -2513,549 +13423,5351 @@ namespace KampusPortali.Migrations
                     b.HasData(
                         new
                         {
-                            Id = 1,
+                            Id = 2000001,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(7, 30, 0),
+                            KalkisSaati = new TimeOnly(8, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 2,
+                            Id = 2000002,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(7, 50, 0),
+                            KalkisSaati = new TimeOnly(9, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 3,
+                            Id = 2000003,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(8, 10, 0),
+                            KalkisSaati = new TimeOnly(10, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 4,
+                            Id = 2000004,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(8, 30, 0),
+                            KalkisSaati = new TimeOnly(11, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 5,
+                            Id = 2000005,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(8, 50, 0),
+                            KalkisSaati = new TimeOnly(12, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 6,
+                            Id = 2000006,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(9, 10, 0),
+                            KalkisSaati = new TimeOnly(13, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 7,
+                            Id = 2000007,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(9, 30, 0),
+                            KalkisSaati = new TimeOnly(14, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 8,
+                            Id = 2000008,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(9, 50, 0),
+                            KalkisSaati = new TimeOnly(15, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 9,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(10, 10, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 10,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(10, 30, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 11,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(10, 50, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 12,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(11, 10, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 13,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(11, 30, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 14,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(11, 50, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 15,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(12, 10, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 16,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(12, 30, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 17,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(12, 50, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 18,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(13, 10, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 19,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(13, 30, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 20,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(13, 50, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 21,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(14, 10, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 22,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(14, 30, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 23,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(14, 50, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 24,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(15, 10, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 25,
+                            Id = 2000009,
                             GunTuru = "HaftaIci",
                             KalkisSaati = new TimeOnly(15, 30, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 26,
+                            Id = 2000010,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(15, 50, 0),
+                            KalkisSaati = new TimeOnly(16, 55, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 27,
+                            Id = 2000011,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(16, 10, 0),
+                            KalkisSaati = new TimeOnly(18, 15, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 28,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(16, 30, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 29,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(16, 50, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 30,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(17, 10, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 31,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(17, 30, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 32,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(17, 50, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 33,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(18, 10, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 34,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(18, 30, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 35,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(18, 50, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 36,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(19, 10, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 37,
+                            Id = 2000012,
                             GunTuru = "HaftaIci",
                             KalkisSaati = new TimeOnly(19, 30, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 38,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(19, 50, 0),
+                            Id = 2000013,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 39,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(20, 10, 0),
+                            Id = 2000014,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 40,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(20, 30, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 41,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(20, 50, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 42,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(21, 10, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 43,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(21, 30, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 44,
-                            GunTuru = "HaftaSonu",
+                            Id = 2000015,
+                            GunTuru = "Cumartesi",
                             KalkisSaati = new TimeOnly(9, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 45,
-                            GunTuru = "HaftaSonu",
-                            KalkisSaati = new TimeOnly(10, 0, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 46,
-                            GunTuru = "HaftaSonu",
+                            Id = 2000016,
+                            GunTuru = "Cumartesi",
                             KalkisSaati = new TimeOnly(11, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 47,
-                            GunTuru = "HaftaSonu",
-                            KalkisSaati = new TimeOnly(12, 0, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 48,
-                            GunTuru = "HaftaSonu",
+                            Id = 2000017,
+                            GunTuru = "Cumartesi",
                             KalkisSaati = new TimeOnly(13, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 49,
-                            GunTuru = "HaftaSonu",
-                            KalkisSaati = new TimeOnly(14, 0, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 50,
-                            GunTuru = "HaftaSonu",
+                            Id = 2000018,
+                            GunTuru = "Cumartesi",
                             KalkisSaati = new TimeOnly(15, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 51,
-                            GunTuru = "HaftaSonu",
-                            KalkisSaati = new TimeOnly(16, 0, 0),
-                            RingHattiId = 1
-                        },
-                        new
-                        {
-                            Id = 52,
-                            GunTuru = "HaftaSonu",
+                            Id = 2000019,
+                            GunTuru = "Cumartesi",
                             KalkisSaati = new TimeOnly(17, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 53,
-                            GunTuru = "HaftaSonu",
+                            Id = 2000020,
+                            GunTuru = "Cumartesi",
                             KalkisSaati = new TimeOnly(18, 0, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 54,
-                            GunTuru = "HaftaSonu",
-                            KalkisSaati = new TimeOnly(19, 0, 0),
+                            Id = 2000021,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 30, 0),
                             RingHattiId = 1
                         },
                         new
                         {
-                            Id = 55,
+                            Id = 2000022,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(7, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 2000023,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(10, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 2000024,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 2000025,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 2000026,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 2000027,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 2000028,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 0, 0),
+                            RingHattiId = 1
+                        },
+                        new
+                        {
+                            Id = 2000029,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(7, 45, 0),
+                            KalkisSaati = new TimeOnly(6, 40, 0),
                             RingHattiId = 2
                         },
                         new
                         {
-                            Id = 56,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(8, 15, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 57,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(8, 45, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 58,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(9, 15, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 59,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(9, 45, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 60,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(10, 15, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 61,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(10, 45, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 62,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(11, 15, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 63,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(11, 45, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 64,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(12, 15, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 65,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(12, 45, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 66,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(13, 15, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 67,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(13, 45, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 68,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(14, 15, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 69,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(14, 45, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 70,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(15, 15, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 71,
-                            GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(15, 45, 0),
-                            RingHattiId = 2
-                        },
-                        new
-                        {
-                            Id = 72,
+                            Id = 2000030,
                             GunTuru = "HaftaIci",
                             KalkisSaati = new TimeOnly(16, 15, 0),
                             RingHattiId = 2
                         },
                         new
                         {
-                            Id = 73,
+                            Id = 2000031,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(16, 45, 0),
-                            RingHattiId = 2
+                            KalkisSaati = new TimeOnly(6, 14, 0),
+                            RingHattiId = 3
                         },
                         new
                         {
-                            Id = 74,
+                            Id = 2000032,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(17, 15, 0),
-                            RingHattiId = 2
+                            KalkisSaati = new TimeOnly(6, 25, 0),
+                            RingHattiId = 3
                         },
                         new
                         {
-                            Id = 75,
+                            Id = 2000033,
                             GunTuru = "HaftaIci",
-                            KalkisSaati = new TimeOnly(17, 45, 0),
-                            RingHattiId = 2
+                            KalkisSaati = new TimeOnly(6, 35, 0),
+                            RingHattiId = 3
                         },
                         new
                         {
-                            Id = 76,
+                            Id = 2000034,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 40, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000035,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 50, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000036,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 0, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000037,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 5, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000038,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 15, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000039,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 26, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000040,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 38, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000041,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 50, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000042,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 12, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000043,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 36, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000044,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 48, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000045,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 15, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000046,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 45, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000047,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 15, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000048,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 45, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000049,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 15, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000050,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 45, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000051,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 15, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000052,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 45, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000053,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 15, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000054,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 45, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000055,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 15, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000056,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 45, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000057,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 12, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000058,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 36, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000059,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 0, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000060,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 24, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000061,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 48, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000062,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 12, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000063,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 48, 0),
+                            RingHattiId = 3
+                        },
+                        new
+                        {
+                            Id = 2000064,
                             GunTuru = "HaftaIci",
                             KalkisSaati = new TimeOnly(18, 15, 0),
-                            RingHattiId = 2
+                            RingHattiId = 3
                         },
                         new
                         {
-                            Id = 77,
+                            Id = 2000065,
                             GunTuru = "HaftaIci",
                             KalkisSaati = new TimeOnly(18, 45, 0),
-                            RingHattiId = 2
+                            RingHattiId = 3
                         },
                         new
                         {
-                            Id = 78,
+                            Id = 2000066,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000067,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000068,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000069,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000070,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000071,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000072,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 31, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000073,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 10, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000074,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000075,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 5, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000076,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 25, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000077,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000078,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 5, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000079,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 25, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000080,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000081,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 5, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000082,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 25, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000083,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000084,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000085,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 15, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000086,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000087,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000088,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000089,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 12, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000090,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 24, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000091,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 36, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000092,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 48, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000093,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000094,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 12, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000095,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 24, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000096,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 36, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000097,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 48, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000098,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000099,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 24, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000100,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 36, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000101,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000102,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000103,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000104,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000105,
                             GunTuru = "HaftaIci",
                             KalkisSaati = new TimeOnly(19, 15, 0),
-                            RingHattiId = 2
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000106,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000107,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000108,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000109,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000110,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000111,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000112,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000113,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(9, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000114,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(9, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000115,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(10, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000116,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(10, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000117,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(11, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000118,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(11, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000119,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000120,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 15, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000121,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000122,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000123,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000124,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 15, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000125,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000126,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000127,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000128,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 15, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000129,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000130,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000131,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000132,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 15, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000133,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000134,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000135,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000136,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 15, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000137,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000138,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000139,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000140,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 20, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000141,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 40, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000142,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000143,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 20, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000144,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 40, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000145,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000146,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 20, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000147,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 40, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000148,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(20, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000149,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(7, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000150,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(7, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000151,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(8, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000152,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(8, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000153,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(9, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000154,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(9, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000155,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(10, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000156,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(10, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000157,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(11, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000158,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(11, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000159,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000160,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 15, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000161,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000162,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000163,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000164,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 15, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000165,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000166,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000167,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000168,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 15, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000169,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000170,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000171,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000172,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 15, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000173,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000174,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000175,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000176,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 15, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000177,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000178,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 45, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000179,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000180,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 20, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000181,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 40, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000182,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000183,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 20, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000184,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 40, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000185,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(19, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000186,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(19, 30, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000187,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(20, 0, 0),
+                            RingHattiId = 4
+                        },
+                        new
+                        {
+                            Id = 2000188,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 8, 0),
+                            RingHattiId = 5
+                        },
+                        new
+                        {
+                            Id = 2000189,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 45, 0),
+                            RingHattiId = 5
+                        },
+                        new
+                        {
+                            Id = 2000190,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 32, 0),
+                            RingHattiId = 5
+                        },
+                        new
+                        {
+                            Id = 2000191,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 0, 0),
+                            RingHattiId = 5
+                        },
+                        new
+                        {
+                            Id = 2000192,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 30, 0),
+                            RingHattiId = 5
+                        },
+                        new
+                        {
+                            Id = 2000193,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 0, 0),
+                            RingHattiId = 5
+                        },
+                        new
+                        {
+                            Id = 2000194,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 30, 0),
+                            RingHattiId = 5
+                        },
+                        new
+                        {
+                            Id = 2000195,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 0, 0),
+                            RingHattiId = 5
+                        },
+                        new
+                        {
+                            Id = 2000196,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 24, 0),
+                            RingHattiId = 5
+                        },
+                        new
+                        {
+                            Id = 2000197,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 0, 0),
+                            RingHattiId = 5
+                        },
+                        new
+                        {
+                            Id = 2000198,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 30, 0),
+                            RingHattiId = 5
+                        },
+                        new
+                        {
+                            Id = 2000199,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 15, 0),
+                            RingHattiId = 5
+                        },
+                        new
+                        {
+                            Id = 2000200,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 30, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000201,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 55, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000202,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 40, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000203,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 30, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000204,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 0, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000205,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 30, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000206,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 20, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000207,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 20, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000208,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 0, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000209,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 40, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000210,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 20, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000211,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 0, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000212,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 30, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000213,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 0, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000214,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 30, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000215,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 0, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000216,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 30, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000217,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 0, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000218,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 30, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000219,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 0, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000220,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 30, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000221,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 0, 0),
+                            RingHattiId = 6
+                        },
+                        new
+                        {
+                            Id = 2000222,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 20, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000223,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 30, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000224,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 55, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000225,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 10, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000226,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 20, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000227,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 44, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000228,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 24, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000229,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 0, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000230,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 0, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000231,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 30, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000232,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 30, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000233,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 0, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000234,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 0, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000235,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 30, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000236,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 30, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000237,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 0, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000238,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 48, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000239,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 12, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000240,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 36, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000241,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 24, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000242,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 36, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000243,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 0, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000244,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 0, 0),
+                            RingHattiId = 7
+                        },
+                        new
+                        {
+                            Id = 2000245,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000246,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 24, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000247,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000248,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 30, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000249,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000250,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 30, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000251,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000252,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 15, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000253,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 30, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000254,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 45, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000255,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000256,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 15, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000257,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 30, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000258,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 45, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000259,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000260,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 15, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000261,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 30, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000262,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 45, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000263,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000264,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 15, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000265,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 30, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000266,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 45, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000267,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000268,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 15, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000269,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 30, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000270,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 45, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000271,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000272,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 15, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000273,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 30, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000274,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 45, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000275,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000276,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 15, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000277,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 30, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000278,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 45, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000279,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000280,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 30, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000281,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000282,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 15, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000283,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 45, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000284,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000285,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 20, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000286,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 40, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000287,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 0, 0),
+                            RingHattiId = 8
+                        },
+                        new
+                        {
+                            Id = 2000288,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(5, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000289,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000290,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000291,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(19, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000292,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000293,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000294,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000295,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(21, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000296,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(21, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000297,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(21, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000298,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(22, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000299,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(22, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000300,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(5, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000301,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(6, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000302,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(6, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000303,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(6, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000304,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(6, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000305,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(6, 50, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000306,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000307,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 10, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000308,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000309,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000310,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000311,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 50, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000312,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000313,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000314,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000315,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000316,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(9, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000317,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(9, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000318,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(9, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000319,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(10, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000320,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(10, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000321,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(10, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000322,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(11, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000323,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(11, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000324,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(11, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000325,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000326,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000327,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000328,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000329,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000330,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000331,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000332,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000333,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000334,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000335,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000336,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000337,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000338,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000339,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000340,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000341,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000342,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000343,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000344,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000345,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000346,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000347,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000348,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000349,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000350,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000351,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000352,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000353,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(20, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000354,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(20, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000355,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(20, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000356,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(21, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000357,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(21, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000358,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(21, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000359,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(22, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000360,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(22, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000361,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(5, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000362,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(6, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000363,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(6, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000364,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(6, 35, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000365,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(6, 55, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000366,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(7, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000367,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(7, 35, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000368,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(7, 55, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000369,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(8, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000370,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(8, 35, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000371,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(8, 55, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000372,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(9, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000373,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(9, 35, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000374,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(9, 55, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000375,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(10, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000376,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(10, 35, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000377,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(10, 55, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000378,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(11, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000379,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(11, 35, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000380,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(11, 55, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000381,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000382,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 35, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000383,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 55, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000384,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000385,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 35, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000386,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 55, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000387,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000388,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 35, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000389,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 55, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000390,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000391,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000392,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000393,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000394,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000395,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000396,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000397,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000398,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000399,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000400,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000401,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 15, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000402,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000403,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 45, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000404,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(19, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000405,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(19, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000406,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(19, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000407,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(20, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000408,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(20, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000409,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(20, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000410,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(21, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000411,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(21, 20, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000412,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(21, 40, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000413,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(22, 0, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000414,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(22, 30, 0),
+                            RingHattiId = 9
+                        },
+                        new
+                        {
+                            Id = 2000415,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000416,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000417,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000418,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000419,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(20, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000420,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(21, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000421,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(21, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000422,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(21, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000423,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(21, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000424,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(21, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000425,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(21, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000426,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(22, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000427,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(22, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000428,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(22, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000429,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(22, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000430,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(22, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000431,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(22, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000432,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(23, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000433,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(23, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000434,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(23, 22, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000435,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(23, 34, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000436,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(6, 35, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000437,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(6, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000438,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 5, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000439,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000440,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 35, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000441,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000442,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 5, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000443,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000444,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 35, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000445,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000446,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(9, 5, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000447,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(9, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000448,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(9, 35, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000449,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(9, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000450,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(10, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000451,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(10, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000452,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(10, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000453,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(11, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000454,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(11, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000455,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(11, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000456,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000457,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000458,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000459,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000460,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000461,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000462,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000463,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000464,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000465,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000466,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000467,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000468,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 5, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000469,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000470,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 35, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000471,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000472,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 5, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000473,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000474,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 35, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000475,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000476,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 5, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000477,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000478,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 35, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000479,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000480,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 5, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000481,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000482,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 34, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000483,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 46, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000484,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 58, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000485,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(20, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000486,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(20, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000487,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(20, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000488,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(20, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000489,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(20, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000490,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(21, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000491,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(21, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000492,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(21, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000493,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(21, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000494,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(21, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000495,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(21, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000496,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(22, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000497,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(22, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000498,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(22, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000499,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(22, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000500,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(22, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000501,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(22, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000502,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(23, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000503,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(23, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000504,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(23, 22, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000505,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(23, 34, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000506,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(6, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000507,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(7, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000508,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(7, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000509,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(7, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000510,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(8, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000511,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(8, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000512,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(8, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000513,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(9, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000514,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(9, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000515,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(9, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000516,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(10, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000517,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(10, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000518,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(10, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000519,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(11, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000520,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(11, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000521,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(11, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000522,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000523,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000524,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000525,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000526,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000527,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000528,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000529,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000530,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000531,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000532,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000533,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 35, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000534,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000535,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 5, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000536,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000537,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 35, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000538,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000539,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 5, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000540,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000541,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 35, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000542,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000543,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 5, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000544,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000545,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 35, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000546,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000547,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(19, 5, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000548,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(19, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000549,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(19, 34, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000550,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(19, 46, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000551,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(19, 58, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000552,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(20, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000553,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(20, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000554,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(20, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000555,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(20, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000556,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(20, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000557,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(21, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000558,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(21, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000559,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(21, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000560,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(21, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000561,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(21, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000562,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(21, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000563,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(22, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000564,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(22, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000565,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(22, 20, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000566,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(22, 30, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000567,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(22, 40, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000568,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(22, 50, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000569,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(23, 0, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000570,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(23, 10, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000571,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(23, 22, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000572,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(23, 34, 0),
+                            RingHattiId = 10
+                        },
+                        new
+                        {
+                            Id = 2000573,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(0, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000574,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(0, 30, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000575,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(1, 30, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000576,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(2, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000577,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(3, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000578,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(3, 30, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000579,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(4, 30, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000580,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(5, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000581,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(23, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000582,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(0, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000583,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(0, 30, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000584,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(1, 30, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000585,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(2, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000586,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(3, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000587,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(3, 30, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000588,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(4, 30, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000589,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(5, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000590,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(23, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000591,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(0, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000592,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(0, 30, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000593,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(1, 30, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000594,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(2, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000595,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(3, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000596,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(3, 30, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000597,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(4, 30, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000598,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(5, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000599,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(23, 0, 0),
+                            RingHattiId = 11
+                        },
+                        new
+                        {
+                            Id = 2000600,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 20, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000601,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000602,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 0, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000603,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 20, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000604,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000605,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 0, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000606,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 24, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000607,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 36, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000608,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 0, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000609,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 30, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000610,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(6, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000611,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000612,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(7, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000613,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000614,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(8, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000615,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(9, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000616,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(9, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000617,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(10, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000618,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(10, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000619,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(10, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000620,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(11, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000621,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(11, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000622,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(11, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000623,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(11, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000624,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000625,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000626,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000627,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(12, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000628,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000629,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000630,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000631,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(13, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000632,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000633,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000634,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000635,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(14, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000636,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000637,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000638,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000639,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(15, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000640,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000641,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000642,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000643,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(16, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000644,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000645,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000646,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000647,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(17, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000648,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000649,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000650,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(18, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000651,
+                            GunTuru = "Cumartesi",
+                            KalkisSaati = new TimeOnly(19, 0, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000652,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(6, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000653,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(7, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000654,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(7, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000655,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(8, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000656,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(8, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000657,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(9, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000658,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(9, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000659,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(10, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000660,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(10, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000661,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(10, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000662,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(11, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000663,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(11, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000664,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(11, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000665,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(11, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000666,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000667,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000668,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000669,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(12, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000670,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000671,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000672,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000673,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(13, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000674,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000675,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000676,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000677,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(14, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000678,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000679,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000680,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000681,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(15, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000682,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000683,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000684,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000685,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(16, 55, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000686,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 10, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000687,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 20, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000688,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 25, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000689,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(17, 40, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000690,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 0, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000691,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(18, 30, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000692,
+                            GunTuru = "Pazar",
+                            KalkisSaati = new TimeOnly(19, 0, 0),
+                            RingHattiId = 12
+                        },
+                        new
+                        {
+                            Id = 2000693,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 0, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000694,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 30, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000695,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 0, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000696,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(11, 30, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000697,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 0, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000698,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 30, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000699,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 0, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000700,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 10, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000701,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 28, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000702,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 52, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000703,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 8, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000704,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 32, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000705,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 48, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000706,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 56, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000707,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 12, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000708,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 36, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000709,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 52, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000710,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 8, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000711,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 24, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000712,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 32, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000713,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 48, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000714,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 4, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000715,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 28, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000716,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 44, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000717,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 52, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000718,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 10, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000719,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 30, 0),
+                            RingHattiId = 13
+                        },
+                        new
+                        {
+                            Id = 2000720,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 10, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000721,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 20, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000722,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 38, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000723,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 46, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000724,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 54, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000725,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 5, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000726,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 10, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000727,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 15, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000728,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 20, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000729,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 25, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000730,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 35, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000731,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 40, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000732,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 45, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000733,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 50, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000734,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 55, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000735,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 6, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000736,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 12, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000737,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 18, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000738,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 24, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000739,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 40, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000740,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 50, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000741,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 0, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000742,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 25, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000743,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 12, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000744,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 48, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000745,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(18, 15, 0),
+                            RingHattiId = 14
+                        },
+                        new
+                        {
+                            Id = 2000746,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 30, 0),
+                            RingHattiId = 15
+                        },
+                        new
+                        {
+                            Id = 2000747,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 30, 0),
+                            RingHattiId = 15
+                        },
+                        new
+                        {
+                            Id = 2000748,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 15, 0),
+                            RingHattiId = 16
+                        },
+                        new
+                        {
+                            Id = 2000749,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(12, 15, 0),
+                            RingHattiId = 16
+                        },
+                        new
+                        {
+                            Id = 2000750,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(13, 36, 0),
+                            RingHattiId = 16
+                        },
+                        new
+                        {
+                            Id = 2000751,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(14, 0, 0),
+                            RingHattiId = 16
+                        },
+                        new
+                        {
+                            Id = 2000752,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(15, 20, 0),
+                            RingHattiId = 16
+                        },
+                        new
+                        {
+                            Id = 2000753,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(16, 16, 0),
+                            RingHattiId = 16
+                        },
+                        new
+                        {
+                            Id = 2000754,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(17, 36, 0),
+                            RingHattiId = 16
+                        },
+                        new
+                        {
+                            Id = 2000755,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 42, 0),
+                            RingHattiId = 17
+                        },
+                        new
+                        {
+                            Id = 2000756,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 15, 0),
+                            RingHattiId = 17
+                        },
+                        new
+                        {
+                            Id = 2000757,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 5, 0),
+                            RingHattiId = 17
+                        },
+                        new
+                        {
+                            Id = 2000758,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(10, 20, 0),
+                            RingHattiId = 17
+                        },
+                        new
+                        {
+                            Id = 2000759,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(6, 50, 0),
+                            RingHattiId = 18
+                        },
+                        new
+                        {
+                            Id = 2000760,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 10, 0),
+                            RingHattiId = 18
+                        },
+                        new
+                        {
+                            Id = 2000761,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(7, 50, 0),
+                            RingHattiId = 18
+                        },
+                        new
+                        {
+                            Id = 2000762,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 12, 0),
+                            RingHattiId = 18
+                        },
+                        new
+                        {
+                            Id = 2000763,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(8, 48, 0),
+                            RingHattiId = 18
+                        },
+                        new
+                        {
+                            Id = 2000764,
+                            GunTuru = "HaftaIci",
+                            KalkisSaati = new TimeOnly(9, 15, 0),
+                            RingHattiId = 18
                         });
                 });
 
