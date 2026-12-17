@@ -33,8 +33,8 @@ namespace KampusPortali.Tests.Yardimcilar
                 Assert.Equal(0, duraklar[0].DakikaFarki);
                 Assert.Equal(Enumerable.Range(1, duraklar.Count), duraklar.Select(d => d.Sira));
 
-                // Bir sonraki durağa her zaman daha geç varılır.
-                Assert.True(duraklar.Zip(duraklar.Skip(1)).All(ikili => ikili.First.DakikaFarki < ikili.Second.DakikaFarki));
+                // Yakın duraklar aynı dakikaya düşebilir, ama sonraki durağa daha erken varılmaz.
+                Assert.True(duraklar.Zip(duraklar.Skip(1)).All(ikili => ikili.First.DakikaFarki <= ikili.Second.DakikaFarki));
             }
         }
 
@@ -48,9 +48,27 @@ namespace KampusPortali.Tests.Yardimcilar
         }
 
         [Fact]
-        public void Ring_2_hafta_sonu_calismaz()
+        public void Hat_114_1_sadece_hafta_ici_calisir()
         {
-            Assert.DoesNotContain(RingTohumVerisi.Seferler, s => s.RingHattiId == 2 && s.GunTuru == RingGunTuru.HaftaSonu);
+            var hat = RingTohumVerisi.Hatlar.Single(h => h.Ad.StartsWith("114-1 "));
+
+            Assert.All(RingTohumVerisi.Seferler.Where(s => s.RingHattiId == hat.Id), s => Assert.Equal(RingGunTuru.HaftaIci, s.GunTuru));
+        }
+
+        [Fact]
+        public void Bir_hatta_ayni_durak_iki_kez_yer_almaz()
+        {
+            Assert.Equal(
+                RingTohumVerisi.HatDuraklari.Length,
+                RingTohumVerisi.HatDuraklari.Select(d => (d.RingHattiId, d.MekanId)).Distinct().Count());
+        }
+
+        [Fact]
+        public void Hat_duraklari_tanimli_duraklara_baglanir()
+        {
+            var durakIdleri = RingTohumVerisi.Duraklar.Select(d => d.Id).ToHashSet();
+
+            Assert.All(RingTohumVerisi.HatDuraklari, d => Assert.Contains(d.MekanId, durakIdleri));
         }
 
         [Fact]
@@ -64,10 +82,10 @@ namespace KampusPortali.Tests.Yardimcilar
 
         [Theory]
         [InlineData(2026, 12, 18, RingGunTuru.HaftaIci)]
-        [InlineData(2026, 12, 19, RingGunTuru.HaftaSonu)]
-        [InlineData(2026, 12, 20, RingGunTuru.HaftaSonu)]
+        [InlineData(2026, 12, 19, RingGunTuru.Cumartesi)]
+        [InlineData(2026, 12, 20, RingGunTuru.Pazar)]
         [InlineData(2026, 12, 21, RingGunTuru.HaftaIci)]
-        public void GunTuru_cumartesi_ve_pazari_hafta_sonu_sayar(int yil, int ay, int gun, RingGunTuru beklenen)
+        public void GunTuru_cumartesi_ve_pazari_ayri_sayar(int yil, int ay, int gun, RingGunTuru beklenen)
         {
             Assert.Equal(beklenen, new DateOnly(yil, ay, gun).GunTuru());
         }
