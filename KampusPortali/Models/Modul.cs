@@ -8,6 +8,10 @@ namespace KampusPortali.Models
             "Kampüs Haritası", "bi-map", "/Kampus/Harita",
             "Fakülteleri ve önemli noktaları harita üzerinde görün.");
 
+        public static readonly Modul Ring = new(
+            "Ring Seferleri", "bi-bus-front", "/Kampus/Ring",
+            "Gölbaşı yerleşkesinden geçen EGO hatlarının duraklarını ve saatlerini görün.");
+
         public static readonly Modul DerslikBul = new(
             "Derslik Bulucu", "bi-door-open", "/Kampus/DerslikBul",
             "Dersliklerin hangi binada ve katta olduğunu kolayca bulun.");
@@ -29,6 +33,6 @@ namespace KampusPortali.Models
             "Kaybettiğiniz eşyaları bildirin, bulunan eşyaları inceleyin.");
 
         public static readonly Modul[] Tumu =
-            { Harita, DerslikBul, Kutuphane, Yemekhane, Etkinlikler, KayipEsya };
+            { Harita, Ring, DerslikBul, Kutuphane, Yemekhane, Etkinlikler, KayipEsya };
     }
 }

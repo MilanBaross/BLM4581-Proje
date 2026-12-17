@@ -1,0 +1,237 @@
+@page
+@model KampusPortali.Pages.Kampus.RingModel
+@using System.Globalization
+@using System.Text.RegularExpressions
+@using KampusPortali.Yardimcilar
+@{
+    var modul = Moduller.Ring;
+    ViewData["Title"] = modul.Baslik;
+    var tr = new CultureInfo("tr-TR");
+    string Saat(TimeOnly saat) => saat.ToString("HH:mm");
+    string Renk(string renk) => Regex.IsMatch(renk ?? "", "^#[0-9a-fA-F]{6}$") ? renk! : "#0E4A87";
+    (string Ad, string? No) DurakAdi(string ad)
+    {
+        var eslesme = Regex.Match(ad, @"^(.*) \((\d+)\)$");
+        return eslesme.Success ? (eslesme.Groups[1].Value, eslesme.Groups[2].Value) : (ad, null);
+    }
+}
+
+@section Styles {
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+}
+
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-page="/Index">Ana Sayfa</a></li>
+        <li class="breadcrumb-item active" aria-current="page">@modul.Baslik</li>
+    </ol>
+</nav>
+
+<div class="modul-ust">
+    <span class="modul-ust-ikon"><i class="bi @modul.Ikon"></i></span>
+    <div class="flex-grow-1">
+        <h1>@modul.Baslik</h1>
+        <p class="mb-0">@modul.Aciklama</p>
+    </div>
+</div>
+
+<p class="ring-bilgi">
+    <i class="bi bi-clock"></i>
+    @Model.Bugun.ToString("d MMMM dddd", tr) · @Model.GunTuru.GorunenAd() tarifesi · Saat @Saat(Model.Simdi) itibarıyla
+    <a asp-page="/Kampus/Ring" asp-route-hat="@Model.SeciliHat?.Id" class="ms-1">Yenile</a>
+</p>
+
+@if (Model.Gruplar.Count == 0)
+{
+    <div class="panel-kart bos-durum">
+        <i class="bi bi-bus-front"></i>
+        <h3>Henüz hat yok</h3>
+        <p class="mb-0">Hatlar eklendiğinde burada listelenecek.</p>
+    </div>
+}
+else
+{
+    <section class="bolum">
+        <h2 class="bolum-baslik">Kampüsten Sıradaki Otobüsler</h2>
+        @if (Model.KampusSeferleri.Count == 0)
+        {
+            <div class="panel-kart bos-durum py-4">
+                <i class="bi bi-moon"></i>
+                <h3>Bugün kampüsten geçecek sefer kalmadı</h3>
+                <p class="mb-0">Hatların ilk sefer saatlerini aşağıdan görebilirsiniz.</p>
+            </div>
+        }
+        else
+        {
+            <div class="panel-kart p-0">
+                <ul class="kampus-seferleri">
+                    @foreach (var sefer in Model.KampusSeferleri)
+                    {
+                        var durak = DurakAdi(sefer.Durak.Mekan!.Ad);
+                        <li>
+                            <a asp-page="/Kampus/Ring" asp-route-hat="@sefer.Ozet.Hat.Id" asp-fragment="hatDetayi" class="kampus-seferi">
+                                <span class="hat-kodu" style="--hat-renk: @Renk(sefer.Ozet.Hat.Renk)">@sefer.Ozet.Kod</span>
+                                <span class="kampus-seferi-metin">
+                                    <span class="kampus-seferi-yon">@sefer.Ozet.Yon</span>
+                                    <span class="kampus-seferi-durak"><i class="bi bi-geo-alt"></i> @durak.Ad</span>
+                                </span>
+                                <span class="kampus-seferi-saat">
+                                    <strong>@RingHesabi.KalanMetni(sefer.KalanDakika)</strong>
+                                    <span>yaklaşık @Saat(sefer.Saat)</span>
+                                </span>
+                            </a>
+                        </li>
+                    }
+                </ul>
+            </div>
+        }
+    </section>
+
+    <section class="bolum">
+        <h2 class="bolum-baslik">Hatlar</h2>
+        <div class="hat-gruplari">
+            @foreach (var grup in Model.Gruplar)
+            {
+                <div class="panel-kart hat-grubu" style="--hat-renk: @Renk(grup.Renk)">
+                    <span class="hat-grubu-no">@grup.Numara</span>
+                    <ul class="hat-grubu-liste">
+                        @foreach (var ozet in grup.Hatlar)
+                        {
+                            var secili = ozet.Hat.Id == Model.SeciliHat?.Id;
+                            <li>
+                                <a asp-page="/Kampus/Ring" asp-route-hat="@ozet.Hat.Id" asp-fragment="hatDetayi" class="hat-secimi @(secili ? "aktif" : "")"
+                                   aria-current="@(secili ? "true" : null)">
+                                    <span class="hat-secimi-ad"><strong>@ozet.Kod</strong> @ozet.Yon</span>
+                                    <span class="hat-secimi-sefer">
+                                        @if (!ozet.Hat.AktifMi)
+                                        {
+                                            <text>Şu an çalışmıyor</text>
+                                        }
+                                        else if (ozet.BugunSeferSayisi == 0)
+                                        {
+                                            <text>Bugün sefer yok</text>
+                                        }
+                                        else
+                                        {
+                                            <text>Bugün @ozet.BugunSeferSayisi sefer · @Saat(ozet.IlkSefer!.Value)-@Saat(ozet.SonSefer!.Value)</text>
+                                        }
+                                    </span>
+                                </a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            }
+        </div>
+    </section>
+
+    @if (Model.SeciliHat is RingHatti seciliHat && Model.SeciliOzet is { } seciliOzet)
+    {
+        <div class="row g-3" id="hatDetayi">
+            <div class="col-12 col-lg-5">
+                <div class="panel-kart p-0">
+                    <div class="ring-durak-baslik" style="--hat-renk: @Renk(seciliHat.Renk)">
+                        <span class="hat-kodu">@seciliOzet.Kod</span>
+                        <div>
+                            <h2>@seciliOzet.Yon</h2>
+                            @if (!string.IsNullOrEmpty(seciliHat.Aciklama))
+                            {
+                                <p>@seciliHat.Aciklama</p>
+                            }
+                        </div>
+                    </div>
+
+                    @if (!seciliHat.AktifMi || !Model.BugunSeferVarMi)
+                    {
+                        <div class="ring-uyari">
+                            <i class="bi bi-info-circle"></i>
+                            @(seciliHat.AktifMi
+                                ? $"Bu hatta bugün ({Model.GunTuru.GorunenAd().ToLower(tr)}) sefer yok."
+                                : "Bu hat şu an çalışmıyor.")
+                        </div>
+                    }
+
+                    <ol class="ring-duraklar" style="--hat-renk: @Renk(seciliHat.Renk)">
+                        @foreach (var durum in Model.Duraklar)
+                        {
+                            var durak = durum.Durak;
+                            var ad = DurakAdi(durak.Mekan!.Ad);
+                            var kampus = RingModel.KampusDuragiMi(durak);
+                            var kalanlar = durum.Gecisler.Where(g => g >= Model.Simdi).ToList();
+                            <li class="ring-durak @(kampus ? "kampus" : "")">
+                                <span class="ring-durak-sira">@durak.Sira</span>
+                                <div class="ring-durak-icerik">
+                                    <div class="ring-durak-ust">
+                                        <h3 class="ring-durak-ad">
+                                            @ad.Ad
+                                            @if (ad.No != null)
+                                            {
+                                                <span class="ring-durak-no">@ad.No</span>
+                                            }
+                                            @if (kampus)
+                                            {
+                                                <span class="badge rozet-yonetici ms-1">Kampüs</span>
+                                            }
+                                        </h3>
+                                        <button type="button" class="ring-durak-harita" data-durak="@durak.MekanId"
+                                                aria-label="@ad.Ad haritada göster">
+                                            <i class="bi bi-geo-alt"></i> Haritada
+                                        </button>
+                                    </div>
+
+                                    @if (durum.Siradaki is TimeOnly siradaki && durum.KalanDakika is int kalan)
+                                    {
+                                        <p class="ring-siradaki">
+                                            Sıradaki sefer <strong>@RingHesabi.KalanMetni(kalan)</strong>
+                                            <span class="ring-siradaki-saat">yaklaşık @Saat(siradaki)</span>
+                                        </p>
+                                    }
+                                    else if (Model.BugunSeferVarMi)
+                                    {
+                                        <p class="ring-siradaki bitti">Bugün sefer kalmadı</p>
+                                    }
+
+                                    @if (durum.Gecisler.Count > 0)
+                                    {
+                                        <details class="ring-saatler">
+                                            <summary>
+                                                Bugünkü geçiş saatleri
+                                                <span>(@kalanlar.Count / @durum.Gecisler.Count kaldı)</span>
+                                            </summary>
+                                            <ul class="ring-saat-listesi">
+                                                @foreach (var gecis in durum.Gecisler)
+                                                {
+                                                    var sinif = gecis < Model.Simdi ? "gecti" : gecis == durum.Siradaki ? "siradaki" : "";
+                                                    <li class="@sinif">@Saat(gecis)</li>
+                                                }
+                                            </ul>
+                                        </details>
+                                    }
+                                </div>
+                            </li>
+                        }
+                    </ol>
+                </div>
+                <p class="ring-not">
+                    Kalkış saatleri ve duraklar EGO'nun yayımladığı tarifeden alınmıştır
+                    (<a href="https://www.ego.gov.tr/hareketsaatleri?hat_no=@Uri.EscapeDataString(seciliOzet.Kod)" target="_blank" rel="noopener">ego.gov.tr</a>).
+                    EGO ara duraklar için saat yayımlamadığından duraklardaki saatler, duraklar arası mesafeye göre hesaplanmış tahminlerdir.
+                </p>
+            </div>
+
+            <div class="col-12 col-lg-7">
+                <div class="panel-kart p-0 overflow-hidden ring-harita">
+                    <div id="kampusHaritasi" class="harita-kutu" aria-label="Hat güzergâhı haritası"></div>
+                </div>
+            </div>
+        </div>
+
+        <script id="mekanVerisi" type="application/json">@Html.Raw(Model.MekanlarJson)</script>
+        <script id="ringVerisi" type="application/json">@Html.Raw(Model.RingJson)</script>
+    }
+}
+
+@section Scripts {
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="~/js/harita.js" asp-append-version="true"></script>
+}
