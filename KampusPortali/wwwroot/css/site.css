@@ -2357,3 +2357,479 @@ tr.masa-kapali td {
     padding-top: 0.5rem;
   }
 }
+
+/* Ring seferleri */
+.ring-bilgi {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+  font-size: 0.88rem;
+  color: var(--yazi-soluk);
+}
+
+.hat-kodu {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 3.4rem;
+  padding: 0.2rem 0.45rem;
+  border-radius: 6px;
+  background: var(--hat-renk, var(--vurgu));
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.kampus-seferleri {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.kampus-seferleri li + li {
+  border-top: 1px solid var(--kenar);
+}
+
+.kampus-seferi {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.75rem 1.25rem;
+  color: var(--yazi);
+  text-decoration: none;
+}
+
+.kampus-seferi:hover {
+  background: var(--vurgu-acik);
+  color: var(--yazi);
+}
+
+.kampus-seferi-metin {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.kampus-seferi-yon {
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.kampus-seferi-durak {
+  font-size: 0.8rem;
+  color: var(--yazi-soluk);
+}
+
+.kampus-seferi-saat {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 0.8rem;
+  color: var(--yazi-soluk);
+}
+
+.kampus-seferi-saat strong {
+  font-size: 0.95rem;
+  color: var(--vurgu);
+}
+
+.hat-gruplari {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0.75rem;
+}
+
+.hat-grubu {
+  padding: 0.85rem 1rem;
+  border-top: 4px solid var(--hat-renk, var(--vurgu));
+}
+
+.hat-grubu-no {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--hat-renk, var(--vurgu));
+}
+
+.hat-grubu-liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hat-secimi {
+  display: flex;
+  flex-direction: column;
+  padding: 0.4rem 0.5rem;
+  margin: 0 -0.5rem;
+  border-radius: 6px;
+  color: var(--yazi);
+  text-decoration: none;
+}
+
+.hat-secimi:hover {
+  background: var(--vurgu-acik);
+  color: var(--yazi);
+}
+
+.hat-secimi.aktif {
+  background: var(--vurgu-acik);
+  box-shadow: inset 3px 0 0 var(--hat-renk, var(--vurgu));
+}
+
+.hat-secimi-ad {
+  font-size: 0.88rem;
+}
+
+.hat-secimi-sefer {
+  font-size: 0.78rem;
+  color: var(--yazi-soluk);
+}
+
+.ring-durak-baslik {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--kenar);
+}
+
+.ring-durak-baslik h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.ring-durak-baslik p {
+  margin: 0.2rem 0 0;
+  font-size: 0.85rem;
+  color: var(--yazi-soluk);
+}
+
+.ring-uyari {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--kenar);
+  background: var(--vurgu-acik);
+  font-size: 0.88rem;
+}
+
+.ring-duraklar {
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem 1.25rem;
+}
+
+.ring-durak {
+  position: relative;
+  display: flex;
+  gap: 0.85rem;
+  padding: 0.75rem 0;
+}
+
+.ring-durak + .ring-durak {
+  border-top: 1px solid var(--kenar);
+}
+
+.ring-durak::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 13px;
+  width: 3px;
+  background: var(--hat-renk, var(--vurgu));
+  opacity: 0.35;
+}
+
+.ring-durak:first-child::before {
+  top: 1.2rem;
+}
+
+.ring-durak:last-child::before {
+  bottom: calc(100% - 1.2rem);
+}
+
+.ring-durak-sira {
+  position: relative;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: var(--hat-renk, var(--vurgu));
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.ring-durak-icerik {
+  flex: 1;
+  min-width: 0;
+}
+
+.ring-durak-ust {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.ring-durak-ad {
+  margin: 0.25rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.ring-durak-no {
+  margin-left: 0.2rem;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--yazi-soluk);
+}
+
+.ring-durak.kampus .ring-durak-sira {
+  box-shadow: 0 0 0 3px var(--vurgu-acik), 0 0 0 4px var(--hat-renk, var(--vurgu));
+}
+
+@media (min-width: 992px) {
+  .ring-duraklar {
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+
+  .ring-harita {
+    position: sticky;
+    top: 1rem;
+  }
+}
+
+.ring-durak-harita {
+  flex-shrink: 0;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid var(--kenar);
+  border-radius: 999px;
+  background: var(--yuzey);
+  color: var(--vurgu);
+  font-size: 0.78rem;
+}
+
+.ring-durak-harita:hover {
+  border-color: var(--vurgu);
+}
+
+.ring-siradaki {
+  margin: 0.3rem 0 0;
+  font-size: 0.88rem;
+}
+
+.ring-siradaki strong {
+  color: var(--vurgu);
+}
+
+.ring-siradaki-saat {
+  margin-left: 0.25rem;
+  color: var(--yazi-soluk);
+}
+
+.ring-siradaki.bitti {
+  color: var(--yazi-soluk);
+}
+
+.ring-saatler {
+  margin-top: 0.4rem;
+  font-size: 0.82rem;
+}
+
+.ring-saatler summary {
+  color: var(--vurgu);
+  cursor: pointer;
+}
+
+.ring-saatler summary span {
+  color: var(--yazi-soluk);
+}
+
+.ring-saat-listesi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+
+.ring-saat-listesi li {
+  padding: 0.1rem 0.45rem;
+  border: 1px solid var(--kenar);
+  border-radius: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ring-saat-listesi li.gecti {
+  color: var(--yazi-soluk);
+  opacity: 0.55;
+  text-decoration: line-through;
+}
+
+.ring-saat-listesi li.siradaki {
+  border-color: var(--vurgu);
+  background: var(--vurgu);
+  color: #fff;
+}
+
+.ring-not {
+  margin: 0.5rem 0 0;
+  font-size: 0.78rem;
+  color: var(--yazi-soluk);
+}
+
+.harita-popup-sefer {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--kenar);
+  font-size: 0.85rem;
+}
+
+.harita-popup-sefer strong {
+  color: var(--vurgu);
+}
+
+.harita-durak {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--vurgu);
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.harita-durak i {
+  color: var(--vurgu);
+  font-size: 0.75rem;
+}
+
+.harita-popup-hatlar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.5rem;
+}
+
+.harita-popup-hatlar .hat-kodu {
+  min-width: 0;
+  font-size: 0.78rem;
+  text-decoration: none;
+}
+
+.leaflet-container .harita-popup-hatlar .hat-kodu {
+  color: #fff;
+}
+
+.harita-popup-baglanti {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Telefon görünümü düzeltmeleri (Kerem) */
+@media (max-width: 575.98px) {
+  .harita-arac-cubugu {
+    display: block;
+  }
+
+  .harita-arac-cubugu .harita-filtre {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin-right: -1rem;
+    padding-right: 1rem;
+    padding-bottom: 0.25rem;
+    scrollbar-width: none;
+  }
+
+  .harita-arac-cubugu .harita-filtre::-webkit-scrollbar {
+    display: none;
+  }
+
+  .harita-arac-cubugu .filtre-dugme {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .harita-kutu {
+    height: 340px;
+  }
+
+  .leaflet-control-attribution {
+    max-width: 100%;
+    font-size: 0.62rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .leaflet-popup-content {
+    margin: 0.65rem 0.8rem;
+  }
+
+  .derslik-sekmeler {
+    gap: 1rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .derslik-sekme {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .rezervasyon-cubugu {
+    flex-wrap: wrap;
+    padding: 0.75rem 1rem;
+  }
+
+  .rezervasyon-cubugu .btn {
+    width: 100%;
+  }
+
+  .ders-tablosu.tablo-kart tr {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ders-tablosu.tablo-kart td.tablo-kart-baslik {
+    order: -1;
+  }
+
+  .hat-gruplari {
+    grid-template-columns: 1fr;
+  }
+
+  .kampus-seferi {
+    padding: 0.7rem 1rem;
+    gap: 0.65rem;
+  }
+
+  .ring-duraklar {
+    padding: 0.25rem 1rem;
+  }
+
+  .ring-durak-baslik,
+  .ring-uyari {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}

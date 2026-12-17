@@ -57,7 +57,7 @@
 else
 {
     <div class="panel-kart p-0 table-responsive">
-        <table class="table align-middle mb-0 ders-tablosu">
+        <table class="table align-middle mb-0 ders-tablosu tablo-kart">
             <thead>
                 <tr>
                     <th scope="col">Gün</th>
@@ -74,28 +74,32 @@ else
                 {
                     var gunAdi = DersFormModel.GunAdi(ders.Gun);
                     <tr>
-                        <td class="text-nowrap">@gunAdi</td>
-                        <td class="text-nowrap">@ders.BaslangicSaati.ToString("HH:mm")-@ders.BitisSaati.ToString("HH:mm")</td>
-                        <td>
-                            <span class="fw-semibold">@ders.Kod</span>
-                            @if (ders.LabMi)
-                            {
-                                <span class="badge rozet-kullanici ms-1">Lab</span>
-                            }
-                            <span class="d-block small text-secondary">@ders.DersAdi</span>
+                        <td class="text-nowrap" data-etiket="Gün">@gunAdi</td>
+                        <td class="text-nowrap" data-etiket="Saat">@ders.BaslangicSaati.ToString("HH:mm")-@ders.BitisSaati.ToString("HH:mm")</td>
+                        <td class="tablo-kart-baslik">
+                            <div>
+                                <span class="fw-semibold">@ders.Kod</span>
+                                @if (ders.LabMi)
+                                {
+                                    <span class="badge rozet-kullanici ms-1">Lab</span>
+                                }
+                                <span class="d-block small text-secondary">@ders.DersAdi</span>
+                            </div>
                         </td>
-                        <td class="small">@ders.Grup</td>
-                        <td>
-                            @(ders.Derslik?.Ad ?? "-")
-                            @if (ders.Derslik?.Mekan != null)
-                            {
-                                <span class="d-block small text-secondary">@ders.Derslik.Mekan.Ad</span>
-                            }
+                        <td class="small" data-etiket="Grup">@ders.Grup</td>
+                        <td data-etiket="Derslik">
+                            <div>
+                                @(ders.Derslik?.Ad ?? "-")
+                                @if (ders.Derslik?.Mekan != null)
+                                {
+                                    <span class="d-block small text-secondary">@ders.Derslik.Mekan.Ad</span>
+                                }
+                            </div>
                         </td>
-                        <td class="small">
+                        <td class="small" data-etiket="Akademisyen">
                             @(ders.Akademisyen != null ? $"{ders.Akademisyen.Unvan} {ders.Akademisyen.Ad} {ders.Akademisyen.Soyad}" : "-")
                         </td>
-                        <td class="text-end text-nowrap">
+                        <td class="text-end text-nowrap tablo-kart-islem">
                             <a asp-page="/DersForm" asp-route-id="@ders.Id" class="btn btn-sm btn-outline-secondary">
                                 <i class="bi bi-pencil"></i> Düzenle
                             </a>
