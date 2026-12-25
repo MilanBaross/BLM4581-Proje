@@ -13,7 +13,7 @@ using System.Threading.RateLimiting;
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
+    options.UseNpgsql(BaglantiDizesi.Bul(builder.Configuration)));
 
 builder.Services.AddIdentity<Kullanici, IdentityRole<int>>(options =>
     {
@@ -102,9 +102,13 @@ builder.Services.AddSwaggerGen(options =>
     options.SwaggerDoc("v1", new() { Title = "AÜ Hub Web API", Version = "v1" });
 });
 
+// Bulut sunucusu siteyi bu adresle yoklar: 200 dönerse site ayakta demektir.
+builder.Services.AddHealthChecks();
+
 var app = builder.Build();
 
-if (app.Environment.IsDevelopment())
+// Swagger geliştirmede her zaman, yayındaki sitede sadece SwaggerAcik=true ise açılır (demo için).
+if (app.Environment.IsDevelopment() || app.Configuration.GetValue<bool>("SwaggerAcik"))
 {
     app.UseSwagger();
     app.UseSwaggerUI(options =>
@@ -113,7 +117,8 @@ if (app.Environment.IsDevelopment())
         options.DocumentTitle = "AÜ Hub Web API";
     });
 }
-else
+
+if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Hata/500");
     app.UseHsts();
@@ -149,6 +154,15 @@ app.MapStaticAssets();
 app.MapRazorPages()
    .WithStaticAssets();
 app.MapControllers();
+app.MapHealthChecks("/saglik");
+
+// Docker ve bulutta migration'lar uygulama açılırken uygulanır (VeritabaniniGuncelle=true).
+// Kendi bilgisayarımızda yine "dotnet ef database update" kullanıyoruz.
+if (app.Configuration.GetValue<bool>("VeritabaniniGuncelle"))
+{
+    using var kapsam = app.Services.CreateScope();
+    await kapsam.ServiceProvider.GetRequiredService<ApplicationDbContext>().Database.MigrateAsync();
+}
 
 await RolVeYoneticiTohumlama.CalistirAsync(app.Services);
 

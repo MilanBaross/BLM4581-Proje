@@ -21,6 +21,8 @@ namespace KampusPortali.Data
                 }
             }
 
+            await DemoOgrenciyiEkleAsync(kullaniciYoneticisi, ayarlar, logger);
+
             var email = ayarlar["YoneticiHesabi:Email"];
             var sifre = ayarlar["YoneticiHesabi:Sifre"];
 
@@ -55,6 +57,40 @@ namespace KampusPortali.Data
             {
                 await kullaniciYoneticisi.AddToRoleAsync(yonetici, Roller.Yonetici);
             }
+        }
+
+        // Demo için hazır öğrenci hesabı (isteğe bağlı). DemoOgrenci ayarı yoksa hiçbir şey yapılmaz.
+        // Docker ve bulut kurulumunda ayarlanır; hocamız kayıt olmadan öğrenci tarafını deneyebilir.
+        private static async Task DemoOgrenciyiEkleAsync(UserManager<Kullanici> kullaniciYoneticisi, IConfiguration ayarlar, ILogger logger)
+        {
+            var email = ayarlar["DemoOgrenci:Email"];
+            var sifre = ayarlar["DemoOgrenci:Sifre"];
+
+            if (string.IsNullOrWhiteSpace(email) || string.IsNullOrWhiteSpace(sifre)
+                || await kullaniciYoneticisi.FindByEmailAsync(email) != null)
+            {
+                return;
+            }
+
+            var ogrenci = new Kullanici
+            {
+                UserName = email,
+                Email = email,
+                EmailConfirmed = true,
+                Ad = "Demo",
+                Soyad = "Öğrenci",
+                OgrenciNo = ayarlar["DemoOgrenci:OgrenciNo"]
+            };
+
+            var sonuc = await kullaniciYoneticisi.CreateAsync(ogrenci, sifre);
+            if (!sonuc.Succeeded)
+            {
+                logger.LogError("Demo öğrenci oluşturulamadı: {Hatalar}",
+                    string.Join(", ", sonuc.Errors.Select(h => h.Description)));
+                return;
+            }
+
+            await kullaniciYoneticisi.AddToRoleAsync(ogrenci, Roller.Kullanici);
         }
     }
 }
