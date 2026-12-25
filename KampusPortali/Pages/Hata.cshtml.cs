@@ -35,6 +35,7 @@ namespace KampusPortali.Pages
             {
                 404 => ("Sayfa Bulunamadı", "Aradığınız sayfa taşınmış, silinmiş ya da hiç var olmamış olabilir.", "bi-signpost-split"),
                 403 => ("Erişim Engellendi", "Bu sayfayı görüntülemek için yetkiniz bulunmuyor.", "bi-shield-lock"),
+                429 => ("Çok Fazla Deneme", "Kısa sürede çok fazla deneme yapıldı. Bir dakika bekleyip tekrar deneyin.", "bi-hourglass-split"),
                 400 => ("Geçersiz İstek", "Gönderilen bilgiler anlaşılamadı. Sayfayı yenileyip tekrar deneyin.", "bi-exclamation-circle"),
                 _ when Kod >= 500 => ("Bir Hata Oluştu", "İsteğiniz işlenirken beklenmeyen bir sorun çıktı. Biraz sonra tekrar deneyin.", "bi-bug"),
                 _ => ("Bir Sorun Var", "İsteğiniz tamamlanamadı.", "bi-exclamation-triangle")

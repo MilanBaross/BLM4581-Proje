@@ -1,0 +1,42 @@
+# Tek komutla yerel demo: docker compose up --build
+# Site: http://localhost:8080
+# Şifreleri değiştirmek için .env.example dosyasını .env adıyla kopyalayıp düzenleyin.
+
+services:
+  veritabani:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: KampusPortaliDb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_SIFRE:-postgres}
+    volumes:
+      - veritabani-verisi:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d KampusPortaliDb"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  web:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      veritabani:
+        condition: service_healthy
+    ports:
+      - "${WEB_PORT:-8080}:8080"
+    environment:
+      ConnectionStrings__DefaultConnection: "Host=veritabani;Port=5432;Database=KampusPortaliDb;Username=postgres;Password=${POSTGRES_SIFRE:-postgres};GSS Encryption Mode=Disable"
+      YoneticiHesabi__Email: ${YONETICI_EMAIL:-yonetici@ankara.edu.tr}
+      YoneticiHesabi__Sifre: ${YONETICI_SIFRE:-Yonetici123}
+      DemoOgrenci__Email: ${DEMO_OGRENCI_EMAIL:-ogrenci@ankara.edu.tr}
+      DemoOgrenci__Sifre: ${DEMO_OGRENCI_SIFRE:-Ogrenci123}
+      DemoOgrenci__OgrenciNo: ${DEMO_OGRENCI_NO:-22290001}
+      SwaggerAcik: "true"
+    volumes:
+      - anahtarlar:/home/app/.aspnet/DataProtection-Keys
+
+volumes:
+  veritabani-verisi:
+  anahtarlar:

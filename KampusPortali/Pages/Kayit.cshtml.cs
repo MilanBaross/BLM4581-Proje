@@ -1,12 +1,15 @@
 using KampusPortali.Models;
 using KampusPortali.ViewModels;
+using KampusPortali.Yardimcilar;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.EntityFrameworkCore;
 
 namespace KampusPortali.Pages
 {
+    [EnableRateLimiting(FormDenemesi.Politika)]
     public class KayitModel : PageModel
     {
         private readonly SignInManager<Kullanici> _signInManager;
@@ -37,7 +40,12 @@ namespace KampusPortali.Pages
         public async Task<IActionResult> OnPostAsync(string? returnUrl = null)
         {
             ReturnUrl = returnUrl;
-            returnUrl ??= Url.Content("~/");
+
+            // Sadece site içi adreslere dönülür; başka bir siteye yönlendirme yapılmaz.
+            if (!Url.IsLocalUrl(returnUrl))
+            {
+                returnUrl = Url.Content("~/");
+            }
 
             if (!ModelState.IsValid)
             {

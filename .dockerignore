@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+**/.vs/
+**/*.user
+.git/
+.env
+KampusPortali.Tests/
+docs/
+*.docx
+*.md
