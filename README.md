@@ -10,6 +10,8 @@ ASP.NET Core Razor Pages (.NET 10) + Entity Framework Core (Code-First) + Postgr
 | Mehmet Barış Koyuncu | 22290625 | [MilanBaross](https://github.com/MilanBaross) |
 | Kerem Özcan | 23291450 | [superkerem](https://github.com/superkerem) |
 
+**Canlı site:** https://au-hub.onrender.com (ilk açılış yaklaşık 1 dakika sürebilir)
+
 Mobil uygulama (BLM4587) aynı veri yapısını kullanır: [superkerem/BLM4587-Proje](https://github.com/superkerem/BLM4587-Proje).
 
 ## İçindekiler
@@ -138,7 +140,7 @@ Notlar:
 - HTTPS'i Render karşılar. Uygulama isteğin HTTPS geldiğini `X-Forwarded-Proto` başlığından anlar (`ASPNETCORE_FORWARDEDHEADERS_ENABLED=true`).
 - Sunucu siteyi `/saglik` adresinden yoklar.
 
-Canlı site: _(Render adresi buraya yazılacak)_
+Canlı site: **https://au-hub.onrender.com**
 
 ## Demo hesapları
 
