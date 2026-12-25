@@ -7,6 +7,7 @@ namespace KampusPortali.Tests.Sayfalar
         [Theory]
         [InlineData(404, "Sayfa Bulunamadı")]
         [InlineData(403, "Erişim Engellendi")]
+        [InlineData(429, "Çok Fazla Deneme")]
         [InlineData(500, "Bir Hata Oluştu")]
         public void Hata_koduna_gore_baslik_ve_durum_kodu_verir(int kod, string baslik)
         {

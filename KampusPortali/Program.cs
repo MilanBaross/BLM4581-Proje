@@ -1,11 +1,14 @@
 using KampusPortali.Data;
 using KampusPortali.Dtos;
 using KampusPortali.Models;
+using KampusPortali.Yardimcilar;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.EntityFrameworkCore;
+using System.Threading.RateLimiting;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -44,9 +47,30 @@ builder.Services.ConfigureApplicationCookie(options =>
     options.Events.OnRedirectToAccessDenied = context => ApiYanitiVeyaYonlendir(context, StatusCodes.Status403Forbidden, "Bu işlem için yetkiniz yok.");
 });
 
+// Form güvenlik çerezi de HTTPS ile gelen isteklerde sadece HTTPS üzerinden gönderilir (giriş çerezi zaten böyle).
+builder.Services.AddAntiforgery(options => options.Cookie.SecurePolicy = CookieSecurePolicy.SameAsRequest);
+
 builder.Services.AddAuthorization(options =>
 {
     options.AddPolicy("SadeceYonetici", policy => policy.RequireRole(Roller.Yonetici));
+});
+
+// Giriş ve kayıt formu aynı IP adresinden dakikada en fazla 10 kez gönderilebilir.
+// Sayfayı açmak (GET) sınırsızdır; sınır aşılınca 429 hata sayfası gösterilir.
+builder.Services.AddRateLimiter(options =>
+{
+    options.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
+    options.AddPolicy(FormDenemesi.Politika, context =>
+        HttpMethods.IsPost(context.Request.Method)
+            ? RateLimitPartition.GetFixedWindowLimiter(
+                context.Connection.RemoteIpAddress?.ToString() ?? "bilinmiyor",
+                _ => new FixedWindowRateLimiterOptions
+                {
+                    PermitLimit = FormDenemesi.DakikadaEnFazla,
+                    Window = TimeSpan.FromMinutes(1),
+                    QueueLimit = 0
+                })
+            : RateLimitPartition.GetNoLimiter("sayfa"));
 });
 
 builder.Services.AddRazorPages(options =>
@@ -95,6 +119,17 @@ else
     app.UseHsts();
 }
 
+// Tarayıcıya güvenlik başlıkları: dosya türü tahmini yok, site başka sitelerde çerçeve içinde açılamaz,
+// başka sitelere giderken adresin tamamı gönderilmez.
+app.Use(async (context, next) =>
+{
+    var basliklar = context.Response.Headers;
+    basliklar.XContentTypeOptions = "nosniff";
+    basliklar.XFrameOptions = "SAMEORIGIN";
+    basliklar["Referrer-Policy"] = "strict-origin-when-cross-origin";
+    await next();
+});
+
 // Sayfa isteklerinde 404, 403 gibi boş yanıtlar yerine kendi hata sayfamız gösterilir.
 // API istekleri JSON yanıtını korur.
 app.UseWhen(
@@ -104,6 +139,8 @@ app.UseWhen(
 app.UseHttpsRedirection();
 
 app.UseRouting();
+
+app.UseRateLimiter();
 
 app.UseAuthentication();
 app.UseAuthorization();
