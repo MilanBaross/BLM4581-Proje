@@ -2745,6 +2745,95 @@ tr.masa-kapali td {
   font-weight: 600;
 }
 
+/* Profil (Kerem) */
+.kullanici-baglanti {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-grow: 1;
+  min-width: 0;
+  margin: -0.3rem 0 -0.3rem -0.4rem;
+  padding: 0.3rem 0.4rem;
+  border-radius: 8px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.kullanici-baglanti:hover,
+.kullanici-baglanti:focus-visible,
+.kullanici-baglanti.aktif {
+  background: var(--vurgu-acik);
+  color: inherit;
+}
+
+.profil-ozet {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.profil-avatar {
+  width: 72px;
+  height: 72px;
+  margin-bottom: 0.75rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--vurgu);
+}
+
+.profil-ad {
+  font-size: 1.1rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.profil-eposta {
+  margin-bottom: 0.6rem;
+  font-size: 0.85rem;
+  color: var(--yazi-soluk);
+  overflow-wrap: anywhere;
+}
+
+.profil-detay {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.4rem 1rem;
+  width: 100%;
+  margin: 1.25rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--kenar);
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.profil-detay dt {
+  font-weight: 600;
+  color: var(--yazi-soluk);
+}
+
+.profil-detay dd {
+  margin: 0;
+  text-align: right;
+}
+
+.profil-bolum-baslik {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.profil-bolum-baslik i {
+  color: var(--vurgu);
+}
+
 /* Telefon görünümü düzeltmeleri (Kerem) */
 @media (max-width: 575.98px) {
   .harita-arac-cubugu {

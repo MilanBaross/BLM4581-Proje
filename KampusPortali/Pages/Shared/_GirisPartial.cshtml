@@ -1,6 +1,7 @@
 @inject UserManager<Kullanici> UserManager
 @{
     var yonetimdeMi = ViewContext.RouteData.Values["area"] as string == "Yonetim";
+    var profildeMi = ViewContext.RouteData.Values["page"] as string == "/Profil";
     var kullanici = await UserManager.GetUserAsync(User);
     var adSoyad = kullanici != null ? $"{kullanici.Ad} {kullanici.Soyad}" : User.Identity?.Name;
     var basHarf = string.IsNullOrEmpty(adSoyad) ? "?" : adSoyad.Substring(0, 1).ToUpper();
@@ -15,11 +16,13 @@
     }
 
     <div class="kullanici-kutusu">
-        <div class="kullanici-avatar">@basHarf</div>
-        <div class="kullanici-bilgi">
-            <div class="kullanici-ad">@adSoyad</div>
-            <div class="kullanici-eposta">@User.Identity?.Name</div>
-        </div>
+        <a asp-area="" asp-page="/Profil" class="kullanici-baglanti @(profildeMi ? "aktif" : "")" title="Profilim">
+            <div class="kullanici-avatar">@basHarf</div>
+            <div class="kullanici-bilgi">
+                <div class="kullanici-ad">@adSoyad</div>
+                <div class="kullanici-eposta">@User.Identity?.Name</div>
+            </div>
+        </a>
         <form method="post" asp-area="" asp-page="/Cikis">
             <button type="submit" class="btn btn-cikis" title="Çıkış Yap" aria-label="Çıkış Yap">
                 <i class="bi bi-box-arrow-right"></i>
