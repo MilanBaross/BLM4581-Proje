@@ -1,0 +1,132 @@
+@page
+@model KampusPortali.Pages.ProfilModel
+@using System.Globalization
+@using KampusPortali.Yardimcilar
+@{
+    ViewData["Title"] = "Profilim";
+    var tr = new CultureInfo("tr-TR");
+    var basHarf = string.IsNullOrWhiteSpace(Model.AdSoyad) ? "?" : Model.AdSoyad.Trim().Substring(0, 1).ToUpper(tr);
+    var yoneticiMi = User.IsInRole(Roller.Yonetici);
+}
+
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-page="/Index">Ana Sayfa</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Profilim</li>
+    </ol>
+</nav>
+
+<div class="modul-ust">
+    <span class="modul-ust-ikon"><i class="bi bi-person-circle"></i></span>
+    <div>
+        <h1>Profilim</h1>
+        <p class="mb-0">Ad, soyad ve öğrenci numaranızı güncelleyin, şifrenizi değiştirin.</p>
+    </div>
+</div>
+
+@if (Model.DemoHesabiMi)
+{
+    <div class="alert alert-info d-flex align-items-center gap-2" role="alert">
+        <i class="bi bi-info-circle"></i>
+        <span>Bu, herkesin kullandığı demo hesabıdır. Bilgileri ve şifresi değiştirilemez.</span>
+    </div>
+}
+
+<div class="row g-3">
+    <div class="col-12 col-lg-4">
+        <div class="panel-kart profil-ozet">
+            <div class="profil-avatar">@basHarf</div>
+            <div class="profil-ad">@Model.AdSoyad</div>
+            <div class="profil-eposta">@Model.Email</div>
+            <span class="badge @(yoneticiMi ? "rozet-yonetici" : "rozet-kullanici")">@(yoneticiMi ? "Yönetici" : "Kullanıcı")</span>
+            <dl class="profil-detay">
+                <dt>Öğrenci No</dt>
+                <dd>@(string.IsNullOrEmpty(Model.Bilgiler.OgrenciNo) ? "-" : Model.Bilgiler.OgrenciNo)</dd>
+                <dt>Kayıt Tarihi</dt>
+                <dd>@TurkiyeSaati.YereleCevir(Model.KayitTarihi).ToString("d MMMM yyyy", tr)</dd>
+            </dl>
+        </div>
+    </div>
+
+    <div class="col-12 col-lg-8">
+        <div class="panel-kart mb-3">
+            <h2 class="profil-bolum-baslik"><i class="bi bi-person-vcard"></i> Kişisel Bilgiler</h2>
+            <form method="post" asp-page-handler="Bilgiler">
+                @if (Model.HataliForm == nameof(Model.Bilgiler))
+                {
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger py-2" role="alert"></div>
+                }
+                <fieldset disabled="@Model.DemoHesabiMi">
+                    <div class="row g-3">
+                        <div class="col-12 col-sm-6">
+                            <label asp-for="Bilgiler.Ad" class="form-label"></label>
+                            <input asp-for="Bilgiler.Ad" class="form-control" autocomplete="given-name" />
+                            <span asp-validation-for="Bilgiler.Ad" class="text-danger small"></span>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <label asp-for="Bilgiler.Soyad" class="form-label"></label>
+                            <input asp-for="Bilgiler.Soyad" class="form-control" autocomplete="family-name" />
+                            <span asp-validation-for="Bilgiler.Soyad" class="text-danger small"></span>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <label asp-for="Bilgiler.OgrenciNo" class="form-label"></label>
+                            <div class="ikonlu-girdi">
+                                <i class="bi bi-person-vcard"></i>
+                                <input asp-for="Bilgiler.OgrenciNo" class="form-control" placeholder="Örn: 200100111" inputmode="numeric" />
+                            </div>
+                            <span asp-validation-for="Bilgiler.OgrenciNo" class="text-danger small"></span>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <label for="profilEposta" class="form-label">E-posta</label>
+                            <div class="ikonlu-girdi">
+                                <i class="bi bi-envelope"></i>
+                                <input id="profilEposta" class="form-control" value="@Model.Email" readonly />
+                            </div>
+                            <div class="form-text">E-posta adresi değiştirilemez.</div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary mt-4">
+                        <i class="bi bi-check-lg"></i> Bilgileri Kaydet
+                    </button>
+                </fieldset>
+            </form>
+        </div>
+
+        <div class="panel-kart">
+            <h2 class="profil-bolum-baslik"><i class="bi bi-key"></i> Şifre Değiştir</h2>
+            <form method="post" asp-page-handler="Sifre">
+                @if (Model.HataliForm == nameof(Model.Sifre))
+                {
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger py-2" role="alert"></div>
+                }
+                <fieldset disabled="@Model.DemoHesabiMi">
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <label asp-for="Sifre.MevcutSifre" class="form-label"></label>
+                            <input asp-for="Sifre.MevcutSifre" class="form-control" autocomplete="current-password" />
+                            <span asp-validation-for="Sifre.MevcutSifre" class="text-danger small"></span>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <label asp-for="Sifre.YeniSifre" class="form-label"></label>
+                            <input asp-for="Sifre.YeniSifre" class="form-control" autocomplete="new-password" />
+                            <span asp-validation-for="Sifre.YeniSifre" class="text-danger small"></span>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <label asp-for="Sifre.YeniSifreTekrar" class="form-label"></label>
+                            <input asp-for="Sifre.YeniSifreTekrar" class="form-control" autocomplete="new-password" />
+                            <span asp-validation-for="Sifre.YeniSifreTekrar" class="text-danger small"></span>
+                        </div>
+                    </div>
+                    <p class="form-text mb-0 mt-2">Şifre en az 8 karakter olmalı, en az bir küçük harf ve bir rakam içermelidir.</p>
+                    <button type="submit" class="btn btn-primary mt-4">
+                        <i class="bi bi-key"></i> Şifreyi Değiştir
+                    </button>
+                </fieldset>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
